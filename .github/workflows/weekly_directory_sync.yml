@@ -1,0 +1,36 @@
+name: Weekly Live Directory & Backlink Sync
+
+on:
+  schedule:
+    # Runs every Monday 04:00 UTC (1 hour after LoadVerify auto-publishes a new calculator)
+    # Keeps public backlinks synced and prevents GitHub's 60-day schedule auto-disable.
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-directory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync live calculator links & uptime status from LoadVerify production
+        run: python scripts/sync_live_directory.py
+
+      - name: Commit & push updated directory and live status
+        run: |
+          git config user.name "MGKR"
+          git config user.email "mgkr.maximillian@gmail.com"
+          git add README.md LIVE_STATUS.md
+          if git diff --cached --quiet; then
+            echo "No updates needed."
+            exit 0
+          fi
+          git commit -m "Auto-sync live LoadVerify calculator directory & verified uptime"
+          git push origin HEAD:main

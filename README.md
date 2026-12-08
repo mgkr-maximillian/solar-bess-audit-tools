@@ -12,22 +12,26 @@ Open engineering reference, deterministic solar/BESS diagnostic equations, and a
 
 ## Try the Free Online Engineering Tools (No Signup · Zero Data Retention)
 
-| Tool / Calculator | Direct Link | Best For |
-|---|---|---|
-| **8,760h Audit Studio (CSV / Excel)** | [loadverify-six.vercel.app/studio](https://loadverify-six.vercel.app/studio) | Upload 15-min or hourly utility meter files in RAM |
-| **Playable 10-Device Microgrid Sandbox** | [loadverify-six.vercel.app/#sandbox](https://loadverify-six.vercel.app/#sandbox) | Interactive 6×5 PV/Wind/BESS/EV + IEEE 1547 blackout sim |
-| **Commercial LFP BESS Sizing & 10-Yr NPV** | [/tools/bess-sizing-calculator](https://loadverify-six.vercel.app/tools/bess-sizing-calculator) | 0.5C LFP sizing, simple payback & 10-year DCF |
-| **Zero-Export Curtailment vs. Inverter Faults** | [/tools/solar-curtailment-analyzer](https://loadverify-six.vercel.app/tools/solar-curtailment-analyzer) | Isolate true zero-export clipping from string drops |
-| **Commercial Peak Demand Shaving** | [/tools/peak-shaving-calculator](https://loadverify-six.vercel.app/tools/peak-shaving-calculator) | Monthly utility kW billing cap savings |
-| **ISO 50006 P10 Phantom Load Baseline** | [/tools/iso-50006-phantom-load](https://loadverify-six.vercel.app/tools/iso-50006-phantom-load) | Overnight & Sunday standby waste audit |
-| **Free Browser Alternative to HOMER Pro** | [/tools/homer-pro-free-alternative](https://loadverify-six.vercel.app/tools/homer-pro-free-alternative) | Rapid C&I screening vs. desktop software |
-| **15-Minute Utility Meter CSV Analyzer** | [/tools/15-minute-interval-data-analyzer](https://loadverify-six.vercel.app/tools/15-minute-interval-data-analyzer) | Auto-convert 15-min kWh to kW & skip headers |
-| **Zero-Export Inverter Clipping Calculator** | [/tools/zero-export-solar-calculator](https://loadverify-six.vercel.app/tools/zero-export-solar-calculator) | Sunday export limiter ceiling analysis |
-| **Commercial BESS Payback & IRR** | [/tools/bess-payback-calculator](https://loadverify-six.vercel.app/tools/bess-payback-calculator) | CFO-ready payback & IRR stress-testing |
-| **EV Fleet + Solar + BESS Microgrid** | [/tools/ev-fleet-microgrid-simulator](https://loadverify-six.vercel.app/tools/ev-fleet-microgrid-simulator) | Cap EV fast-charger demand charge spikes |
-| **Cold Storage Solar + BESS Resilience** | [/tools/cold-storage-solar-bess](https://loadverify-six.vercel.app/tools/cold-storage-solar-bess) | Cold-chain peak shaving & blackout autonomy |
-| **คำนวณแบตโซลาร์โรงงาน PEA / MEA TOU (ไทย)** | [/tools/pea-tou-bess-thailand](https://loadverify-six.vercel.app/tools/pea-tou-bess-thailand) | ลดค่า Demand Charge โรงงานไทย (บาท THB) |
-| **คำนวณจุดคุ้มทุนโซลาร์ + แบต LFP 2026 (ไทย)** | [/tools/solar-bess-roi-thailand](https://loadverify-six.vercel.app/tools/solar-bess-roi-thailand) | เช็กคืนทุนกี่ปี & NPV 10 ปี |
+<!-- AUTO-SYNC-CALCULATORS:START -->
+| Tool / Calculator | Direct Link |
+|---|---|
+| **8,760h Audit Studio (CSV / Excel)** | [loadverify-six.vercel.app/studio](https://loadverify-six.vercel.app/studio) |
+| **Playable 10-Device Microgrid Sandbox** | [loadverify-six.vercel.app/#sandbox](https://loadverify-six.vercel.app/#sandbox) |
+| **Commercial LFP BESS Sizing & 10-Year NPV Calculator** | [/tools/bess-sizing-calculator](https://loadverify-six.vercel.app/tools/bess-sizing-calculator) |
+| **Zero-Export Solar Curtailment vs. Inverter Fault Analyzer** | [/tools/solar-curtailment-analyzer](https://loadverify-six.vercel.app/tools/solar-curtailment-analyzer) |
+| **Commercial Peak Demand Shaving Calculator** | [/tools/peak-shaving-calculator](https://loadverify-six.vercel.app/tools/peak-shaving-calculator) |
+| **ISO 50006 P10 Off-Hour Phantom Load Calculator** | [/tools/iso-50006-phantom-load](https://loadverify-six.vercel.app/tools/iso-50006-phantom-load) |
+| **Free Browser Alternative to HOMER Pro & PVsyst** | [/tools/homer-pro-free-alternative](https://loadverify-six.vercel.app/tools/homer-pro-free-alternative) |
+| **PEA / MEA TOU Thailand Factory Solar & BESS Calculator (Thai)** | [/tools/pea-tou-bess-thailand](https://loadverify-six.vercel.app/tools/pea-tou-bess-thailand) |
+| **Zero-Export Solar Inverter Clipping Calculator** | [/tools/zero-export-solar-calculator](https://loadverify-six.vercel.app/tools/zero-export-solar-calculator) |
+| **Commercial Battery Storage Payback & IRR Calculator** | [/tools/bess-payback-calculator](https://loadverify-six.vercel.app/tools/bess-payback-calculator) |
+| **EV Fleet Charging + Solar + BESS Microgrid Simulator** | [/tools/ev-fleet-microgrid-simulator](https://loadverify-six.vercel.app/tools/ev-fleet-microgrid-simulator) |
+| **Cold Storage Warehouse Solar + BESS Blackout Calculator** | [/tools/cold-storage-solar-bess](https://loadverify-six.vercel.app/tools/cold-storage-solar-bess) |
+| **Free 15-Minute Utility Meter CSV / Excel Load Profile Analyzer** | [/tools/15-minute-interval-data-analyzer](https://loadverify-six.vercel.app/tools/15-minute-interval-data-analyzer) |
+| **คำนวณจุดคุ้มทุนโซลาร์เซลล์โรงงาน + แบตเตอรี่ LFP (Thai)** | [/tools/solar-bess-roi-thailand](https://loadverify-six.vercel.app/tools/solar-bess-roi-thailand) |
+<!-- AUTO-SYNC-CALCULATORS:END -->
+
+> Live automated health checks & synced tool index: see [LIVE_STATUS.md](LIVE_STATUS.md).
 
 ---
 

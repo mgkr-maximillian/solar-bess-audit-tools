@@ -50,11 +50,15 @@ jobs:
           if data.get("status") != "ok" or not data.get("billing_active"):
               raise SystemExit(f"Unhealthy API payload: {data}")
           print(f"API OK ({api_ms} ms): billing_active={data.get('billing_active')} providers={data.get('billing_providers')}")
+          if api_ms > 2500:
+              print(f"::warning::[PREDICTIVE_WARNING] Render /api/health latency elevated: {api_ms}ms (> 2500ms threshold)")
 
           web_code, _, web_ms = fetch_with_retry(WEB_URL, timeout=30.0, retries=1)
           if web_code != 200:
               raise SystemExit(f"Frontend HTTP {web_code}")
           print(f"WEB OK ({web_ms} ms): {WEB_URL}")
+          if web_ms > 2500:
+              print(f"::warning::[PREDICTIVE_WARNING] Vercel frontend latency elevated: {web_ms}ms (> 2500ms threshold)")
           PY
 
       - name: Open or update GitHub alert issue on failure

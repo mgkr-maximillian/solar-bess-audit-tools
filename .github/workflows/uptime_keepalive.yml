@@ -28,7 +28,7 @@ jobs:
           import urllib.request
 
           API_URL = "https://loadverify-api.onrender.com/api/health"
-          WEB_URL = "https://loadverify-six.vercel.app/"
+          WEB_URL = "https://loadverify.vercel.app/"
 
           def fetch_resilient(url: str, timeouts=(75.0, 60.0, 45.0), backoff_sec: float = 10.0):
               last_err = None

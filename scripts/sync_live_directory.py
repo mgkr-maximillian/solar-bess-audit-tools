@@ -9,10 +9,10 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-SITE_URL = "https://loadverify-six.vercel.app"
+SITE_URL = "https://loadverify.vercel.app"
 API_URL = "https://loadverify-api.onrender.com"
 TOOL_LINK_RE = re.compile(
-    r"^- \[([^\]]+)\]\((https://loadverify-six\.vercel\.app/tools/([a-z0-9-]+))\)",
+    r"^- \[([^\]]+)\]\((https://[a-z0-9.-]+/tools/([a-z0-9-]+))\)",
     re.MULTILINE,
 )
 START_MARKER = "<!-- AUTO-SYNC-CALCULATORS:START -->"
@@ -46,8 +46,8 @@ def main() -> int:
     table_rows = [
         "| Tool / Calculator | Direct Link |",
         "|---|---|",
-        f"| **8,760h Audit Studio (CSV / Excel)** | [loadverify-six.vercel.app/studio]({SITE_URL}/studio) |",
-        f"| **Playable 10-Device Microgrid Sandbox** | [loadverify-six.vercel.app/#sandbox]({SITE_URL}/#sandbox) |",
+        f"| **8,760h Audit Studio (CSV / Excel)** | [loadverify.vercel.app/studio]({SITE_URL}/studio) |",
+        f"| **Playable 10-Device Microgrid Sandbox** | [loadverify.vercel.app/#sandbox]({SITE_URL}/#sandbox) |",
     ]
     for title, full_url, slug in tools:
         table_rows.append(f"| **{title}** | [/tools/{slug}]({full_url}) |")

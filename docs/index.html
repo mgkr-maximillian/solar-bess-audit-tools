@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solar PV &amp; LFP BESS Open Engineering Reference + 8,760h Datasets | LoadVerify</title>
+  <meta name="description" content="MIT-licensed Python CLI, open 8,760-hour factory load and solar curtailment CSV datasets, deterministic ISO 50006 P10 &amp; LFP BESS formulas, and live browser pre-feasibility calculator." />
+  <style>
+    :root { --bg:#F8F8F6; --card:#FFFFFF; --ink:#0A0D0E; --muted:#4A5759; --pine:#0F5255; --border:#D4DCDA; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+    header { background:#0A0D0E; color:#fff; padding:18px 20px; border-bottom:1px solid rgba(255,255,255,0.1); }
+    .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+    .nav { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .nav a { color:#fff; text-decoration:none; font-size:13px; font-weight:600; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+    .cta { background:#4FD1C5; color:#0A0D0E !important; padding:7px 14px; border-radius:999px; font-weight:700; }
+    main { padding:36px 0 64px; }
+    h1 { font-size:34px; line-height:1.12; letter-spacing:-0.03em; margin:0 0 12px; }
+    h2 { font-size:20px; margin:32px 0 12px; letter-spacing:-0.02em; }
+    p.lead { color:var(--muted); max-width:740px; margin:0 0 24px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; }
+    .card h3 { margin:0 0 6px; font-size:15px; }
+    .card p { margin:0 0 12px; font-size:13px; color:var(--muted); }
+    .card a { color:var(--pine); font-weight:600; font-size:13px; text-decoration:none; }
+    .card a:hover { text-decoration:underline; }
+    pre { background:#0A0D0E; color:#7EE8CE; padding:14px 16px; border-radius:12px; overflow-x:auto; font-size:12.5px; }
+    footer { border-top:1px solid var(--border); background:#fff; padding:20px 0; font-size:12px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="https://loadverify.vercel.app" target="_blank" rel="noopener">● LoadVerify Open Engineering Reference</a>
+      <div class="nav-links">
+        <a href="https://loadverify.vercel.app/tools" target="_blank" rel="noopener">30 Free Calculators</a>
+        <a href="https://loadverify.vercel.app/datasets" target="_blank" rel="noopener">Open CSV Datasets</a>
+        <a href="https://github.com/mgkr-maximillian/solar-bess-audit-tools" target="_blank" rel="noopener">GitHub Repo (MIT)</a>
+        <a href="https://stats.uptimerobot.com/1IgB8Oygwe" target="_blank" rel="noopener">24/7 Live Uptime</a>
+        <a class="cta" href="https://loadverify.vercel.app/studio" target="_blank" rel="noopener">Open 8,760h Studio →</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Open-Source C&amp;I Solar Curtailment &amp; LFP BESS Pre-Feasibility Toolkit</h1>
+    <p class="lead">
+      MIT-licensed zero-dependency Python diagnostics CLI, realistic 8,760-hour commercial factory &amp; regional TOU utility CSV datasets, and a live browser calculator powered by
+      <a href="https://loadverify.vercel.app" style="color:#0F5255;font-weight:700;">LoadVerify</a>
+      (strict zero-retention RAM architecture).
+    </p>
+
+    <h2>1. Live Interactive Commercial BESS Sizing Estimator</h2>
+    <iframe
+      src="https://loadverify.vercel.app/embed/bess-sizing-calculator"
+      title="Commercial LFP BESS Sizing & 10-Year NPV Calculator — LoadVerify"
+      width="100%"
+      height="560"
+      style="border:0;border-radius:16px;overflow:hidden;box-shadow:0 12px 32px -20px rgba(10,13,14,0.22);"
+      loading="lazy"
+    ></iframe>
+
+    <h2>2. Run the MIT Open-Source Python CLI Locally (Zero Dependencies)</h2>
+    <pre>git clone https://github.com/mgkr-maximillian/solar-bess-audit-tools.git
+cd solar-bess-audit-tools
+python tools/solar_bess_audit_cli.py data/demo_factory_8760h.csv
+python tools/solar_bess_audit_cli.py data/thailand_pea_tou_15min_sample.csv --json</pre>
+
+    <h2>3. MIT-Licensed Open Datasets &amp; Regional Engineering Calculators</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Open 8,760h &amp; 15-Min CSV Datasets</h3>
+        <p>Download 8,760h factory, Thailand PEA/MEA TOU 15-min AMR, California NEM 3.0 Green Button, and grid-only peak-shaving CSVs.</p>
+        <a href="https://loadverify.vercel.app/datasets" target="_blank" rel="noopener">Browse Open Datasets →</a>
+      </div>
+      <div class="card">
+        <h3>30 Free Solar &amp; BESS Calculators</h3>
+        <p>Zero-export curtailment isolation, 0.25C/0.5C/1.0C C-rate sizing, ISO 50006 P10 phantom load, PVsyst/HOMER alternatives &amp; Thailand PEA/MEA TOU.</p>
+        <a href="https://loadverify.vercel.app/tools" target="_blank" rel="noopener">Open All 30 Calculators →</a>
+      </div>
+      <div class="card">
+        <h3>Full 8,760h Zero-Retention Studio</h3>
+        <p>Upload messy 15-min or hourly .xlsx/.csv utility files strictly in volatile RAM for 7-size DCF sweeps, White-Label PDFs &amp; 8,760h Dispatch CSVs.</p>
+        <a href="https://loadverify.vercel.app/studio" target="_blank" rel="noopener">Launch Studio Free →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      MIT-licensed open reference maintained by <a href="https://loadverify.vercel.app" style="color:#0F5255;font-weight:600;">LoadVerify</a> ·
+      <a href="https://loadverify.vercel.app/feed.xml" style="color:#0F5255;">RSS Feed</a> ·
+      <a href="https://stats.uptimerobot.com/1IgB8Oygwe" style="color:#0F5255;">Live 24/7 Status</a> ·
+      Independent Pre-Feasibility &amp; Forensic Sanity-Check Tool (not a PE-stamped electrical design).
+    </div>
+  </footer>
+</body>
+</html>

@@ -79,6 +79,21 @@ Phantom_Waste_kWh = sum(max(0, Load_t - Percentile_10(OffHours)))
 
 ---
 
+## Quickstart: MIT Open-Source Python Diagnostics CLI (Zero Dependencies)
+
+Run deterministic zero-export curtailment isolation and ISO 50006 P10 off-hour phantom load diagnostics directly on any commercial meter CSV using pure Python 3 standard library:
+
+```bash
+git clone https://github.com/mgkr-maximillian/solar-bess-audit-tools.git
+cd solar-bess-audit-tools
+python tools/solar_bess_audit_cli.py data/demo_factory_8760h.csv
+python tools/solar_bess_audit_cli.py data/thailand_pea_tou_15min_sample.csv --json
+```
+
+- Interactive GitHub Pages Reference Portal: **[mgkr-maximillian.github.io/solar-bess-audit-tools](https://mgkr-maximillian.github.io/solar-bess-audit-tools/)**
+
+---
+
 ## Included Open Datasets (`data/`)
 All sample datasets are MIT-licensed and ready to drop directly into **[LoadVerify Audit Studio](https://loadverify.vercel.app/studio?tab=import)** (processed strictly in volatile RAM with zero retention) or your own Python/Pandas notebooks:
 

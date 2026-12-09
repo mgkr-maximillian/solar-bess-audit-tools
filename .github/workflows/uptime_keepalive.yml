@@ -2,66 +2,110 @@ name: 24/7 Uptime Keep-Alive & Billing Watchdog
 
 on:
   schedule:
-    # Runs every 10 minutes 24/7 on GitHub Public-Repo Unlimited Free Runners
-    # to keep Render (750 free hrs/mo) warm and monitor Vercel + Stripe health.
-    - cron: "*/10 * * * *"
+    # Off-minute 14-min cadence (avoids :00/:15/:30/:45 global GitHub Actions spikes)
+    # Runs on PUBLIC repo (unlimited free Linux minutes = $0/month, zero private-quota impact)
+    - cron: "4,18,32,46,58 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: read
   issues: write
 
+concurrency:
+  group: loadverify-keepalive-watchdog
+  cancel-in-progress: false
+
 jobs:
   keepalive-watchdog:
     runs-on: ubuntu-latest
+    timeout-minutes: 4
     steps:
       - name: Ping Render API health & verify Stripe live billing + Vercel frontend
         run: |
           python3 - <<'PY'
           import json
-          import sys
           import time
           import urllib.request
 
           API_URL = "https://loadverify-api.onrender.com/api/health"
           WEB_URL = "https://loadverify-six.vercel.app/"
 
-          def fetch_with_retry(url: str, timeout: float = 90.0, retries: int = 2):
+          def fetch_resilient(url: str, timeouts=(75.0, 60.0, 45.0), backoff_sec: float = 10.0):
               last_err = None
-              for attempt in range(retries + 1):
+              for idx, timeout in enumerate(timeouts):
                   try:
                       req = urllib.request.Request(
-                          url, headers={"User-Agent": "LoadVerify-24x7-Watchdog/1.0"}
+                          url, headers={"User-Agent": "LoadVerify-24x7-Watchdog/1.2"}
                       )
                       t0 = time.monotonic()
                       with urllib.request.urlopen(req, timeout=timeout) as resp:
                           body = resp.read().decode("utf-8", errors="replace")
-                          return resp.status, body, int((time.monotonic() - t0) * 1000)
+                          return resp.status, body, int((time.monotonic() - t0) * 1000), idx + 1
                   except Exception as exc:
                       last_err = exc
-                      if attempt < retries:
-                          time.sleep(5)
-              raise RuntimeError(f"Failed {url}: {last_err}")
+                      if idx < len(timeouts) - 1:
+                          print(f"Attempt {idx + 1} for {url} failed ({exc}); retrying in {backoff_sec:.0f}s...")
+                          time.sleep(backoff_sec)
+              raise RuntimeError(f"All {len(timeouts)} attempts failed for {url}: {last_err}")
 
-          api_code, api_body, api_ms = fetch_with_retry(API_URL, timeout=90.0, retries=2)
+          api_code, api_body, api_ms, api_attempts = fetch_resilient(API_URL)
           if api_code != 200:
-              raise SystemExit(f"API health HTTP {api_code}")
+              raise SystemExit(f"API health returned HTTP {api_code}")
           data = json.loads(api_body)
           if data.get("status") != "ok" or not data.get("billing_active"):
               raise SystemExit(f"Unhealthy API payload: {data}")
-          print(f"API OK ({api_ms} ms): billing_active={data.get('billing_active')} providers={data.get('billing_providers')}")
+          print(
+              f"API OK ({api_ms} ms, attempt {api_attempts}): "
+              f"billing_active={data.get('billing_active')} providers={data.get('billing_providers')}"
+          )
           if api_ms > 2500:
-              print(f"::warning::[PREDICTIVE_WARNING] Render /api/health latency elevated: {api_ms}ms (> 2500ms threshold)")
+              print(
+                  f"::warning::[PREDICTIVE_WARNING] Render /api/health latency elevated: "
+                  f"{api_ms}ms (> 2500ms threshold)"
+              )
 
-          web_code, _, web_ms = fetch_with_retry(WEB_URL, timeout=30.0, retries=1)
+          web_code, _, web_ms, web_attempts = fetch_resilient(
+              WEB_URL, timeouts=(30.0, 30.0), backoff_sec=5.0
+          )
           if web_code != 200:
-              raise SystemExit(f"Frontend HTTP {web_code}")
-          print(f"WEB OK ({web_ms} ms): {WEB_URL}")
+              raise SystemExit(f"Frontend returned HTTP {web_code}")
+          print(f"WEB OK ({web_ms} ms, attempt {web_attempts}): {WEB_URL}")
           if web_ms > 2500:
-              print(f"::warning::[PREDICTIVE_WARNING] Vercel frontend latency elevated: {web_ms}ms (> 2500ms threshold)")
+              print(
+                  f"::warning::[PREDICTIVE_WARNING] Vercel frontend latency elevated: "
+                  f"{web_ms}ms (> 2500ms threshold)"
+              )
           PY
 
-      - name: Open or update GitHub alert issue on failure
+      - name: Auto-resolve open watchdog alert issue on recovery
+        if: success()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const openIssues = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: "open",
+            });
+            const existing = openIssues.data.find((i) =>
+              i.title.startsWith("[Alert] LoadVerify 24/7 Watchdog")
+            );
+            if (existing) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.number,
+                body: `Auto-resolved: LoadVerify API + Stripe billing + Vercel frontend recovered cleanly at ${new Date().toISOString()}.`,
+              });
+              await github.rest.issues.update({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.number,
+                state: "closed",
+              });
+            }
+
+      - name: Open or rate-limited update alert issue on genuine outage
         if: failure()
         uses: actions/github-script@v7
         with:
@@ -76,17 +120,21 @@ jobs:
             );
             const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
             if (existing) {
-              await github.rest.issues.createComment({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                issue_number: existing.number,
-                body: `Watchdog check failed again at ${new Date().toISOString()}.\nLogs: ${runUrl}`,
-              });
+              const updatedAtMs = Date.parse(existing.updated_at || existing.created_at);
+              const sixHoursMs = 6 * 60 * 60 * 1000;
+              if (!Number.isFinite(updatedAtMs) || Date.now() - updatedAtMs >= sixHoursMs) {
+                await github.rest.issues.createComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: existing.number,
+                  body: `Watchdog still detecting outage at ${new Date().toISOString()}.\nLogs: ${runUrl}`,
+                });
+              }
             } else {
               await github.rest.issues.create({
                 owner: context.repo.owner,
                 repo: context.repo.repo,
-                title: `[Alert] LoadVerify 24/7 Watchdog detected downtime`,
-                body: `Automated 10-minute health check failed at ${new Date().toISOString()}.\n\nLogs: ${runUrl}`,
+                title: "[Alert] LoadVerify 24/7 Watchdog detected downtime",
+                body: `Automated health check failed after 3 resilient retries at ${new Date().toISOString()}.\n\nLogs: ${runUrl}`,
               });
             }

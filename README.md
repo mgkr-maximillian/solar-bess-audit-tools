@@ -49,7 +49,7 @@ Open engineering reference, deterministic solar/BESS diagnostic equations, and a
 | **8,760-Hour BESS Dispatch CSV & Hourly SoC Profile Generator** | [/tools/solar-bess-8760-dispatch-csv-generator](https://loadverify.vercel.app/tools/solar-bess-8760-dispatch-csv-generator) |
 <!-- AUTO-SYNC-CALCULATORS:END -->
 
-> Live automated health checks & synced tool index: see [LIVE_STATUS.md](LIVE_STATUS.md).
+> Live automated health checks & synced tool index: see [LIVE_STATUS.md](LIVE_STATUS.md) · Live 24/7 Uptime Graph: [stats.uptimerobot.com/1IgB8Oygwe](https://stats.uptimerobot.com/1IgB8Oygwe) · Open Dataset Portal: [loadverify.vercel.app/datasets](https://loadverify.vercel.app/datasets) · Free Embeddable EPC Widget: [loadverify.vercel.app/embed/bess-sizing-calculator](https://loadverify.vercel.app/embed/bess-sizing-calculator) · RSS Feed: [loadverify.vercel.app/feed.xml](https://loadverify.vercel.app/feed.xml).
 
 ---
 

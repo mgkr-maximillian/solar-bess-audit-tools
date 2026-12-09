@@ -1,7 +1,7 @@
 # Solar PV & LFP BESS Engineering Reference + 8,760h Factory Sample Dataset
 
 [![Live Web Studio](https://img.shields.io/badge/Live_Studio-LoadVerify-0F5255?style=for-the-badge)](https://loadverify.vercel.app/studio)
-[![Free Calculators](https://img.shields.io/badge/13_Free_Calculators-Explore-0A0D0E?style=for-the-badge)](https://loadverify.vercel.app/tools)
+[![Free Calculators](https://img.shields.io/badge/30_Free_Calculators-Explore-0A0D0E?style=for-the-badge)](https://loadverify.vercel.app/tools)
 [![Zero Retention](https://img.shields.io/badge/Privacy-Zero--Retention_RAM-10B981?style=for-the-badge)](https://loadverify.vercel.app/privacy)
 
 Open engineering reference, deterministic solar/BESS diagnostic equations, and a realistic **8,760-hour commercial factory load & solar interval dataset** (`data/demo_factory_8760h.csv`) maintained by **[LoadVerify](https://loadverify.vercel.app)** — an independent, zero-retention browser workbench for Solar EPCs, industrial energy auditors, and facility engineers.
@@ -30,6 +30,23 @@ Open engineering reference, deterministic solar/BESS diagnostic equations, and a
 | **Free 15-Minute Utility Meter CSV & Excel Load Profile Analyzer** | [/tools/15-minute-interval-data-analyzer](https://loadverify.vercel.app/tools/15-minute-interval-data-analyzer) |
 | **คำนวณจุดคุ้มทุนโซลาร์เซลล์โรงงาน + แบตเตอรี่ LFP (คืนทุนกี่ปี)** | [/tools/solar-bess-roi-thailand](https://loadverify.vercel.app/tools/solar-bess-roi-thailand) |
 | **คำนวณแบตเตอรี่โซลาร์ BESS โรงงานเขต กฟน. (MEA TOU)** | [/tools/mea-tou-bess-bangkok-factory](https://loadverify.vercel.app/tools/mea-tou-bess-bangkok-factory) |
+| **Industrial Microgrid & Blackout Backup BESS Sizing Calculator** | [/tools/industrial-microgrid-bess-calculator](https://loadverify.vercel.app/tools/industrial-microgrid-bess-calculator) |
+| **California NEM 3.0 Commercial Solar + BESS Arbitrage Calculator** | [/tools/california-nem3-commercial-bess-roi](https://loadverify.vercel.app/tools/california-nem3-commercial-bess-roi) |
+| **Australia Commercial Solar + BESS Demand Tariff Calculator (AUD)** | [/tools/australia-commercial-solar-bess-calculator](https://loadverify.vercel.app/tools/australia-commercial-solar-bess-calculator) |
+| **LFP BESS Degradation & Levelized Cost of Storage (LCOS) Calculator** | [/tools/lfp-bess-degradation-lcos-calculator](https://loadverify.vercel.app/tools/lfp-bess-degradation-lcos-calculator) |
+| **คำนวณลดค่าความต้องการพลังไฟฟ้าสูงสุด (Peak Demand) โรงงานไทย** | [/tools/factory-peak-shaving-thailand-calculator](https://loadverify.vercel.app/tools/factory-peak-shaving-thailand-calculator) |
+| **Factory Peak Demand Charge & Load Factor Audit Calculator** | [/tools/factory-demand-charge-audit-calculator](https://loadverify.vercel.app/tools/factory-demand-charge-audit-calculator) |
+| **Solar EPC Bankable BESS Financial Model & White-Label PDF Generator** | [/tools/solar-epc-white-label-bess-proposal](https://loadverify.vercel.app/tools/solar-epc-white-label-bess-proposal) |
+| **Hospital & Data Center BESS Peak Shaving + Resilience Calculator** | [/tools/data-center-hospital-bess-peak-shaving](https://loadverify.vercel.app/tools/data-center-hospital-bess-peak-shaving) |
+| **Malaysia (TNB) & Singapore C&I Solar + BESS Maximum Demand Calculator** | [/tools/malaysia-tnb-md-solar-bess-calculator](https://loadverify.vercel.app/tools/malaysia-tnb-md-solar-bess-calculator) |
+| **Commercial Zero-Export Limiter & Solar Clipping Loss Audit** | [/tools/solar-zero-export-limiter-loss-audit](https://loadverify.vercel.app/tools/solar-zero-export-limiter-loss-audit) |
+| **ISO 50001 / ISO 50006 Industrial Energy Baseline & Standby Audit** | [/tools/iso-50001-industrial-baseload-audit](https://loadverify.vercel.app/tools/iso-50001-industrial-baseload-audit) |
+| **Fast Browser Alternative to PVsyst for C&I Solar + BESS Pre-Feasibility** | [/tools/pvsyst-bess-alternative-browser](https://loadverify.vercel.app/tools/pvsyst-bess-alternative-browser) |
+| **0.25C vs. 0.5C vs. 1.0C Commercial LFP BESS C-Rate Calculator** | [/tools/bess-c-rate-comparison-025c-05c-1c](https://loadverify.vercel.app/tools/bess-c-rate-comparison-025c-05c-1c) |
+| **UK Half-Hourly (HH) Meter Commercial Solar + BESS Calculator (GBP)** | [/tools/uk-half-hourly-meter-bess-calculator](https://loadverify.vercel.app/tools/uk-half-hourly-meter-bess-calculator) |
+| **Germany & EU Commercial BESS Peak Shaving Calculator (Gewerbespeicher · EUR)** | [/tools/germany-gewerbespeicher-peak-shaving-rechner](https://loadverify.vercel.app/tools/germany-gewerbespeicher-peak-shaving-rechner) |
+| **ตรวจสอบกันย้อนโซลาร์เซลล์โรงงาน (Zero-Export) แยกไฟตกจากอินเวอร์เตอร์** | [/tools/zero-export-solar-thailand-audit](https://loadverify.vercel.app/tools/zero-export-solar-thailand-audit) |
+| **8,760-Hour BESS Dispatch CSV & Hourly SoC Profile Generator** | [/tools/solar-bess-8760-dispatch-csv-generator](https://loadverify.vercel.app/tools/solar-bess-8760-dispatch-csv-generator) |
 <!-- AUTO-SYNC-CALCULATORS:END -->
 
 > Live automated health checks & synced tool index: see [LIVE_STATUS.md](LIVE_STATUS.md).
@@ -51,18 +68,28 @@ OffHours = (22:00..05:59 daily) U (all Sunday hours)
 Phantom_Waste_kWh = sum(max(0, Load_t - Percentile_10(OffHours)))
 ```
 
-### 3. 0.5C LFP BESS Peak-Shaving & 10-Year DCF NPV
-- **Round-Trip Efficiency:** `88%` · **Usable Window:** `10%–95% SoC (85% DoD)` · **C-Rate:** `0.5C (2-hr)`
-- **Annual Capacity Fade:** `2.5%/yr` · **Annual O&M:** `1.5% of CAPEX` · **Carbon Factor:** `0.45 kgCO2e/kWh`
-- **Monthly Peak Solver:** 10-step bisection peak shaving across 7 candidate sizes (`0` to `1,500 kWh`).
+### 3. Configurable C-Rate LFP BESS Peak-Shaving & 10-Year DCF
+- **Round-Trip Efficiency:** `88%` · **Usable Window:** `10%–95% SoC (85% DoD)` · **PCS C-Rate:** `0.25C / 0.5C / 1.0C` (`default 0.5C`)
+- **Annual Capacity Degradation:** Configurable `0.0%–5.0%/yr` (`default 2.0%/yr`) · **Annual O&M:** `1.5% of CAPEX` · **Carbon Factor:** `0.45 kgCO2e/kWh`
+- **Monthly Peak Solver:** 10-step bisection peak shaving across 7 candidate sizes (`0` to `1,500 kWh`), with full **8,760-hour optimal BESS Dispatch CSV** export in RAM.
+- Full equations & regional tariff guide: see **[METHODOLOGY.md](METHODOLOGY.md)**.
 
 ![LoadVerify 8760h Audit Studio Verdict](assets/03-studio-verdict-lfp2026.png)
 ![LoadVerify BESS Peak Shaving and 10-Year NPV](assets/04-studio-bess-financials.png)
 
 ---
 
-## Included Open Dataset (`data/demo_factory_8760h.csv`)
-A full synthetic 8,760-hour C&I factory interval dataset containing weekday shifts, Sunday zero-export curtailment spikes, overnight phantom standby load, and an embedded 5-day July inverter/string fault event—ready to test inside **[LoadVerify Audit Studio](https://loadverify.vercel.app/studio?tab=import)** or your own Python/Pandas notebooks.
+## Included Open Datasets (`data/`)
+All sample datasets are MIT-licensed and ready to drop directly into **[LoadVerify Audit Studio](https://loadverify.vercel.app/studio?tab=import)** (processed strictly in volatile RAM with zero retention) or your own Python/Pandas notebooks:
+
+| File | Description | Use Case |
+|---|---|---|
+| [`data/demo_factory_8760h.csv`](data/demo_factory_8760h.csv) | Full 8,760-hour C&I factory profile with Sunday zero-export clipping, overnight phantom load, and a 5-day July inverter/string fault | Complete annual forensic & 7-size BESS DCF audit |
+| [`data/thailand_pea_tou_15min_sample.csv`](data/thailand_pea_tou_15min_sample.csv) | 15-minute PEA/MEA TOU commercial factory export with utility metadata header rows & Sunday zero-export throttling | Thailand PEA/MEA TOU testing ([Open Thai Studio](https://loadverify.vercel.app/studio?preset=lfp2026&lang=th&currency=THB)) |
+| [`data/california_nem3_greenbutton_sample.csv`](data/california_nem3_greenbutton_sample.csv) | 15-minute Green Button commercial interval export with split Date/Time columns & 4–9 PM NEM 3.0 peak spikes | California NEM 3.0 solar + BESS arbitrage |
+| [`data/grid_only_peak_shaving_sample.csv`](data/grid_only_peak_shaving_sample.csv) | Grid-only factory hourly load profile (no solar column) with sharp daytime demand peaks and Sunday standby drift | Standalone peak shaving + ISO 50006 P10 audit |
+
+> **Scope:** LoadVerify is an independent pre-feasibility and forensic sanity-check workbench for preliminary screening only—not a PE-stamped electrical design.
 
 ## License
-Sample dataset and documentation in this repository are released under the **MIT License**.
+Sample datasets and documentation in this repository are released under the **MIT License**.

@@ -2,9 +2,9 @@ name: 24/7 Uptime Keep-Alive & Billing Watchdog
 
 on:
   schedule:
-    # Off-minute 14-min cadence (avoids :00/:15/:30/:45 global GitHub Actions spikes)
+    # Off-minute 10-min cadence (full 5-min jitter cushion below Render's 15-min idle sleep)
     # Runs on PUBLIC repo (unlimited free Linux minutes = $0/month, zero private-quota impact)
-    - cron: "4,18,32,46,58 * * * *"
+    - cron: "3,13,23,33,43,53 * * * *"
   workflow_dispatch:
 
 permissions:

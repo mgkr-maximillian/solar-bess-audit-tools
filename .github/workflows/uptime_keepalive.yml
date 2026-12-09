@@ -2,9 +2,9 @@ name: 24/7 Uptime Keep-Alive & Billing Watchdog
 
 on:
   schedule:
-    # Off-minute 10-min cadence (full 5-min jitter cushion below Render's 15-min idle sleep)
-    # Runs on PUBLIC repo (unlimited free Linux minutes = $0/month, zero private-quota impact)
-    - cron: "3,13,23,33,43,53 * * * *"
+    # Off-minute hourly deep-payload audit (Stripe billing_active + auto-issue alert).
+    # Primary 5-minute 24/7 Render keep-alive runs via dedicated external UptimeRobot ($0).
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:

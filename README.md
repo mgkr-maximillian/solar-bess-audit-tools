@@ -105,6 +105,7 @@ All sample datasets are MIT-licensed and ready to drop directly into **[LoadVeri
 | [`data/grid_only_peak_shaving_sample.csv`](data/grid_only_peak_shaving_sample.csv) | Grid-only factory hourly load profile (no solar column) with sharp daytime demand peaks and Sunday standby drift | Standalone peak shaving + ISO 50006 P10 audit |
 
 > **Scope:** LoadVerify is an independent pre-feasibility and forensic sanity-check workbench for preliminary screening only—not a PE-stamped electrical design.
+> **Official Support & Inquiries:** `loadverify.official@gmail.com`
 
 ## License
 Sample datasets and documentation in this repository are released under the **MIT License**.

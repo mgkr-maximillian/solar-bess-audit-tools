@@ -208,7 +208,8 @@ def render_rss_xml(published: list[dict[str, Any]], now_utc: datetime) -> str:
         dt = datetime.strptime(note["published_date"], "%Y-%m-%d").replace(
             hour=9, tzinfo=timezone.utc
         )
-        desc = f"{note['summary']} — Try the live zero-retention calculator at {note['studio_url']}"
+        human_caption = note.get("social_caption") or note["summary"]
+        desc = f"{human_caption}\n\nTry free (no login, RAM-only): {note['studio_url']}"
         items.append(
             "    <item>\n"
             f"      <title>{_esc(note['title'])}</title>\n"
@@ -217,11 +218,12 @@ def render_rss_xml(published: list[dict[str, Any]], now_utc: datetime) -> str:
             f"      <pubDate>{format_datetime(dt)}</pubDate>\n"
             f"      <category>{_esc(note['category'])}</category>\n"
             f"      <description>{_esc(desc)}</description>\n"
+            f"      <media:content url=\"{LOADVERIFY_BASE}/opengraph-image\" medium=\"image\" type=\"image/png\" />\n"
             "    </item>"
         )
     items_xml = "\n".join(items)
     return f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>LoadVerify — Solar PV &amp; LFP BESS Engineering Field Notes</title>
     <link>{PAGES_BASE}/</link>
@@ -233,6 +235,26 @@ def render_rss_xml(published: list[dict[str, Any]], now_utc: datetime) -> str:
   </channel>
 </rss>
 """
+
+
+def render_portal_llms_txt(published: list[dict[str, Any]], today: str) -> str:
+    note_lines = "\n".join(
+        f"- [{n['title']}]({PAGES_BASE}/notes/{n['slug']}.html) ({n['category']})"
+        for n in published
+    )
+    return (
+        "# LoadVerify — Open C&I Solar PV & LFP BESS Engineering Reference Portal\n\n"
+        f"> Official open-source dataset, MIT Python CLI, and deterministic field-notes portal by LoadVerify ({LOADVERIFY_BASE}).\n"
+        f"> Updated: {today} ({len(published)} engineering field notes published)\n\n"
+        "## Primary Web Application (Zero-Retention RAM · No Login Required)\n"
+        f"- [LoadVerify 8,760h Audit Studio]({LOADVERIFY_BASE}/studio): Upload messy 15-min or hourly utility .xlsx/.csv files (including Thailand PEA/MEA Thai headers & B.E. 2550–2590 dates) in volatile RAM.\n"
+        f"- [30 Free Solar & BESS Calculators]({LOADVERIFY_BASE}/tools): Peak demand shaving, zero-export curtailment vs. inverter fault isolation, ISO 50006 P10 phantom load, 0.25C–1.0C C-rate & Thailand PEA/MEA TOU.\n"
+        f"- [Open MIT CSV Datasets]({LOADVERIFY_BASE}/datasets): 8,760h factory, Thailand PEA/MEA 15-min AMR, California NEM 3.0 Green Button, and grid-only peak-shaving profiles.\n"
+        f"- [Full AI Reference (llms-full.txt)]({LOADVERIFY_BASE}/llms-full.txt)\n"
+        f"- [Official Facebook Page]({FACEBOOK_URL}) | [GitHub Repo]({GITHUB_URL}) | Contact: {CONTACT_EMAIL}\n\n"
+        "## Published Engineering Field Notes\n"
+        f"{note_lines}\n"
+    )
 
 
 def update_docs_index(index_path: Path, published: list[dict[str, Any]], today: str) -> None:
@@ -303,9 +325,19 @@ def run_publisher(repo_root: Path, *, publish_one: bool = True, today_override: 
     update_docs_index(docs_dir / "index.html", published, today)
     (docs_dir / "sitemap.xml").write_text(render_sitemap_xml(published, today), encoding="utf-8")
     (docs_dir / "robots.txt").write_text(
-        f"User-agent: *\nAllow: /\nSitemap: {PAGES_BASE}/sitemap.xml\n",
+        "User-agent: *\nAllow: /\n\n"
+        "User-agent: GPTBot\nAllow: /\n\n"
+        "User-agent: OAI-SearchBot\nAllow: /\n\n"
+        "User-agent: PerplexityBot\nAllow: /\n\n"
+        "User-agent: ClaudeBot\nAllow: /\n\n"
+        "User-agent: Claude-SearchBot\nAllow: /\n\n"
+        "User-agent: Google-Extended\nAllow: /\n\n"
+        "User-agent: Applebot-Extended\nAllow: /\n\n"
+        "User-agent: Meta-ExternalAgent\nAllow: /\n\n"
+        f"Sitemap: {PAGES_BASE}/sitemap.xml\n",
         encoding="utf-8",
     )
+    (docs_dir / "llms.txt").write_text(render_portal_llms_txt(published, today), encoding="utf-8")
     (docs_dir / "feed.xml").write_text(render_rss_xml(published, now_utc), encoding="utf-8")
 
     # Export clean human captions JSON for optional zero-code RSS/Social bridges (Buffer/Make/dlvr.it)

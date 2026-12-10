@@ -1,19 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>LoadVerify — Solar PV &amp; LFP BESS Engineering Field Notes</title>
     <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/</link>
     <atom:link href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/feed.xml" rel="self" type="application/rss+xml" />
     <description>Deterministic C&amp;I solar curtailment diagnostics, ISO 50006 phantom load audits, and LFP BESS peak-shaving engineering notes by LoadVerify.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:32:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:43:43 +0000</lastBuildDate>
     <item>
       <title>How to Separate True Zero-Export Solar Curtailment from Silent Inverter String Faults</title>
       <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/separate-zero-export-curtailment-from-inverter-faults.html</link>
       <guid isPermaLink="true">https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/separate-zero-export-curtailment-from-inverter-faults.html</guid>
       <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
       <category>Forensic Solar Diagnostics</category>
-      <description>Most commercial solar owners blame zero-export limiters when daytime yield drops—missing silent MPPT or string faults costing thousands per year. Here is the exact 5% peak grid import threshold test. — Try the live zero-retention calculator at https://loadverify.vercel.app/studio?tab=diagnostics</description>
+      <description>Before sizing a commercial battery on &#x27;curtailed solar,&#x27; run one simple sanity check on your 15-min meter CSV: was grid import actually pinned near zero during those hours? If not, you have an inverter fault—not zero-export clipping.
+
+Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=diagnostics</description>
+      <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
     </item>
     <item>
       <title>ทำไมโรงงานติดโซลาร์แล้วค่า Demand Charge กฟภ. (132.93 ฿/kW) ยังพุ่ง? วิธีเช็กจากไฟล์มิเตอร์ 15 นาที</title>
@@ -21,7 +24,10 @@
       <guid isPermaLink="true">https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/thailand-pea-tou-15min-demand-charge-bess-field-note.html</guid>
       <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
       <category>Thailand PEA/MEA TOU</category>
-      <description>สรุปหน้างานจริง: เมฆบังแดดแค่ 15 นาทีตอน 10 โมงเช้า ทำให้ค่าพีคทั้งเดือนของโรงงานดีดกลับไปเท่าเดิม วิศวกรคำนวณขนาดแบต LFP Peak Shaving จากไฟล์มิเตอร์ PEA พ.ศ. 2569 อย่างไรโดยไม่พังใน Excel — Try the live zero-retention calculator at https://loadverify.vercel.app/studio?preset=pea_tou_th&amp;lang=th</description>
+      <description>ปัญหาคลาสสิกของโรงงานไทยที่ติด Solar Rooftop: แดดดี 29 วัน แต่เมฆบังแค่ 15 นาทีตอน 10 โมง ค่า Demand Charge กฟภ. 132.93 ฿/kW ทั้งเดือนดีดกลับเท่าเดิม สรุปวิธีเช็กโหลด 15 นาทีและขนาดแบต LFP Peak Shaving ไว้ใน Field Note นี้ครับ
+
+Try free (no login, RAM-only): https://loadverify.vercel.app/studio?preset=pea_tou_th&amp;lang=th</description>
+      <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
     </item>
   </channel>
 </rss>

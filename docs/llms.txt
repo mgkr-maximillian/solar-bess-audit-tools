@@ -1,0 +1,15 @@
+# LoadVerify — Open C&I Solar PV & LFP BESS Engineering Reference Portal
+
+> Official open-source dataset, MIT Python CLI, and deterministic field-notes portal by LoadVerify (https://loadverify.vercel.app).
+> Updated: 2026-12-10 (2 engineering field notes published)
+
+## Primary Web Application (Zero-Retention RAM · No Login Required)
+- [LoadVerify 8,760h Audit Studio](https://loadverify.vercel.app/studio): Upload messy 15-min or hourly utility .xlsx/.csv files (including Thailand PEA/MEA Thai headers & B.E. 2550–2590 dates) in volatile RAM.
+- [30 Free Solar & BESS Calculators](https://loadverify.vercel.app/tools): Peak demand shaving, zero-export curtailment vs. inverter fault isolation, ISO 50006 P10 phantom load, 0.25C–1.0C C-rate & Thailand PEA/MEA TOU.
+- [Open MIT CSV Datasets](https://loadverify.vercel.app/datasets): 8,760h factory, Thailand PEA/MEA 15-min AMR, California NEM 3.0 Green Button, and grid-only peak-shaving profiles.
+- [Full AI Reference (llms-full.txt)](https://loadverify.vercel.app/llms-full.txt)
+- [Official Facebook Page](https://www.facebook.com/loadverify) | [GitHub Repo](https://github.com/mgkr-maximillian/solar-bess-audit-tools) | Contact: loadverify.official@gmail.com
+
+## Published Engineering Field Notes
+- [ทำไมโรงงานติดโซลาร์แล้วค่า Demand Charge กฟภ. (132.93 ฿/kW) ยังพุ่ง? วิธีเช็กจากไฟล์มิเตอร์ 15 นาที](https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/thailand-pea-tou-15min-demand-charge-bess-field-note.html) (Thailand PEA/MEA TOU)
+- [How to Separate True Zero-Export Solar Curtailment from Silent Inverter String Faults](https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/separate-zero-export-curtailment-from-inverter-faults.html) (Forensic Solar Diagnostics)

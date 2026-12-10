@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>LoadVerify — Solar PV &amp; LFP BESS Engineering Field Notes</title>
+    <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/</link>
+    <atom:link href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Deterministic C&amp;I solar curtailment diagnostics, ISO 50006 phantom load audits, and LFP BESS peak-shaving engineering notes by LoadVerify.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 10 Dec 2026 12:32:55 +0000</lastBuildDate>
+    <item>
+      <title>How to Separate True Zero-Export Solar Curtailment from Silent Inverter String Faults</title>
+      <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/separate-zero-export-curtailment-from-inverter-faults.html</link>
+      <guid isPermaLink="true">https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/separate-zero-export-curtailment-from-inverter-faults.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Forensic Solar Diagnostics</category>
+      <description>Most commercial solar owners blame zero-export limiters when daytime yield drops—missing silent MPPT or string faults costing thousands per year. Here is the exact 5% peak grid import threshold test. — Try the live zero-retention calculator at https://loadverify.vercel.app/studio?tab=diagnostics</description>
+    </item>
+    <item>
+      <title>ทำไมโรงงานติดโซลาร์แล้วค่า Demand Charge กฟภ. (132.93 ฿/kW) ยังพุ่ง? วิธีเช็กจากไฟล์มิเตอร์ 15 นาที</title>
+      <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/thailand-pea-tou-15min-demand-charge-bess-field-note.html</link>
+      <guid isPermaLink="true">https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/thailand-pea-tou-15min-demand-charge-bess-field-note.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Thailand PEA/MEA TOU</category>
+      <description>สรุปหน้างานจริง: เมฆบังแดดแค่ 15 นาทีตอน 10 โมงเช้า ทำให้ค่าพีคทั้งเดือนของโรงงานดีดกลับไปเท่าเดิม วิศวกรคำนวณขนาดแบต LFP Peak Shaving จากไฟล์มิเตอร์ PEA พ.ศ. 2569 อย่างไรโดยไม่พังใน Excel — Try the live zero-retention calculator at https://loadverify.vercel.app/studio?preset=pea_tou_th&amp;lang=th</description>
+    </item>
+  </channel>
+</rss>

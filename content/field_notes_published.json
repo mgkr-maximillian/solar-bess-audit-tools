@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "thailand-pea-tou-15min-demand-charge-bess-field-note",
+    "lang": "th",
+    "category": "Thailand PEA/MEA TOU",
+    "title": "ทำไมโรงงานติดโซลาร์แล้วค่า Demand Charge กฟภ. (132.93 ฿/kW) ยังพุ่ง? วิธีเช็กจากไฟล์มิเตอร์ 15 นาที",
+    "summary": "สรุปหน้างานจริง: เมฆบังแดดแค่ 15 นาทีตอน 10 โมงเช้า ทำให้ค่าพีคทั้งเดือนของโรงงานดีดกลับไปเท่าเดิม วิศวกรคำนวณขนาดแบต LFP Peak Shaving จากไฟล์มิเตอร์ PEA พ.ศ. 2569 อย่างไรโดยไม่พังใน Excel",
+    "embed_slug": "pea-tou-bess-thailand",
+    "studio_url": "https://loadverify.vercel.app/studio?preset=pea_tou_th&lang=th",
+    "tool_url": "https://loadverify.vercel.app/tools/pea-tou-bess-thailand",
+    "takeaways": [
+      "ค่าความต้องการพลังไฟฟ้าสูงสุด (Demand Charge กฟภ./กฟน. 22–33 kV ที่ 132.93 บาท/kW-เดือน) คิดจากค่าเฉลี่ยสูงสุดเพียง 15 นาทีเดียวในช่วง On-Peak (09:00–22:00 จันทร์–ศุกร์)",
+      "โซลาร์เซลล์อย่างเดียวไม่สามารถการันตีการตัดยอดพีคได้ 100% เพราะหากเมฆบังแดดเพียง 15 นาทีในช่วงเครื่องจักรเดินพร้อมกัน ค่า Demand Charge ทั้งเดือนจะดีดกลับไปที่พีคเดิมทันที",
+      "การคำนวณ BESS Peak Shaving ที่แม่นยำต้องแยก Power PCS (kW) ออกจากความจุแบต (kWh) ด้วย C-Rate ที่ถูกต้อง (0.5C หรือ 1.0C) และจำลองบนข้อมูลโหลดจริง 8,760 ชั่วโมง"
+    ],
+    "formula": "Annual_DC_Savings_THB = sum_m(Peak_Before_m - Peak_After_m) * 132.93 THB/kW",
+    "social_caption": "ปัญหาคลาสสิกของโรงงานไทยที่ติด Solar Rooftop: แดดดี 29 วัน แต่เมฆบังแค่ 15 นาทีตอน 10 โมง ค่า Demand Charge กฟภ. 132.93 ฿/kW ทั้งเดือนดีดกลับเท่าเดิม สรุปวิธีเช็กโหลด 15 นาทีและขนาดแบต LFP Peak Shaving ไว้ใน Field Note นี้ครับ",
+    "published_date": "2026-12-10"
+  },
+  {
+    "slug": "separate-zero-export-curtailment-from-inverter-faults",
+    "lang": "en",
+    "category": "Forensic Solar Diagnostics",
+    "title": "How to Separate True Zero-Export Solar Curtailment from Silent Inverter String Faults",
+    "summary": "Most commercial solar owners blame zero-export limiters when daytime yield drops—missing silent MPPT or string faults costing thousands per year. Here is the exact 5% peak grid import threshold test.",
+    "embed_slug": "solar-curtailment-analyzer",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=diagnostics",
+    "tool_url": "https://loadverify.vercel.app/tools/solar-curtailment-analyzer",
+    "takeaways": [
+      "Never treat the entire gap between clear-sky solar potential and actual generation as recoverable BESS energy—only hours where grid import is pinned near zero (<= 5% of site peak) are true zero-export curtailment.",
+      "When grid import stays high while solar output sits significantly below the P95 clear-sky envelope, the factory is experiencing an equipment fault, breaker trip, or heavy soiling—not zero-export throttling.",
+      "Fixing non-technical inverter drops first routinely pays back in weeks, whereas sizing a battery on misclassified fault energy inflates CAPEX and destroys 10-year NPV."
+    ],
+    "formula": "If Grid_Import_t <= 0.05 * Peak_Grid -> Real Zero-Export Curtailment; Else -> Inverter/String Fault",
+    "social_caption": "Before sizing a commercial battery on 'curtailed solar,' run one simple sanity check on your 15-min meter CSV: was grid import actually pinned near zero during those hours? If not, you have an inverter fault—not zero-export clipping.",
+    "published_date": "2026-12-10"
+  }
+]

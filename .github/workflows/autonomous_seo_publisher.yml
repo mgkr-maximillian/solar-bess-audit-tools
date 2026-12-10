@@ -1,0 +1,39 @@
+name: 24/7 Cloud Autonomous SEO Field-Notes Publisher
+
+on:
+  schedule:
+    # Publishes 1 fresh, deeply useful engineering Field Note every Mon / Wed / Fri at 02:30 UTC (09:30 Bangkok)
+    # Runs 100% in Microsoft/GitHub Cloud ($0 unlimited public repo minutes, PC completely OFF)
+    - cron: "30 2 * * 1,3,5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-field-note:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run autonomous SEO field-notes publisher (zero dependencies)
+        run: python scripts/autonomous_seo_publisher.py
+
+      - name: Run publisher unit tests to guarantee zero broken XML/HTML
+        run: python -m unittest discover -s tests -p "test_*.py" -v
+
+      - name: Commit & push updated GitHub Pages portal, sitemap.xml & RSS feed.xml
+        run: |
+          git config user.name "LoadVerify Bot"
+          git config user.email "289610896+mgkr-maximillian@users.noreply.github.com"
+          git add content/ docs/
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+            exit 0
+          fi
+          git commit -m "seo: auto-publish engineering field note, sitemap.xml & RSS feed"
+          git push origin HEAD:main

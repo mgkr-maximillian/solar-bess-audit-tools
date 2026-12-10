@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mgkr-maximillian.github.io/solar-bess-audit-tools/sitemap.xml

@@ -1,0 +1,25 @@
+{
+  "updated_utc": "2026-12-10T12:32:55.940932+00:00",
+  "items": [
+    {
+      "slug": "separate-zero-export-curtailment-from-inverter-faults",
+      "lang": "en",
+      "published_date": "2026-12-10",
+      "title": "How to Separate True Zero-Export Solar Curtailment from Silent Inverter String Faults",
+      "caption": "Before sizing a commercial battery on 'curtailed solar,' run one simple sanity check on your 15-min meter CSV: was grid import actually pinned near zero during those hours? If not, you have an inverter fault—not zero-export clipping.",
+      "article_url": "https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/separate-zero-export-curtailment-from-inverter-faults.html",
+      "studio_url": "https://loadverify.vercel.app/studio?tab=diagnostics",
+      "facebook_page": "https://www.facebook.com/loadverify"
+    },
+    {
+      "slug": "thailand-pea-tou-15min-demand-charge-bess-field-note",
+      "lang": "th",
+      "published_date": "2026-12-10",
+      "title": "ทำไมโรงงานติดโซลาร์แล้วค่า Demand Charge กฟภ. (132.93 ฿/kW) ยังพุ่ง? วิธีเช็กจากไฟล์มิเตอร์ 15 นาที",
+      "caption": "ปัญหาคลาสสิกของโรงงานไทยที่ติด Solar Rooftop: แดดดี 29 วัน แต่เมฆบังแค่ 15 นาทีตอน 10 โมง ค่า Demand Charge กฟภ. 132.93 ฿/kW ทั้งเดือนดีดกลับเท่าเดิม สรุปวิธีเช็กโหลด 15 นาทีและขนาดแบต LFP Peak Shaving ไว้ใน Field Note นี้ครับ",
+      "article_url": "https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/thailand-pea-tou-15min-demand-charge-bess-field-note.html",
+      "studio_url": "https://loadverify.vercel.app/studio?preset=pea_tou_th&lang=th",
+      "facebook_page": "https://www.facebook.com/loadverify"
+    }
+  ]
+}

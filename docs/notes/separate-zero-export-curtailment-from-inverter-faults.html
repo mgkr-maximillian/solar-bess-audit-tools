@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Separate True Zero-Export Solar Curtailment from Silent Inverter String Faults | LoadVerify Engineering Field Notes</title>
+  <meta name="description" content="Most commercial solar owners blame zero-export limiters when daytime yield drops—missing silent MPPT or string faults costing thousands per year. Here is the exact 5% peak grid import threshold test." />
+  <link rel="canonical" href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/separate-zero-export-curtailment-from-inverter-faults.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="How to Separate True Zero-Export Solar Curtailment from Silent Inverter String Faults" />
+  <meta property="og:description" content="Most commercial solar owners blame zero-export limiters when daytime yield drops—missing silent MPPT or string faults costing thousands per year. Here is the exact 5% peak grid import threshold test." />
+  <meta property="og:url" content="https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/separate-zero-export-curtailment-from-inverter-faults.html" />
+  <meta property="og:image" content="https://loadverify.vercel.app/opengraph-image" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to Separate True Zero-Export Solar Curtailment from Silent Inverter String Faults", "description": "Most commercial solar owners blame zero-export limiters when daytime yield drops—missing silent MPPT or string faults costing thousands per year. Here is the exact 5% peak grid import threshold test.", "inLanguage": "en", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "mainEntityOfPage": "https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/separate-zero-export-curtailment-from-inverter-faults.html", "author": {"@type": "Organization", "name": "LoadVerify", "url": "https://loadverify.vercel.app", "email": "loadverify.official@gmail.com", "sameAs": ["https://github.com/mgkr-maximillian/solar-bess-audit-tools", "https://www.facebook.com/loadverify"]}, "publisher": {"@type": "Organization", "name": "LoadVerify", "url": "https://loadverify.vercel.app"}}</script>
+  <style>
+    :root { --bg:#F8F8F6; --card:#FFFFFF; --ink:#0A0D0E; --muted:#4A5759; --pine:#0F5255; --border:#D4DCDA; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"IBM Plex Sans","Segoe UI",sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+    header { background:#0A0D0E; color:#fff; padding:16px 20px; border-bottom:1px solid rgba(255,255,255,0.1); }
+    .wrap { max-width:920px; margin:0 auto; padding:0 20px; }
+    .nav { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .nav a { color:#fff; text-decoration:none; font-size:13px; font-weight:600; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+    .cta { background:#7EE8CE; color:#0A0D0E !important; padding:7px 14px; border-radius:999px; font-weight:700; }
+    main { padding:36px 0 64px; }
+    .eyebrow { font-family:ui-monospace,monospace; font-size:11px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--pine); margin-bottom:10px; }
+    h1 { font-size:32px; line-height:1.18; letter-spacing:-0.025em; margin:0 0 14px; }
+    .lead { font-size:16px; color:var(--muted); margin:0 0 24px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px 24px; margin-bottom:20px; }
+    .card h2 { font-size:18px; margin:0 0 12px; letter-spacing:-0.015em; }
+    ul { margin:0; padding-left:20px; }
+    li { margin-bottom:10px; color:#1E2A2C; }
+    pre { background:#0A0D0E; color:#7EE8CE; padding:14px 16px; border-radius:10px; overflow-x:auto; font-size:13px; margin:0; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+    .btn { display:inline-block; padding:10px 16px; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; border:1px solid var(--border); color:var(--ink); background:#fff; }
+    .btn-primary { background:var(--pine); border-color:var(--pine); color:#fff; }
+    footer { border-top:1px solid var(--border); background:#fff; padding:20px 0; font-size:12px; color:var(--muted); }
+    footer a { color:var(--pine); text-decoration:none; font-weight:600; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/">● LoadVerify Engineering Field Notes</a>
+      <div class="nav-links">
+        <a href="https://loadverify.vercel.app/tools" target="_blank" rel="noopener">30 Free Calculators</a>
+        <a href="https://loadverify.vercel.app/datasets" target="_blank" rel="noopener">Open CSV Datasets</a>
+        <a href="https://www.facebook.com/loadverify" target="_blank" rel="noopener me">Facebook</a>
+        <a class="cta" href="https://loadverify.vercel.app/studio?tab=diagnostics" target="_blank" rel="noopener">Open 8,760h Studio →</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="eyebrow">Forensic Solar Diagnostics · Published 2026-12-10</div>
+    <h1>How to Separate True Zero-Export Solar Curtailment from Silent Inverter String Faults</h1>
+    <p class="lead">Most commercial solar owners blame zero-export limiters when daytime yield drops—missing silent MPPT or string faults costing thousands per year. Here is the exact 5% peak grid import threshold test.</p>
+
+    <section class="card">
+      <h2>Key Engineering Findings</h2>
+      <ul>
+        <li>Never treat the entire gap between clear-sky solar potential and actual generation as recoverable BESS energy—only hours where grid import is pinned near zero (&lt;= 5% of site peak) are true zero-export curtailment.</li>
+        <li>When grid import stays high while solar output sits significantly below the P95 clear-sky envelope, the factory is experiencing an equipment fault, breaker trip, or heavy soiling—not zero-export throttling.</li>
+        <li>Fixing non-technical inverter drops first routinely pays back in weeks, whereas sizing a battery on misclassified fault energy inflates CAPEX and destroys 10-year NPV.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Deterministic Governing Equation</h2>
+      <pre>If Grid_Import_t &lt;= 0.05 * Peak_Grid -&gt; Real Zero-Export Curtailment; Else -&gt; Inverter/String Fault</pre>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://loadverify.vercel.app/studio?tab=diagnostics" target="_blank" rel="noopener">Run Your 15-Min Meter CSV Free (RAM-Only) →</a>
+        <a class="btn" href="https://loadverify.vercel.app/tools/solar-curtailment-analyzer" target="_blank" rel="noopener">Open Full Calculator Page</a>
+        <a class="btn" href="https://www.facebook.com/loadverify" target="_blank" rel="noopener me">Discuss on Facebook (facebook.com/loadverify)</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Live Interactive Pre-Feasibility Calculator</h2>
+      <iframe
+        src="https://loadverify.vercel.app/embed/solar-curtailment-analyzer"
+        title="How to Separate True Zero-Export Solar Curtailment from Silent Inverter String Faults — Interactive Calculator"
+        width="100%"
+        height="560"
+        style="border:0;border-radius:12px;overflow:hidden;"
+        loading="lazy"
+      ></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Published by <a href="https://loadverify.vercel.app" target="_blank" rel="noopener">LoadVerify</a> ·
+      <a href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/">All Field Notes</a> ·
+      <a href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/feed.xml">RSS 2.0 Feed</a> ·
+      <a href="https://www.facebook.com/loadverify" target="_blank" rel="noopener me">facebook.com/loadverify</a> ·
+      <a href="https://stats.uptimerobot.com/1IgB8Oygwe" target="_blank" rel="noopener">24/7 Live Uptime</a> ·
+      Contact: loadverify.official@gmail.com
+    </div>
+  </footer>
+</body>
+</html>

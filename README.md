@@ -3,6 +3,7 @@
 [![Live Web Studio](https://img.shields.io/badge/Live_Studio-LoadVerify-0F5255?style=for-the-badge)](https://loadverify.vercel.app/studio)
 [![Free Calculators](https://img.shields.io/badge/30_Free_Calculators-Explore-0A0D0E?style=for-the-badge)](https://loadverify.vercel.app/tools)
 [![Zero Retention](https://img.shields.io/badge/Privacy-Zero--Retention_RAM-10B981?style=for-the-badge)](https://loadverify.vercel.app/privacy)
+[![Facebook Community](https://img.shields.io/badge/Facebook-loadverify-1877F2?style=for-the-badge)](https://www.facebook.com/loadverify)
 
 Open engineering reference, deterministic solar/BESS diagnostic equations, and a realistic **8,760-hour commercial factory load & solar interval dataset** (`data/demo_factory_8760h.csv`) maintained by **[LoadVerify](https://loadverify.vercel.app)** — an independent, zero-retention browser workbench for Solar EPCs, industrial energy auditors, and facility engineers.
 
@@ -105,7 +106,7 @@ All sample datasets are MIT-licensed and ready to drop directly into **[LoadVeri
 | [`data/grid_only_peak_shaving_sample.csv`](data/grid_only_peak_shaving_sample.csv) | Grid-only factory hourly load profile (no solar column) with sharp daytime demand peaks and Sunday standby drift | Standalone peak shaving + ISO 50006 P10 audit |
 
 > **Scope:** LoadVerify is an independent pre-feasibility and forensic sanity-check workbench for preliminary screening only—not a PE-stamped electrical design.
-> **Official Support & Inquiries:** `loadverify.official@gmail.com`
+> **Official Support & Inquiries:** `loadverify.official@gmail.com` · **Facebook Page:** [facebook.com/loadverify](https://www.facebook.com/loadverify)
 
 ## License
 Sample datasets and documentation in this repository are released under the **MIT License**.

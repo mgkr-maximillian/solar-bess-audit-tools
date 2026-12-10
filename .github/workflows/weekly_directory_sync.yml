@@ -26,7 +26,7 @@ jobs:
       - name: Commit & push updated directory and live status
         run: |
           git config user.name "LoadVerify Bot"
-          git config user.email "loadverify.official@gmail.com"
+          git config user.email "289610896+mgkr-maximillian@users.noreply.github.com"
           git add README.md LIVE_STATUS.md
           if git diff --cached --quiet; then
             echo "No updates needed."

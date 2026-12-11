@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Finding Hidden Factory Overnight &amp; Sunday Standby Waste with the ISO 50006 P10 Baseline | LoadVerify Engineering Field Notes</title>
+  <meta name="description" content="Compressed-air leaks, idle chillers, and forgotten HVAC schedules silently burn 8–18% of annual factory electricity during off-hours. Learn how the 10th-percentile off-hour benchmark isolates zero-CAPEX savings." />
+  <link rel="canonical" href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/iso-50006-p10-sunday-phantom-load-factory-audit.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Finding Hidden Factory Overnight &amp; Sunday Standby Waste with the ISO 50006 P10 Baseline" />
+  <meta property="og:description" content="Compressed-air leaks, idle chillers, and forgotten HVAC schedules silently burn 8–18% of annual factory electricity during off-hours. Learn how the 10th-percentile off-hour benchmark isolates zero-CAPEX savings." />
+  <meta property="og:url" content="https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/iso-50006-p10-sunday-phantom-load-factory-audit.html" />
+  <meta property="og:image" content="https://loadverify.vercel.app/opengraph-image" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Finding Hidden Factory Overnight & Sunday Standby Waste with the ISO 50006 P10 Baseline", "description": "Compressed-air leaks, idle chillers, and forgotten HVAC schedules silently burn 8–18% of annual factory electricity during off-hours. Learn how the 10th-percentile off-hour benchmark isolates zero-CAPEX savings.", "inLanguage": "en", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "mainEntityOfPage": "https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/iso-50006-p10-sunday-phantom-load-factory-audit.html", "author": {"@type": "Organization", "name": "LoadVerify", "url": "https://loadverify.vercel.app", "email": "loadverify.official@gmail.com", "sameAs": ["https://github.com/mgkr-maximillian/solar-bess-audit-tools", "https://www.facebook.com/loadverify"]}, "publisher": {"@type": "Organization", "name": "LoadVerify", "url": "https://loadverify.vercel.app"}}</script>
+  <style>
+    :root { --bg:#F8F8F6; --card:#FFFFFF; --ink:#0A0D0E; --muted:#4A5759; --pine:#0F5255; --border:#D4DCDA; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"IBM Plex Sans","Segoe UI",sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+    header { background:#0A0D0E; color:#fff; padding:16px 20px; border-bottom:1px solid rgba(255,255,255,0.1); }
+    .wrap { max-width:920px; margin:0 auto; padding:0 20px; }
+    .nav { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .nav a { color:#fff; text-decoration:none; font-size:13px; font-weight:600; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+    .cta { background:#7EE8CE; color:#0A0D0E !important; padding:7px 14px; border-radius:999px; font-weight:700; }
+    main { padding:36px 0 64px; }
+    .eyebrow { font-family:ui-monospace,monospace; font-size:11px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--pine); margin-bottom:10px; }
+    h1 { font-size:32px; line-height:1.18; letter-spacing:-0.025em; margin:0 0 14px; }
+    .lead { font-size:16px; color:var(--muted); margin:0 0 24px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px 24px; margin-bottom:20px; }
+    .card h2 { font-size:18px; margin:0 0 12px; letter-spacing:-0.015em; }
+    ul { margin:0; padding-left:20px; }
+    li { margin-bottom:10px; color:#1E2A2C; }
+    pre { background:#0A0D0E; color:#7EE8CE; padding:14px 16px; border-radius:10px; overflow-x:auto; font-size:13px; margin:0; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+    .btn { display:inline-block; padding:10px 16px; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; border:1px solid var(--border); color:var(--ink); background:#fff; }
+    .btn-primary { background:var(--pine); border-color:var(--pine); color:#fff; }
+    footer { border-top:1px solid var(--border); background:#fff; padding:20px 0; font-size:12px; color:var(--muted); }
+    footer a { color:var(--pine); text-decoration:none; font-weight:600; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/">● LoadVerify Engineering Field Notes</a>
+      <div class="nav-links">
+        <a href="https://loadverify.vercel.app/tools" target="_blank" rel="noopener">30 Free Calculators</a>
+        <a href="https://loadverify.vercel.app/datasets" target="_blank" rel="noopener">Open CSV Datasets</a>
+        <a href="https://www.facebook.com/loadverify" target="_blank" rel="noopener me">Facebook</a>
+        <a class="cta" href="https://loadverify.vercel.app/studio?tab=diagnostics" target="_blank" rel="noopener">Open 8,760h Studio →</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="eyebrow">ISO 50006 Energy Audits · Published 2026-12-11</div>
+    <h1>Finding Hidden Factory Overnight &amp; Sunday Standby Waste with the ISO 50006 P10 Baseline</h1>
+    <p class="lead">Compressed-air leaks, idle chillers, and forgotten HVAC schedules silently burn 8–18% of annual factory electricity during off-hours. Learn how the 10th-percentile off-hour benchmark isolates zero-CAPEX savings.</p>
+
+    <section class="card">
+      <h2>Key Engineering Findings</h2>
+      <ul>
+        <li>The 10th percentile (P10) of overnight (22:00–05:59) and Sunday load establishes the facility&#x27;s true achievable idle floor without guessing equipment schedules.</li>
+        <li>Any off-hour interval exceeding the P10 floor quantifies avoidable phantom standby waste that can be eliminated operationally before committing capital to storage.</li>
+        <li>In 8,760-hour industrial audits, fixing phantom load often unlocks more Year-1 cashflow per dollar than any hardware retrofit.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Deterministic Governing Equation</h2>
+      <pre>Phantom_Waste_kWh = sum_{t in OffHours}(max(0, Load_t - Percentile_10(OffHours)))</pre>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://loadverify.vercel.app/studio?tab=diagnostics" target="_blank" rel="noopener">Run Your 15-Min Meter CSV Free (RAM-Only) →</a>
+        <a class="btn" href="https://loadverify.vercel.app/tools/iso-50006-phantom-load" target="_blank" rel="noopener">Open Full Calculator Page</a>
+        <a class="btn" href="https://www.facebook.com/loadverify" target="_blank" rel="noopener me">Discuss on Facebook (facebook.com/loadverify)</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Live Interactive Pre-Feasibility Calculator</h2>
+      <iframe
+        src="https://loadverify.vercel.app/embed/iso-50006-phantom-load"
+        title="Finding Hidden Factory Overnight &amp; Sunday Standby Waste with the ISO 50006 P10 Baseline — Interactive Calculator"
+        width="100%"
+        height="560"
+        style="border:0;border-radius:12px;overflow:hidden;"
+        loading="lazy"
+      ></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Published by <a href="https://loadverify.vercel.app" target="_blank" rel="noopener">LoadVerify</a> ·
+      <a href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/">All Field Notes</a> ·
+      <a href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/feed.xml">RSS 2.0 Feed</a> ·
+      <a href="https://www.facebook.com/loadverify" target="_blank" rel="noopener me">facebook.com/loadverify</a> ·
+      <a href="https://stats.uptimerobot.com/1IgB8Oygwe" target="_blank" rel="noopener">24/7 Live Uptime</a> ·
+      Contact: loadverify.official@gmail.com
+    </div>
+  </footer>
+</body>
+</html>

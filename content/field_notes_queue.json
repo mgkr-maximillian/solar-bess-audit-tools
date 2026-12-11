@@ -1,22 +1,5 @@
 [
   {
-    "slug": "iso-50006-p10-sunday-phantom-load-factory-audit",
-    "lang": "en",
-    "category": "ISO 50006 Energy Audits",
-    "title": "Finding Hidden Factory Overnight & Sunday Standby Waste with the ISO 50006 P10 Baseline",
-    "summary": "Compressed-air leaks, idle chillers, and forgotten HVAC schedules silently burn 8–18% of annual factory electricity during off-hours. Learn how the 10th-percentile off-hour benchmark isolates zero-CAPEX savings.",
-    "embed_slug": "iso-50006-phantom-load",
-    "studio_url": "https://loadverify.vercel.app/studio?tab=diagnostics",
-    "tool_url": "https://loadverify.vercel.app/tools/iso-50006-phantom-load",
-    "takeaways": [
-      "The 10th percentile (P10) of overnight (22:00–05:59) and Sunday load establishes the facility's true achievable idle floor without guessing equipment schedules.",
-      "Any off-hour interval exceeding the P10 floor quantifies avoidable phantom standby waste that can be eliminated operationally before committing capital to storage.",
-      "In 8,760-hour industrial audits, fixing phantom load often unlocks more Year-1 cashflow per dollar than any hardware retrofit."
-    ],
-    "formula": "Phantom_Waste_kWh = sum_{t in OffHours}(max(0, Load_t - Percentile_10(OffHours)))",
-    "social_caption": "Before buying hardware for an industrial plant, check the ISO 50006 P10 off-hour baseline. Overnight compressed-air leaks and Sunday idle chillers routinely waste more money than a new BESS saves in Year 1."
-  },
-  {
     "slug": "c-rate-025c-05c-1c-commercial-lfp-bess-sizing",
     "lang": "en",
     "category": "BESS Architecture",

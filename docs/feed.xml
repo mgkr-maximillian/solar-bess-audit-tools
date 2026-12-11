@@ -6,7 +6,18 @@
     <atom:link href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/feed.xml" rel="self" type="application/rss+xml" />
     <description>Deterministic C&amp;I solar curtailment diagnostics, ISO 50006 phantom load audits, and LFP BESS peak-shaving engineering notes by LoadVerify.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:43:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:33:38 +0000</lastBuildDate>
+    <item>
+      <title>Finding Hidden Factory Overnight &amp; Sunday Standby Waste with the ISO 50006 P10 Baseline</title>
+      <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/iso-50006-p10-sunday-phantom-load-factory-audit.html</link>
+      <guid isPermaLink="true">https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/iso-50006-p10-sunday-phantom-load-factory-audit.html</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+      <category>ISO 50006 Energy Audits</category>
+      <description>Before buying hardware for an industrial plant, check the ISO 50006 P10 off-hour baseline. Overnight compressed-air leaks and Sunday idle chillers routinely waste more money than a new BESS saves in Year 1.
+
+Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=diagnostics</description>
+      <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
+    </item>
     <item>
       <title>How to Separate True Zero-Export Solar Curtailment from Silent Inverter String Faults</title>
       <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/separate-zero-export-curtailment-from-inverter-faults.html</link>

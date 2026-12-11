@@ -1,6 +1,16 @@
 {
-  "updated_utc": "2026-12-10T12:43:43.374220+00:00",
+  "updated_utc": "2026-12-11T18:33:38.451413+00:00",
   "items": [
+    {
+      "slug": "iso-50006-p10-sunday-phantom-load-factory-audit",
+      "lang": "en",
+      "published_date": "2026-12-11",
+      "title": "Finding Hidden Factory Overnight & Sunday Standby Waste with the ISO 50006 P10 Baseline",
+      "caption": "Before buying hardware for an industrial plant, check the ISO 50006 P10 off-hour baseline. Overnight compressed-air leaks and Sunday idle chillers routinely waste more money than a new BESS saves in Year 1.",
+      "article_url": "https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/iso-50006-p10-sunday-phantom-load-factory-audit.html",
+      "studio_url": "https://loadverify.vercel.app/studio?tab=diagnostics",
+      "facebook_page": "https://www.facebook.com/loadverify"
+    },
     {
       "slug": "separate-zero-export-curtailment-from-inverter-faults",
       "lang": "en",

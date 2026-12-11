@@ -1,7 +1,7 @@
 # LoadVerify — Open C&I Solar PV & LFP BESS Engineering Reference Portal
 
 > Official open-source dataset, MIT Python CLI, and deterministic field-notes portal by LoadVerify (https://loadverify.vercel.app).
-> Updated: 2026-12-10 (2 engineering field notes published)
+> Updated: 2026-12-11 (3 engineering field notes published)
 
 ## Primary Web Application (Zero-Retention RAM · No Login Required)
 - [LoadVerify 8,760h Audit Studio](https://loadverify.vercel.app/studio): Upload messy 15-min or hourly utility .xlsx/.csv files (including Thailand PEA/MEA Thai headers & B.E. 2550–2590 dates) in volatile RAM.
@@ -13,3 +13,4 @@
 ## Published Engineering Field Notes
 - [ทำไมโรงงานติดโซลาร์แล้วค่า Demand Charge กฟภ. (132.93 ฿/kW) ยังพุ่ง? วิธีเช็กจากไฟล์มิเตอร์ 15 นาที](https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/thailand-pea-tou-15min-demand-charge-bess-field-note.html) (Thailand PEA/MEA TOU)
 - [How to Separate True Zero-Export Solar Curtailment from Silent Inverter String Faults](https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/separate-zero-export-curtailment-from-inverter-faults.html) (Forensic Solar Diagnostics)
+- [Finding Hidden Factory Overnight & Sunday Standby Waste with the ISO 50006 P10 Baseline](https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/iso-50006-p10-sunday-phantom-load-factory-audit.html) (ISO 50006 Energy Audits)

@@ -1,6 +1,16 @@
 {
-  "updated_utc": "2026-12-11T18:33:38.451413+00:00",
+  "updated_utc": "2026-12-14T17:53:18.002225+00:00",
   "items": [
+    {
+      "slug": "c-rate-025c-05c-1c-commercial-lfp-bess-sizing",
+      "lang": "en",
+      "published_date": "2026-12-14",
+      "title": "0.25C vs. 0.5C vs. 1.0C Commercial LFP BESS: Choosing the Right PCS Power-to-Energy Ratio",
+      "caption": "Are you over-sizing commercial LFP battery kWh just to hit a 15-minute peak-shaving kW target? Here is the exact engineering trade-off between 0.25C, 0.5C, and 1.0C PCS ratios.",
+      "article_url": "https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/c-rate-025c-05c-1c-commercial-lfp-bess-sizing.html",
+      "studio_url": "https://loadverify.vercel.app/studio?tab=financials&crate=1.0",
+      "facebook_page": "https://www.facebook.com/loadverify"
+    },
     {
       "slug": "iso-50006-p10-sunday-phantom-load-factory-audit",
       "lang": "en",

@@ -52,5 +52,23 @@
     "formula": "Phantom_Waste_kWh = sum_{t in OffHours}(max(0, Load_t - Percentile_10(OffHours)))",
     "social_caption": "Before buying hardware for an industrial plant, check the ISO 50006 P10 off-hour baseline. Overnight compressed-air leaks and Sunday idle chillers routinely waste more money than a new BESS saves in Year 1.",
     "published_date": "2026-12-11"
+  },
+  {
+    "slug": "c-rate-025c-05c-1c-commercial-lfp-bess-sizing",
+    "lang": "en",
+    "category": "BESS Architecture",
+    "title": "0.25C vs. 0.5C vs. 1.0C Commercial LFP BESS: Choosing the Right PCS Power-to-Energy Ratio",
+    "summary": "Why peak-shaving factories overpay for battery kWh when a higher C-rate PCS cuts the same monthly demand spike with half the storage capacity—and when 0.25C/0.5C still wins.",
+    "embed_slug": "bess-c-rate-comparison-025c-05c-1c",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=financials&crate=1.0",
+    "tool_url": "https://loadverify.vercel.app/tools/bess-c-rate-comparison-025c-05c-1c",
+    "takeaways": [
+      "A 1.0C system (1-hour duration) delivers twice the peak-shaving kW per kWh of battery capacity compared to 0.5C—ideal for brief 15–45 minute industrial startup surges.",
+      "A 0.5C system (2-hour duration) remains the C&I workhorse for combined solar shifting and multi-hour TOU peak shaving with balanced thermal wear.",
+      "A 0.25C system (4-hour duration) fits broad afternoon/evening arbitrage windows such as California NEM 3.0 or sustained cold-storage load shifting."
+    ],
+    "formula": "PCS_Max_Power_kW = Battery_Energy_kWh * C_Rate (0.25C | 0.5C | 1.0C)",
+    "social_caption": "Are you over-sizing commercial LFP battery kWh just to hit a 15-minute peak-shaving kW target? Here is the exact engineering trade-off between 0.25C, 0.5C, and 1.0C PCS ratios.",
+    "published_date": "2026-12-14"
   }
 ]

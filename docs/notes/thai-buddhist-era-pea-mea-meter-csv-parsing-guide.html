@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>วิธีจัดการไฟล์มิเตอร์ PEA/MEA ปี พ.ศ. 2569 และหัวตารางภาษาไทย (cp874) ไม่ให้โปรแกรมวิเคราะห์พัง | LoadVerify Engineering Field Notes</title>
+  <meta name="description" content="ปัญหาจริงที่วิศวกรไทยเจอบ่อยที่สุดเวลาเปิดไฟล์ AMR การไฟฟ้า: ปี พ.ศ. 2569 ทำ pandas/Excel เพี้ยน, ภาษาไทยต่างดาว (cp874), และคอลัมน์วันที่แยกกับเวลา นี่คือวิธีตรวจเช็กและแปลงอัตโนมัติใน 10 วินาที" />
+  <link rel="canonical" href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/thai-buddhist-era-pea-mea-meter-csv-parsing-guide.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="วิธีจัดการไฟล์มิเตอร์ PEA/MEA ปี พ.ศ. 2569 และหัวตารางภาษาไทย (cp874) ไม่ให้โปรแกรมวิเคราะห์พัง" />
+  <meta property="og:description" content="ปัญหาจริงที่วิศวกรไทยเจอบ่อยที่สุดเวลาเปิดไฟล์ AMR การไฟฟ้า: ปี พ.ศ. 2569 ทำ pandas/Excel เพี้ยน, ภาษาไทยต่างดาว (cp874), และคอลัมน์วันที่แยกกับเวลา นี่คือวิธีตรวจเช็กและแปลงอัตโนมัติใน 10 วินาที" />
+  <meta property="og:url" content="https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/thai-buddhist-era-pea-mea-meter-csv-parsing-guide.html" />
+  <meta property="og:image" content="https://loadverify.vercel.app/opengraph-image" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "วิธีจัดการไฟล์มิเตอร์ PEA/MEA ปี พ.ศ. 2569 และหัวตารางภาษาไทย (cp874) ไม่ให้โปรแกรมวิเคราะห์พัง", "description": "ปัญหาจริงที่วิศวกรไทยเจอบ่อยที่สุดเวลาเปิดไฟล์ AMR การไฟฟ้า: ปี พ.ศ. 2569 ทำ pandas/Excel เพี้ยน, ภาษาไทยต่างดาว (cp874), และคอลัมน์วันที่แยกกับเวลา นี่คือวิธีตรวจเช็กและแปลงอัตโนมัติใน 10 วินาที", "inLanguage": "th", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "mainEntityOfPage": "https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/thai-buddhist-era-pea-mea-meter-csv-parsing-guide.html", "author": {"@type": "Organization", "name": "LoadVerify", "url": "https://loadverify.vercel.app", "email": "loadverify.official@gmail.com", "sameAs": ["https://github.com/mgkr-maximillian/solar-bess-audit-tools", "https://www.facebook.com/loadverify"]}, "publisher": {"@type": "Organization", "name": "LoadVerify", "url": "https://loadverify.vercel.app"}}</script>
+  <style>
+    :root { --bg:#F8F8F6; --card:#FFFFFF; --ink:#0A0D0E; --muted:#4A5759; --pine:#0F5255; --border:#D4DCDA; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"IBM Plex Sans","Segoe UI",sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+    header { background:#0A0D0E; color:#fff; padding:16px 20px; border-bottom:1px solid rgba(255,255,255,0.1); }
+    .wrap { max-width:920px; margin:0 auto; padding:0 20px; }
+    .nav { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .nav a { color:#fff; text-decoration:none; font-size:13px; font-weight:600; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+    .cta { background:#7EE8CE; color:#0A0D0E !important; padding:7px 14px; border-radius:999px; font-weight:700; }
+    main { padding:36px 0 64px; }
+    .eyebrow { font-family:ui-monospace,monospace; font-size:11px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--pine); margin-bottom:10px; }
+    h1 { font-size:32px; line-height:1.18; letter-spacing:-0.025em; margin:0 0 14px; }
+    .lead { font-size:16px; color:var(--muted); margin:0 0 24px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px 24px; margin-bottom:20px; }
+    .card h2 { font-size:18px; margin:0 0 12px; letter-spacing:-0.015em; }
+    ul { margin:0; padding-left:20px; }
+    li { margin-bottom:10px; color:#1E2A2C; }
+    pre { background:#0A0D0E; color:#7EE8CE; padding:14px 16px; border-radius:10px; overflow-x:auto; font-size:13px; margin:0; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+    .btn { display:inline-block; padding:10px 16px; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; border:1px solid var(--border); color:var(--ink); background:#fff; }
+    .btn-primary { background:var(--pine); border-color:var(--pine); color:#fff; }
+    footer { border-top:1px solid var(--border); background:#fff; padding:20px 0; font-size:12px; color:var(--muted); }
+    footer a { color:var(--pine); text-decoration:none; font-weight:600; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/">● LoadVerify Engineering Field Notes</a>
+      <div class="nav-links">
+        <a href="https://loadverify.vercel.app/tools" target="_blank" rel="noopener">30 Free Calculators</a>
+        <a href="https://loadverify.vercel.app/datasets" target="_blank" rel="noopener">Open CSV Datasets</a>
+        <a href="https://www.facebook.com/loadverify" target="_blank" rel="noopener me">Facebook</a>
+        <a class="cta" href="https://loadverify.vercel.app/studio?tab=import&amp;preset=pea_tou_th&amp;lang=th" target="_blank" rel="noopener">Open 8,760h Studio →</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="eyebrow">Thailand PEA/MEA Data Engineering · Published 2026-12-16</div>
+    <h1>วิธีจัดการไฟล์มิเตอร์ PEA/MEA ปี พ.ศ. 2569 และหัวตารางภาษาไทย (cp874) ไม่ให้โปรแกรมวิเคราะห์พัง</h1>
+    <p class="lead">ปัญหาจริงที่วิศวกรไทยเจอบ่อยที่สุดเวลาเปิดไฟล์ AMR การไฟฟ้า: ปี พ.ศ. 2569 ทำ pandas/Excel เพี้ยน, ภาษาไทยต่างดาว (cp874), และคอลัมน์วันที่แยกกับเวลา นี่คือวิธีตรวจเช็กและแปลงอัตโนมัติใน 10 วินาที</p>
+
+    <section class="card">
+      <h2>Key Engineering Findings</h2>
+      <ul>
+        <li>ไฟล์มิเตอร์ กฟภ./กฟน. จริงมักบันทึกปีเป็น พ.ศ. (2565–2569) ซึ่งเกินขีดจำกัด Timestamp ปี 2262 ของซอฟต์แวร์วิเคราะห์ข้อมูลทั่วไป จึงต้องแปลง พ.ศ. ลบ 543 เป็น ค.ศ. ก่อนคำนวณ</li>
+        <li>หน่วยในไฟล์ AMR มักมาเป็นพลังงานสะสมต่อรอบ 15 นาที (kWh/15-min) ต้องคูณ 4 เพื่อแปลงเป็นกำลังไฟฟ้าเฉลี่ย (kW) ก่อนเทียบกับพิกัดหม้อแปลงและ PCS</li>
+        <li>LoadVerify รองรับการโยนไฟล์ .xlsx/.csv มิเตอร์ไทยปี พ.ศ. + หัวตารางภาษาไทย + รหัส cp874 โดยประมวลผลใน RAM ล้วน ไม่เก็บไฟล์ลูกค้าไว้บนเซิร์ฟเวอร์</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Deterministic Governing Equation</h2>
+      <pre>Average_kW_15min = Interval_kWh * (60 / 15) = Interval_kWh * 4</pre>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://loadverify.vercel.app/studio?tab=import&amp;preset=pea_tou_th&amp;lang=th" target="_blank" rel="noopener">Run Your 15-Min Meter CSV Free (RAM-Only) →</a>
+        <a class="btn" href="https://loadverify.vercel.app/tools/15-minute-interval-data-analyzer" target="_blank" rel="noopener">Open Full Calculator Page</a>
+        <a class="btn" href="https://www.facebook.com/loadverify" target="_blank" rel="noopener me">Discuss on Facebook (facebook.com/loadverify)</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Live Interactive Pre-Feasibility Calculator</h2>
+      <iframe
+        src="https://loadverify.vercel.app/embed/15-minute-interval-data-analyzer"
+        title="วิธีจัดการไฟล์มิเตอร์ PEA/MEA ปี พ.ศ. 2569 และหัวตารางภาษาไทย (cp874) ไม่ให้โปรแกรมวิเคราะห์พัง — Interactive Calculator"
+        width="100%"
+        height="560"
+        style="border:0;border-radius:12px;overflow:hidden;"
+        loading="lazy"
+      ></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Published by <a href="https://loadverify.vercel.app" target="_blank" rel="noopener">LoadVerify</a> ·
+      <a href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/">All Field Notes</a> ·
+      <a href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/feed.xml">RSS 2.0 Feed</a> ·
+      <a href="https://www.facebook.com/loadverify" target="_blank" rel="noopener me">facebook.com/loadverify</a> ·
+      <a href="https://stats.uptimerobot.com/1IgB8Oygwe" target="_blank" rel="noopener">24/7 Live Uptime</a> ·
+      Contact: loadverify.official@gmail.com
+    </div>
+  </footer>
+</body>
+</html>

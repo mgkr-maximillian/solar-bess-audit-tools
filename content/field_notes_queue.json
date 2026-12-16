@@ -1,22 +1,5 @@
 [
   {
-    "slug": "thai-buddhist-era-pea-mea-meter-csv-parsing-guide",
-    "lang": "th",
-    "category": "Thailand PEA/MEA Data Engineering",
-    "title": "วิธีจัดการไฟล์มิเตอร์ PEA/MEA ปี พ.ศ. 2569 และหัวตารางภาษาไทย (cp874) ไม่ให้โปรแกรมวิเคราะห์พัง",
-    "summary": "ปัญหาจริงที่วิศวกรไทยเจอบ่อยที่สุดเวลาเปิดไฟล์ AMR การไฟฟ้า: ปี พ.ศ. 2569 ทำ pandas/Excel เพี้ยน, ภาษาไทยต่างดาว (cp874), และคอลัมน์วันที่แยกกับเวลา นี่คือวิธีตรวจเช็กและแปลงอัตโนมัติใน 10 วินาที",
-    "embed_slug": "15-minute-interval-data-analyzer",
-    "studio_url": "https://loadverify.vercel.app/studio?tab=import&preset=pea_tou_th&lang=th",
-    "tool_url": "https://loadverify.vercel.app/tools/15-minute-interval-data-analyzer",
-    "takeaways": [
-      "ไฟล์มิเตอร์ กฟภ./กฟน. จริงมักบันทึกปีเป็น พ.ศ. (2565–2569) ซึ่งเกินขีดจำกัด Timestamp ปี 2262 ของซอฟต์แวร์วิเคราะห์ข้อมูลทั่วไป จึงต้องแปลง พ.ศ. ลบ 543 เป็น ค.ศ. ก่อนคำนวณ",
-      "หน่วยในไฟล์ AMR มักมาเป็นพลังงานสะสมต่อรอบ 15 นาที (kWh/15-min) ต้องคูณ 4 เพื่อแปลงเป็นกำลังไฟฟ้าเฉลี่ย (kW) ก่อนเทียบกับพิกัดหม้อแปลงและ PCS",
-      "LoadVerify รองรับการโยนไฟล์ .xlsx/.csv มิเตอร์ไทยปี พ.ศ. + หัวตารางภาษาไทย + รหัส cp874 โดยประมวลผลใน RAM ล้วน ไม่เก็บไฟล์ลูกค้าไว้บนเซิร์ฟเวอร์"
-    ],
-    "formula": "Average_kW_15min = Interval_kWh * (60 / 15) = Interval_kWh * 4",
-    "social_caption": "ใครเคยโยนไฟล์มิเตอร์ AMR กฟภ./กฟน. ที่มีปี พ.ศ. 2569 กับหัวตารางภาษาไทยเข้าโปรแกรมต่างประเทศแล้วพังบ้าง? สรุป 3 จุดที่ต้องแปลงก่อนคำนวณ Peak Shaving + วิธีรันอัตโนมัติใน 10 วินาทีครับ"
-  },
-  {
     "slug": "compounding-lfp-degradation-10yr-bess-npv",
     "lang": "en",
     "category": "Financial Modeling",

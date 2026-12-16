@@ -1,6 +1,16 @@
 {
-  "updated_utc": "2026-12-14T17:53:18.002225+00:00",
+  "updated_utc": "2026-12-16T13:39:55.812785+00:00",
   "items": [
+    {
+      "slug": "thai-buddhist-era-pea-mea-meter-csv-parsing-guide",
+      "lang": "th",
+      "published_date": "2026-12-16",
+      "title": "วิธีจัดการไฟล์มิเตอร์ PEA/MEA ปี พ.ศ. 2569 และหัวตารางภาษาไทย (cp874) ไม่ให้โปรแกรมวิเคราะห์พัง",
+      "caption": "ใครเคยโยนไฟล์มิเตอร์ AMR กฟภ./กฟน. ที่มีปี พ.ศ. 2569 กับหัวตารางภาษาไทยเข้าโปรแกรมต่างประเทศแล้วพังบ้าง? สรุป 3 จุดที่ต้องแปลงก่อนคำนวณ Peak Shaving + วิธีรันอัตโนมัติใน 10 วินาทีครับ",
+      "article_url": "https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/thai-buddhist-era-pea-mea-meter-csv-parsing-guide.html",
+      "studio_url": "https://loadverify.vercel.app/studio?tab=import&preset=pea_tou_th&lang=th",
+      "facebook_page": "https://www.facebook.com/loadverify"
+    },
     {
       "slug": "c-rate-025c-05c-1c-commercial-lfp-bess-sizing",
       "lang": "en",

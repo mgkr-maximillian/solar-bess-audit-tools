@@ -6,7 +6,18 @@
     <atom:link href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/feed.xml" rel="self" type="application/rss+xml" />
     <description>Deterministic C&amp;I solar curtailment diagnostics, ISO 50006 phantom load audits, and LFP BESS peak-shaving engineering notes by LoadVerify.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:53:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:39:55 +0000</lastBuildDate>
+    <item>
+      <title>วิธีจัดการไฟล์มิเตอร์ PEA/MEA ปี พ.ศ. 2569 และหัวตารางภาษาไทย (cp874) ไม่ให้โปรแกรมวิเคราะห์พัง</title>
+      <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/thai-buddhist-era-pea-mea-meter-csv-parsing-guide.html</link>
+      <guid isPermaLink="true">https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/thai-buddhist-era-pea-mea-meter-csv-parsing-guide.html</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Thailand PEA/MEA Data Engineering</category>
+      <description>ใครเคยโยนไฟล์มิเตอร์ AMR กฟภ./กฟน. ที่มีปี พ.ศ. 2569 กับหัวตารางภาษาไทยเข้าโปรแกรมต่างประเทศแล้วพังบ้าง? สรุป 3 จุดที่ต้องแปลงก่อนคำนวณ Peak Shaving + วิธีรันอัตโนมัติใน 10 วินาทีครับ
+
+Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=import&amp;preset=pea_tou_th&amp;lang=th</description>
+      <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
+    </item>
     <item>
       <title>0.25C vs. 0.5C vs. 1.0C Commercial LFP BESS: Choosing the Right PCS Power-to-Energy Ratio</title>
       <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/c-rate-025c-05c-1c-commercial-lfp-bess-sizing.html</link>

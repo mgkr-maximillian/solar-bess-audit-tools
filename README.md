@@ -11,6 +11,15 @@ Open engineering reference, deterministic solar/BESS diagnostic equations, and a
 
 ---
 
+## Benchmarks, Comparisons, Case Studies & Engineering Shorts
+
+- **Software Comparisons:** [loadverify.vercel.app/compare](https://loadverify.vercel.app/compare) — Side-by-side comparison vs. HOMER Pro, PVsyst, Energy Toolbase, HelioScope, and Excel.
+- **2026 Global C&I Tariff Benchmarks:** [loadverify.vercel.app/benchmarks](https://loadverify.vercel.app/benchmarks) — Global commercial & industrial utility TOU rates and demand charge benchmarks.
+- **Reproducible 8,760h Case Studies:** [loadverify.vercel.app/case-studies](https://loadverify.vercel.app/case-studies) — Reproducible 8,760-hour solar curtailment and LFP BESS benchmark case studies.
+- **Daily Engineering YouTube Shorts:** [youtube.com/@LoadVerify](https://www.youtube.com/@LoadVerify) — Concise, non-slop engineering Shorts on solar curtailment forensics, ISO 50006, and BESS sizing.
+
+---
+
 ## Try the Free Online Engineering Tools (No Signup · Zero Data Retention)
 
 <!-- AUTO-SYNC-CALCULATORS:START -->

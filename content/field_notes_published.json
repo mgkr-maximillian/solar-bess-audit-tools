@@ -88,5 +88,23 @@
     "formula": "Average_kW_15min = Interval_kWh * (60 / 15) = Interval_kWh * 4",
     "social_caption": "ใครเคยโยนไฟล์มิเตอร์ AMR กฟภ./กฟน. ที่มีปี พ.ศ. 2569 กับหัวตารางภาษาไทยเข้าโปรแกรมต่างประเทศแล้วพังบ้าง? สรุป 3 จุดที่ต้องแปลงก่อนคำนวณ Peak Shaving + วิธีรันอัตโนมัติใน 10 วินาทีครับ",
     "published_date": "2026-12-16"
+  },
+  {
+    "slug": "compounding-lfp-degradation-10yr-bess-npv",
+    "lang": "en",
+    "category": "Financial Modeling",
+    "title": "Why Ignoring 2%/Year LFP Battery Degradation Overstates 10-Year BESS NPV by 12–18%",
+    "summary": "Static Year-1 payback spreadsheets assume battery capacity never fades. Here is how compounding 2.0%/yr capacity fade and 1.5%/yr O&M reshape real 10-year commercial DCF returns.",
+    "embed_slug": "lfp-bess-degradation-lcos-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=financials&deg=2.0",
+    "tool_url": "https://loadverify.vercel.app/tools/lfp-bess-degradation-lcos-calculator",
+    "takeaways": [
+      "Even high-cycle commercial LFP cells lose roughly 1.5%–2.5% usable energy capacity per year under daily peak-shaving and solar-shifting cycles.",
+      "Compounding savings by (1 - d)^(t - 1) across Years 1–10 prevents CFO surprises in Years 6–10 when peak-shaving headroom narrows.",
+      "Always test sensitivity across 0%, 2%, and 3.5%/yr degradation alongside turnkey LFP CAPEX before signing an EPC contract."
+    ],
+    "formula": "Net_CF_t = Gross_Savings_Y1 * (1 - d)^(t - 1) - (0.015 * CAPEX)",
+    "social_caption": "A simple payback number without compounding annual degradation hides real Year 6–10 BESS risk. Here is how 2%/yr LFP capacity fade changes 10-year discounted NPV.",
+    "published_date": "2026-12-18"
   }
 ]

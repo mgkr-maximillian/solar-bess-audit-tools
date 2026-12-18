@@ -6,7 +6,18 @@
     <atom:link href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/feed.xml" rel="self" type="application/rss+xml" />
     <description>Deterministic C&amp;I solar curtailment diagnostics, ISO 50006 phantom load audits, and LFP BESS peak-shaving engineering notes by LoadVerify.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:39:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:38:54 +0000</lastBuildDate>
+    <item>
+      <title>Why Ignoring 2%/Year LFP Battery Degradation Overstates 10-Year BESS NPV by 12–18%</title>
+      <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/compounding-lfp-degradation-10yr-bess-npv.html</link>
+      <guid isPermaLink="true">https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/compounding-lfp-degradation-10yr-bess-npv.html</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Financial Modeling</category>
+      <description>A simple payback number without compounding annual degradation hides real Year 6–10 BESS risk. Here is how 2%/yr LFP capacity fade changes 10-year discounted NPV.
+
+Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=financials&amp;deg=2.0</description>
+      <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
+    </item>
     <item>
       <title>วิธีจัดการไฟล์มิเตอร์ PEA/MEA ปี พ.ศ. 2569 และหัวตารางภาษาไทย (cp874) ไม่ให้โปรแกรมวิเคราะห์พัง</title>
       <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/thai-buddhist-era-pea-mea-meter-csv-parsing-guide.html</link>

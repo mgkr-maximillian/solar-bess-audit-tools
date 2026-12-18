@@ -1,6 +1,16 @@
 {
-  "updated_utc": "2026-12-16T13:39:55.812785+00:00",
+  "updated_utc": "2026-12-18T08:38:54.571561+00:00",
   "items": [
+    {
+      "slug": "compounding-lfp-degradation-10yr-bess-npv",
+      "lang": "en",
+      "published_date": "2026-12-18",
+      "title": "Why Ignoring 2%/Year LFP Battery Degradation Overstates 10-Year BESS NPV by 12–18%",
+      "caption": "A simple payback number without compounding annual degradation hides real Year 6–10 BESS risk. Here is how 2%/yr LFP capacity fade changes 10-year discounted NPV.",
+      "article_url": "https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/compounding-lfp-degradation-10yr-bess-npv.html",
+      "studio_url": "https://loadverify.vercel.app/studio?tab=financials&deg=2.0",
+      "facebook_page": "https://www.facebook.com/loadverify"
+    },
     {
       "slug": "thai-buddhist-era-pea-mea-meter-csv-parsing-guide",
       "lang": "th",

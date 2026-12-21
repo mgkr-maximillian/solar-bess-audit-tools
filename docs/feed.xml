@@ -6,7 +6,18 @@
     <atom:link href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/feed.xml" rel="self" type="application/rss+xml" />
     <description>Deterministic C&amp;I solar curtailment diagnostics, ISO 50006 phantom load audits, and LFP BESS peak-shaving engineering notes by LoadVerify.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:38:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:26:47 +0000</lastBuildDate>
+    <item>
+      <title>โรงงานหยุดวันอาทิตย์แต่โซลาร์ผลิตเต็มที่: คำนวณไฟที่โดนกันย้อนตัดทิ้ง (Zero-Export Clipping) คุ้มติดแบตไหม?</title>
+      <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/zero-export-solar-sunday-clipping-thai-factories.html</link>
+      <guid isPermaLink="true">https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/zero-export-solar-sunday-clipping-thai-factories.html</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Zero-Export Thailand</category>
+      <description>โรงงานหยุดวันอาทิตย์ 52 วัน ไฟโซลาร์โดนกันย้อนตัดทิ้งทั้งวัน — ติดแบต BESS เก็บไฟวันอาทิตย์อย่างเดียวคุ้มจริงไหม? สรุปตัวเลขจากบิล กฟภ. จริงไว้ในบทความนี้ครับ
+
+Try free (no login, RAM-only): https://loadverify.vercel.app/studio?preset=pea_tou_th&amp;lang=th</description>
+      <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
+    </item>
     <item>
       <title>Why Ignoring 2%/Year LFP Battery Degradation Overstates 10-Year BESS NPV by 12–18%</title>
       <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/compounding-lfp-degradation-10yr-bess-npv.html</link>

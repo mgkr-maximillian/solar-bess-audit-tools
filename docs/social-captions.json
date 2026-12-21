@@ -1,6 +1,16 @@
 {
-  "updated_utc": "2026-12-18T08:38:54.571561+00:00",
+  "updated_utc": "2026-12-21T09:26:47.738797+00:00",
   "items": [
+    {
+      "slug": "zero-export-solar-sunday-clipping-thai-factories",
+      "lang": "th",
+      "published_date": "2026-12-21",
+      "title": "โรงงานหยุดวันอาทิตย์แต่โซลาร์ผลิตเต็มที่: คำนวณไฟที่โดนกันย้อนตัดทิ้ง (Zero-Export Clipping) คุ้มติดแบตไหม?",
+      "caption": "โรงงานหยุดวันอาทิตย์ 52 วัน ไฟโซลาร์โดนกันย้อนตัดทิ้งทั้งวัน — ติดแบต BESS เก็บไฟวันอาทิตย์อย่างเดียวคุ้มจริงไหม? สรุปตัวเลขจากบิล กฟภ. จริงไว้ในบทความนี้ครับ",
+      "article_url": "https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/zero-export-solar-sunday-clipping-thai-factories.html",
+      "studio_url": "https://loadverify.vercel.app/studio?preset=pea_tou_th&lang=th",
+      "facebook_page": "https://www.facebook.com/loadverify"
+    },
     {
       "slug": "compounding-lfp-degradation-10yr-bess-npv",
       "lang": "en",

@@ -1,22 +1,5 @@
 [
   {
-    "slug": "zero-export-solar-sunday-clipping-thai-factories",
-    "lang": "th",
-    "category": "Zero-Export Thailand",
-    "title": "โรงงานหยุดวันอาทิตย์แต่โซลาร์ผลิตเต็มที่: คำนวณไฟที่โดนกันย้อนตัดทิ้ง (Zero-Export Clipping) คุ้มติดแบตไหม?",
-    "summary": "โรงงานไทยส่วนใหญ่ทำงานจันทร์–เสาร์ แต่ติดระบบ Zero-Export กันไฟย้อน กฟภ. ทำให้วันอาทิตย์ทั้งปี (52 วัน) แผงโซลาร์ถูกตัดทิ้งฟรีๆ เช็กเกณฑ์ความคุ้มทุนก่อนตัดสินใจซื้อแบตเตอรี่",
-    "embed_slug": "zero-export-solar-thailand-audit",
-    "studio_url": "https://loadverify.vercel.app/studio?preset=pea_tou_th&lang=th",
-    "tool_url": "https://loadverify.vercel.app/tools/zero-export-solar-thailand-audit",
-    "takeaways": [
-      "หากไฟโซลาร์ที่โดนกันย้อนตัดทิ้งมีเฉพาะวันอาทิตย์ 52 วัน/ปี รายได้จากการย้ายไฟ (Energy Shifting) อย่างเดียวมักไม่พอคืนทุนแบตเตอรี่ LFP ใน 5 ปี",
-      "จุดที่ทำให้ BESS ในโรงงานไทยคืนทุนเร็วที่สุดคือการทำ Value Stacking: เก็บไฟโซลาร์ส่วนเกินวันหยุด + ตัดยอด Peak Demand ช่วง On-Peak วันจันทร์–ศุกร์ร่วมกัน",
-      "ควรตรวจแยกให้ชัดก่อนว่าพลังงานที่หายไปเกิดจาก Zero-Export จริง หรือเกิดจากอินเวอร์เตอร์ตัดทริปช่วงแรงดันสูง"
-    ],
-    "formula": "Shifted_Solar_Value = Curtailed_kWh_Captured * RTE_88pct * OnPeak_Tariff",
-    "social_caption": "โรงงานหยุดวันอาทิตย์ 52 วัน ไฟโซลาร์โดนกันย้อนตัดทิ้งทั้งวัน — ติดแบต BESS เก็บไฟวันอาทิตย์อย่างเดียวคุ้มจริงไหม? สรุปตัวเลขจากบิล กฟภ. จริงไว้ในบทความนี้ครับ"
-  },
-  {
     "slug": "fast-homer-pro-pvsyst-pre-feasibility-screening",
     "lang": "en",
     "category": "EPC Workflows",

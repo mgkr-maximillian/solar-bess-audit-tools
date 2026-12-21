@@ -1,7 +1,7 @@
 # Solar PV & LFP BESS Engineering Reference + 8,760h Factory Sample Dataset
 
 [![Live Web Studio](https://img.shields.io/badge/Live_Studio-LoadVerify-0F5255?style=for-the-badge)](https://loadverify.vercel.app/studio)
-[![Free Calculators](https://img.shields.io/badge/30_Free_Calculators-Explore-0A0D0E?style=for-the-badge)](https://loadverify.vercel.app/tools)
+[![Free Calculators](https://img.shields.io/badge/32_Free_Calculators-Explore-0A0D0E?style=for-the-badge)](https://loadverify.vercel.app/tools)
 [![Zero Retention](https://img.shields.io/badge/Privacy-Zero--Retention_RAM-10B981?style=for-the-badge)](https://loadverify.vercel.app/privacy)
 [![Facebook Community](https://img.shields.io/badge/Facebook-loadverify-1877F2?style=for-the-badge)](https://www.facebook.com/loadverify)
 
@@ -57,6 +57,8 @@ Open engineering reference, deterministic solar/BESS diagnostic equations, and a
 | **Germany & EU Commercial BESS Peak Shaving Calculator (Gewerbespeicher · EUR)** | [/tools/germany-gewerbespeicher-peak-shaving-rechner](https://loadverify.vercel.app/tools/germany-gewerbespeicher-peak-shaving-rechner) |
 | **ตรวจสอบกันย้อนโซลาร์เซลล์โรงงาน (Zero-Export) แยกไฟตกจากอินเวอร์เตอร์** | [/tools/zero-export-solar-thailand-audit](https://loadverify.vercel.app/tools/zero-export-solar-thailand-audit) |
 | **8,760-Hour BESS Dispatch CSV & Hourly SoC Profile Generator** | [/tools/solar-bess-8760-dispatch-csv-generator](https://loadverify.vercel.app/tools/solar-bess-8760-dispatch-csv-generator) |
+| **Texas ERCOT 4CP Commercial Battery Peak Shaving Calculator** | [/tools/texas-ercot-4cp-commercial-bess-calculator](https://loadverify.vercel.app/tools/texas-ercot-4cp-commercial-bess-calculator) |
+| **India C&I Time-of-Day (ToD) Tariff Solar + BESS Calculator** | [/tools/india-ci-tod-tariff-solar-bess-calculator](https://loadverify.vercel.app/tools/india-ci-tod-tariff-solar-bess-calculator) |
 <!-- AUTO-SYNC-CALCULATORS:END -->
 
 > Live automated health checks & synced tool index: see [LIVE_STATUS.md](LIVE_STATUS.md) · Live 24/7 Uptime Graph: [stats.uptimerobot.com/1IgB8Oygwe](https://stats.uptimerobot.com/1IgB8Oygwe) · Open Dataset Portal: [loadverify.vercel.app/datasets](https://loadverify.vercel.app/datasets) · Free Embeddable EPC Widget: [loadverify.vercel.app/embed/bess-sizing-calculator](https://loadverify.vercel.app/embed/bess-sizing-calculator) · RSS Feed: [loadverify.vercel.app/feed.xml](https://loadverify.vercel.app/feed.xml).

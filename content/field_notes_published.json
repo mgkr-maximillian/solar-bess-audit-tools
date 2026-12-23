@@ -124,5 +124,23 @@
     "formula": "Shifted_Solar_Value = Curtailed_kWh_Captured * RTE_88pct * OnPeak_Tariff",
     "social_caption": "โรงงานหยุดวันอาทิตย์ 52 วัน ไฟโซลาร์โดนกันย้อนตัดทิ้งทั้งวัน — ติดแบต BESS เก็บไฟวันอาทิตย์อย่างเดียวคุ้มจริงไหม? สรุปตัวเลขจากบิล กฟภ. จริงไว้ในบทความนี้ครับ",
     "published_date": "2026-12-21"
+  },
+  {
+    "slug": "fast-homer-pro-pvsyst-pre-feasibility-screening",
+    "lang": "en",
+    "category": "EPC Workflows",
+    "title": "When to Use a 10-Second Browser Sanity Check Before Building a Full HOMER Pro or PVsyst Model",
+    "summary": "Solar EPC engineers waste hours building detailed HOMER Pro or PVsyst simulations for factory leads whose load factor or tariff structure can never support BESS ROI. Here is a two-stage screening workflow.",
+    "embed_slug": "homer-pro-free-alternative",
+    "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026",
+    "tool_url": "https://loadverify.vercel.app/tools/homer-pro-free-alternative",
+    "takeaways": [
+      "Stage 1 (Pre-Feasibility Screening — 2 minutes): Run the customer's 15-min CSV through a zero-retention deterministic sweep to verify whether NPV is even positive and isolate operational leaks.",
+      "Stage 2 (Bankable Engineering Design): Only invest full HOMER Pro / PVsyst / PE-stamped electrical modeling hours on projects that pass the Stage-1 hurdle rate.",
+      "Presenting a clean 2-page White-Label pre-feasibility PDF on the first sales call builds instant technical credibility with industrial CFOs."
+    ],
+    "formula": "Screening Gate: Non_Tech_Loss <= 10% AND 10Yr_NPV > 0 AND Simple_Payback <= 8 yrs",
+    "social_caption": "Stop spending 4 hours in HOMER Pro on C&I leads that fail basic demand-charge physics. A 2-minute 8,760h pre-feasibility screen filters bankable BESS sites on day one.",
+    "published_date": "2026-12-23"
   }
 ]

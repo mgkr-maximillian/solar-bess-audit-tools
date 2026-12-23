@@ -1,6 +1,16 @@
 {
-  "updated_utc": "2026-12-21T09:26:47.738797+00:00",
+  "updated_utc": "2026-12-23T08:58:56.762660+00:00",
   "items": [
+    {
+      "slug": "fast-homer-pro-pvsyst-pre-feasibility-screening",
+      "lang": "en",
+      "published_date": "2026-12-23",
+      "title": "When to Use a 10-Second Browser Sanity Check Before Building a Full HOMER Pro or PVsyst Model",
+      "caption": "Stop spending 4 hours in HOMER Pro on C&I leads that fail basic demand-charge physics. A 2-minute 8,760h pre-feasibility screen filters bankable BESS sites on day one.",
+      "article_url": "https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/fast-homer-pro-pvsyst-pre-feasibility-screening.html",
+      "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026",
+      "facebook_page": "https://www.facebook.com/loadverify"
+    },
     {
       "slug": "zero-export-solar-sunday-clipping-thai-factories",
       "lang": "th",

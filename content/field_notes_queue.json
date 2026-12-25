@@ -1,22 +1,5 @@
 [
   {
-    "slug": "california-nem3-commercial-solar-bess-arbitrage",
-    "lang": "en",
-    "category": "Regional Tariffs (US)",
-    "title": "California NEM 3.0 Commercial Solar + BESS: Modeling 4–9 PM Peak Arbitrage & Demand Charges",
-    "summary": "Under California's Net Billing Tariff (NEM 3.0), midday export credits collapsed by ~75%. Commercial systems now rely on 2–4 hour LFP storage to shift midday PV into steep evening TOU windows.",
-    "embed_slug": "california-nem3-commercial-bess-roi",
-    "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026&currency=USD",
-    "tool_url": "https://loadverify.vercel.app/tools/california-nem3-commercial-bess-roi",
-    "takeaways": [
-      "Midday solar exports under NEM 3.0 earn minimal credit compared to avoiding $0.25–$0.45/kWh 4–9 PM peak imports.",
-      "Combining Green Button 15-minute interval data with 0.5C or 0.25C LFP dispatch exposes the exact storage size where marginal NPV flattens.",
-      "Always inspect both the 10-year cumulative DCF curve and the 8,760-hour SoC dispatch CSV to confirm the battery fully recharges on winter weekdays."
-    ],
-    "formula": "Arbitrage_Spread = OnPeak_Import_Rate - (OffPeak_Or_Export_Value / RTE)",
-    "social_caption": "Under California NEM 3.0, exporting midday commercial solar leaves ~75% of value on the table. Here is how to sanity-check 15-min Green Button data for optimal LFP storage size."
-  },
-  {
     "slug": "cold-storage-warehouse-bess-peak-shaving-backup",
     "lang": "en",
     "category": "Industrial Verticals",

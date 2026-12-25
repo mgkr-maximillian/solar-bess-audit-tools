@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>California NEM 3.0 Commercial Solar + BESS: Modeling 4–9 PM Peak Arbitrage &amp; Demand Charges | LoadVerify Engineering Field Notes</title>
+  <meta name="description" content="Under California&#x27;s Net Billing Tariff (NEM 3.0), midday export credits collapsed by ~75%. Commercial systems now rely on 2–4 hour LFP storage to shift midday PV into steep evening TOU windows." />
+  <link rel="canonical" href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/california-nem3-commercial-solar-bess-arbitrage.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="California NEM 3.0 Commercial Solar + BESS: Modeling 4–9 PM Peak Arbitrage &amp; Demand Charges" />
+  <meta property="og:description" content="Under California&#x27;s Net Billing Tariff (NEM 3.0), midday export credits collapsed by ~75%. Commercial systems now rely on 2–4 hour LFP storage to shift midday PV into steep evening TOU windows." />
+  <meta property="og:url" content="https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/california-nem3-commercial-solar-bess-arbitrage.html" />
+  <meta property="og:image" content="https://loadverify.vercel.app/opengraph-image" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "California NEM 3.0 Commercial Solar + BESS: Modeling 4–9 PM Peak Arbitrage & Demand Charges", "description": "Under California's Net Billing Tariff (NEM 3.0), midday export credits collapsed by ~75%. Commercial systems now rely on 2–4 hour LFP storage to shift midday PV into steep evening TOU windows.", "inLanguage": "en", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "mainEntityOfPage": "https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/california-nem3-commercial-solar-bess-arbitrage.html", "author": {"@type": "Organization", "name": "LoadVerify", "url": "https://loadverify.vercel.app", "email": "loadverify.official@gmail.com", "sameAs": ["https://github.com/mgkr-maximillian/solar-bess-audit-tools", "https://www.facebook.com/loadverify"]}, "publisher": {"@type": "Organization", "name": "LoadVerify", "url": "https://loadverify.vercel.app"}}</script>
+  <style>
+    :root { --bg:#F8F8F6; --card:#FFFFFF; --ink:#0A0D0E; --muted:#4A5759; --pine:#0F5255; --border:#D4DCDA; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"IBM Plex Sans","Segoe UI",sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+    header { background:#0A0D0E; color:#fff; padding:16px 20px; border-bottom:1px solid rgba(255,255,255,0.1); }
+    .wrap { max-width:920px; margin:0 auto; padding:0 20px; }
+    .nav { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .nav a { color:#fff; text-decoration:none; font-size:13px; font-weight:600; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+    .cta { background:#7EE8CE; color:#0A0D0E !important; padding:7px 14px; border-radius:999px; font-weight:700; }
+    main { padding:36px 0 64px; }
+    .eyebrow { font-family:ui-monospace,monospace; font-size:11px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--pine); margin-bottom:10px; }
+    h1 { font-size:32px; line-height:1.18; letter-spacing:-0.025em; margin:0 0 14px; }
+    .lead { font-size:16px; color:var(--muted); margin:0 0 24px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px 24px; margin-bottom:20px; }
+    .card h2 { font-size:18px; margin:0 0 12px; letter-spacing:-0.015em; }
+    ul { margin:0; padding-left:20px; }
+    li { margin-bottom:10px; color:#1E2A2C; }
+    pre { background:#0A0D0E; color:#7EE8CE; padding:14px 16px; border-radius:10px; overflow-x:auto; font-size:13px; margin:0; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+    .btn { display:inline-block; padding:10px 16px; border-radius:999px; font-size:13px; font-weight:700; text-decoration:none; border:1px solid var(--border); color:var(--ink); background:#fff; }
+    .btn-primary { background:var(--pine); border-color:var(--pine); color:#fff; }
+    footer { border-top:1px solid var(--border); background:#fff; padding:20px 0; font-size:12px; color:var(--muted); }
+    footer a { color:var(--pine); text-decoration:none; font-weight:600; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/">● LoadVerify Engineering Field Notes</a>
+      <div class="nav-links">
+        <a href="https://loadverify.vercel.app/tools" target="_blank" rel="noopener">30 Free Calculators</a>
+        <a href="https://loadverify.vercel.app/datasets" target="_blank" rel="noopener">Open CSV Datasets</a>
+        <a href="https://www.facebook.com/loadverify" target="_blank" rel="noopener me">Facebook</a>
+        <a class="cta" href="https://loadverify.vercel.app/studio?preset=lfp2026&amp;currency=USD" target="_blank" rel="noopener">Open 8,760h Studio →</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="eyebrow">Regional Tariffs (US) · Published 2026-12-25</div>
+    <h1>California NEM 3.0 Commercial Solar + BESS: Modeling 4–9 PM Peak Arbitrage &amp; Demand Charges</h1>
+    <p class="lead">Under California&#x27;s Net Billing Tariff (NEM 3.0), midday export credits collapsed by ~75%. Commercial systems now rely on 2–4 hour LFP storage to shift midday PV into steep evening TOU windows.</p>
+
+    <section class="card">
+      <h2>Key Engineering Findings</h2>
+      <ul>
+        <li>Midday solar exports under NEM 3.0 earn minimal credit compared to avoiding $0.25–$0.45/kWh 4–9 PM peak imports.</li>
+        <li>Combining Green Button 15-minute interval data with 0.5C or 0.25C LFP dispatch exposes the exact storage size where marginal NPV flattens.</li>
+        <li>Always inspect both the 10-year cumulative DCF curve and the 8,760-hour SoC dispatch CSV to confirm the battery fully recharges on winter weekdays.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Deterministic Governing Equation</h2>
+      <pre>Arbitrage_Spread = OnPeak_Import_Rate - (OffPeak_Or_Export_Value / RTE)</pre>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://loadverify.vercel.app/studio?preset=lfp2026&amp;currency=USD" target="_blank" rel="noopener">Run Your 15-Min Meter CSV Free (RAM-Only) →</a>
+        <a class="btn" href="https://loadverify.vercel.app/tools/california-nem3-commercial-bess-roi" target="_blank" rel="noopener">Open Full Calculator Page</a>
+        <a class="btn" href="https://www.facebook.com/loadverify" target="_blank" rel="noopener me">Discuss on Facebook (facebook.com/loadverify)</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Live Interactive Pre-Feasibility Calculator</h2>
+      <iframe
+        src="https://loadverify.vercel.app/embed/california-nem3-commercial-bess-roi"
+        title="California NEM 3.0 Commercial Solar + BESS: Modeling 4–9 PM Peak Arbitrage &amp; Demand Charges — Interactive Calculator"
+        width="100%"
+        height="560"
+        style="border:0;border-radius:12px;overflow:hidden;"
+        loading="lazy"
+      ></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Published by <a href="https://loadverify.vercel.app" target="_blank" rel="noopener">LoadVerify</a> ·
+      <a href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/">All Field Notes</a> ·
+      <a href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/feed.xml">RSS 2.0 Feed</a> ·
+      <a href="https://www.facebook.com/loadverify" target="_blank" rel="noopener me">facebook.com/loadverify</a> ·
+      <a href="https://stats.uptimerobot.com/1IgB8Oygwe" target="_blank" rel="noopener">24/7 Live Uptime</a> ·
+      Contact: loadverify.official@gmail.com
+    </div>
+  </footer>
+</body>
+</html>

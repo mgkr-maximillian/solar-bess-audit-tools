@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mgkr-maximillian.github.io/solar-bess-audit-tools/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://mgkr-maximillian.github.io/solar-bess-audit-tools/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/thailand-pea-tou-15min-demand-charge-bess-field-note.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/separate-zero-export-curtailment-from-inverter-faults.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/iso-50006-p10-sunday-phantom-load-factory-audit.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
@@ -9,4 +9,5 @@
   <url><loc>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/compounding-lfp-degradation-10yr-bess-npv.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/zero-export-solar-sunday-clipping-thai-factories.html</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/fast-homer-pro-pvsyst-pre-feasibility-screening.html</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/california-nem3-commercial-solar-bess-arbitrage.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
 </urlset>

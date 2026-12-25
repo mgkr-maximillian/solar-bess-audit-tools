@@ -1,6 +1,16 @@
 {
-  "updated_utc": "2026-12-23T08:58:56.762660+00:00",
+  "updated_utc": "2026-12-25T09:21:33.200310+00:00",
   "items": [
+    {
+      "slug": "california-nem3-commercial-solar-bess-arbitrage",
+      "lang": "en",
+      "published_date": "2026-12-25",
+      "title": "California NEM 3.0 Commercial Solar + BESS: Modeling 4–9 PM Peak Arbitrage & Demand Charges",
+      "caption": "Under California NEM 3.0, exporting midday commercial solar leaves ~75% of value on the table. Here is how to sanity-check 15-min Green Button data for optimal LFP storage size.",
+      "article_url": "https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/california-nem3-commercial-solar-bess-arbitrage.html",
+      "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026&currency=USD",
+      "facebook_page": "https://www.facebook.com/loadverify"
+    },
     {
       "slug": "fast-homer-pro-pvsyst-pre-feasibility-screening",
       "lang": "en",

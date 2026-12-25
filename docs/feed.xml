@@ -6,7 +6,18 @@
     <atom:link href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/feed.xml" rel="self" type="application/rss+xml" />
     <description>Deterministic C&amp;I solar curtailment diagnostics, ISO 50006 phantom load audits, and LFP BESS peak-shaving engineering notes by LoadVerify.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:58:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:21:33 +0000</lastBuildDate>
+    <item>
+      <title>California NEM 3.0 Commercial Solar + BESS: Modeling 4–9 PM Peak Arbitrage &amp; Demand Charges</title>
+      <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/california-nem3-commercial-solar-bess-arbitrage.html</link>
+      <guid isPermaLink="true">https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/california-nem3-commercial-solar-bess-arbitrage.html</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Regional Tariffs (US)</category>
+      <description>Under California NEM 3.0, exporting midday commercial solar leaves ~75% of value on the table. Here is how to sanity-check 15-min Green Button data for optimal LFP storage size.
+
+Try free (no login, RAM-only): https://loadverify.vercel.app/studio?preset=lfp2026&amp;currency=USD</description>
+      <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
+    </item>
     <item>
       <title>When to Use a 10-Second Browser Sanity Check Before Building a Full HOMER Pro or PVsyst Model</title>
       <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/fast-homer-pro-pvsyst-pre-feasibility-screening.html</link>

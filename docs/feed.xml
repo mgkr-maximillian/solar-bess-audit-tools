@@ -6,7 +6,18 @@
     <atom:link href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/feed.xml" rel="self" type="application/rss+xml" />
     <description>Deterministic C&amp;I solar curtailment diagnostics, ISO 50006 phantom load audits, and LFP BESS peak-shaving engineering notes by LoadVerify.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:21:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:10:16 +0000</lastBuildDate>
+    <item>
+      <title>Cold Storage Warehouses: Sizing LFP BESS for Compressor Peak Shaving and Blackout Resilience</title>
+      <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/cold-storage-warehouse-bess-peak-shaving-backup.html</link>
+      <guid isPermaLink="true">https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/cold-storage-warehouse-bess-peak-shaving-backup.html</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Industrial Verticals</category>
+      <description>Cold-storage compressor spikes punish monthly demand charges—and a 2-hour blackout risks perishable stock. Here is how to balance peak shaving and backup SoC reserve in one LFP model.
+
+Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=sandbox</description>
+      <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
+    </item>
     <item>
       <title>California NEM 3.0 Commercial Solar + BESS: Modeling 4–9 PM Peak Arbitrage &amp; Demand Charges</title>
       <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/california-nem3-commercial-solar-bess-arbitrage.html</link>

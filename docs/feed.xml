@@ -6,7 +6,18 @@
     <atom:link href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/feed.xml" rel="self" type="application/rss+xml" />
     <description>Deterministic C&amp;I solar curtailment diagnostics, ISO 50006 phantom load audits, and LFP BESS peak-shaving engineering notes by LoadVerify.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:10:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:43:14 +0000</lastBuildDate>
+    <item>
+      <title>วิเคราะห์ค่าไฟ กฟน. (MEA TOU) สำหรับโรงงานและอาคารพาณิชย์ในกรุงเทพฯ–สมุทรปราการ: จุดคุ้มทุน BESS ปี 2026</title>
+      <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/mea-bangkok-factory-tou-demand-charge-bess.html</link>
+      <guid isPermaLink="true">https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/mea-bangkok-factory-tou-demand-charge-bess.html</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Thailand PEA/MEA TOU</category>
+      <description>โรงงานเขต กฟน. ที่ Load Factor ต่ำกว่า 0.55 คือกลุ่มที่ติด BESS ตัดพีคคุ้มเร็วที่สุดในปี 2026 — ลองเช็กตัวเลขด้วยปุ่ม Preset TOU ไทย 1 คลิกได้เลยครับ
+
+Try free (no login, RAM-only): https://loadverify.vercel.app/studio?preset=pea_tou_th&amp;lang=th</description>
+      <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
+    </item>
     <item>
       <title>Cold Storage Warehouses: Sizing LFP BESS for Compressor Peak Shaving and Blackout Resilience</title>
       <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/cold-storage-warehouse-bess-peak-shaving-backup.html</link>

@@ -1,6 +1,16 @@
 {
-  "updated_utc": "2026-12-28T10:10:16.970914+00:00",
+  "updated_utc": "2026-12-30T09:43:14.287520+00:00",
   "items": [
+    {
+      "slug": "mea-bangkok-factory-tou-demand-charge-bess",
+      "lang": "th",
+      "published_date": "2026-12-30",
+      "title": "วิเคราะห์ค่าไฟ กฟน. (MEA TOU) สำหรับโรงงานและอาคารพาณิชย์ในกรุงเทพฯ–สมุทรปราการ: จุดคุ้มทุน BESS ปี 2026",
+      "caption": "โรงงานเขต กฟน. ที่ Load Factor ต่ำกว่า 0.55 คือกลุ่มที่ติด BESS ตัดพีคคุ้มเร็วที่สุดในปี 2026 — ลองเช็กตัวเลขด้วยปุ่ม Preset TOU ไทย 1 คลิกได้เลยครับ",
+      "article_url": "https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/mea-bangkok-factory-tou-demand-charge-bess.html",
+      "studio_url": "https://loadverify.vercel.app/studio?preset=pea_tou_th&lang=th",
+      "facebook_page": "https://www.facebook.com/loadverify"
+    },
     {
       "slug": "cold-storage-warehouse-bess-peak-shaving-backup",
       "lang": "en",

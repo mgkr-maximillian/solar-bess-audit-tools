@@ -1,7 +1,7 @@
 # LoadVerify — Open C&I Solar PV & LFP BESS Engineering Reference Portal
 
 > Official open-source dataset, MIT Python CLI, and deterministic field-notes portal by LoadVerify (https://loadverify.vercel.app).
-> Updated: 2026-12-28 (10 engineering field notes published)
+> Updated: 2026-12-30 (11 engineering field notes published)
 
 ## Primary Web Application (Zero-Retention RAM · No Login Required)
 - [LoadVerify 8,760h Audit Studio](https://loadverify.vercel.app/studio): Upload messy 15-min or hourly utility .xlsx/.csv files (including Thailand PEA/MEA Thai headers & B.E. 2550–2590 dates) in volatile RAM.
@@ -21,3 +21,4 @@
 - [When to Use a 10-Second Browser Sanity Check Before Building a Full HOMER Pro or PVsyst Model](https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/fast-homer-pro-pvsyst-pre-feasibility-screening.html) (EPC Workflows)
 - [California NEM 3.0 Commercial Solar + BESS: Modeling 4–9 PM Peak Arbitrage & Demand Charges](https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/california-nem3-commercial-solar-bess-arbitrage.html) (Regional Tariffs (US))
 - [Cold Storage Warehouses: Sizing LFP BESS for Compressor Peak Shaving and Blackout Resilience](https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/cold-storage-warehouse-bess-peak-shaving-backup.html) (Industrial Verticals)
+- [วิเคราะห์ค่าไฟ กฟน. (MEA TOU) สำหรับโรงงานและอาคารพาณิชย์ในกรุงเทพฯ–สมุทรปราการ: จุดคุ้มทุน BESS ปี 2026](https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/mea-bangkok-factory-tou-demand-charge-bess.html) (Thailand PEA/MEA TOU)

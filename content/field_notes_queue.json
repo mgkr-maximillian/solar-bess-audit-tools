@@ -1,22 +1,5 @@
 [
   {
-    "slug": "mea-bangkok-factory-tou-demand-charge-bess",
-    "lang": "th",
-    "category": "Thailand PEA/MEA TOU",
-    "title": "วิเคราะห์ค่าไฟ กฟน. (MEA TOU) สำหรับโรงงานและอาคารพาณิชย์ในกรุงเทพฯ–สมุทรปราการ: จุดคุ้มทุน BESS ปี 2026",
-    "summary": "เปรียบเทียบโครงสร้างค่าไฟ TOU กฟน. (12–24 kV) พร้อมราคาแบตเตอรี่ LFP เทิร์นคีย์ปี 2026 (~8,600 บาท/kWh) ดูว่าโหลดแฟกเตอร์ระดับไหนที่คุ้มค่าติดตั้งแบตตัดพีคทันที",
-    "embed_slug": "mea-tou-bess-bangkok-factory",
-    "studio_url": "https://loadverify.vercel.app/studio?preset=pea_tou_th&lang=th",
-    "tool_url": "https://loadverify.vercel.app/tools/mea-tou-bess-bangkok-factory",
-    "takeaways": [
-      "โรงงานที่มี Load Factor ต่ำกว่า 0.55 (มียอดพีคกระชากสั้นๆ ไม่กี่ชั่วโมงต่อวัน) จะได้ผลตอบแทนจาก Peak Shaving สูงกว่าโรงงานที่เดินเครื่องนิ่ง 24 ชั่วโมงอย่างชัดเจน",
-      "ด้วยราคา LFP Turnkey ปี 2026 ที่ลดลงมาแถว 8,500–9,500 บาท/kWh ระยะคืนทุนของระบบตัดพีคเริ่มลงมาอยู่ในกรอบ 4–6 ปีในหลายโรงงานเขต กฟน.",
-      "ควรแนบกราฟตัดพีครายเดือนทั้ง 12 เดือนประกอบการนำเสนอผู้บริหาร เพื่อพิสูจน์ว่าแบตตัดยอดได้จริงทุกเดือนไม่ใช่แค่เดือนเดียว"
-    ],
-    "formula": "Load_Factor = Annual_Load_kWh / (Peak_Demand_kW * 8760)",
-    "social_caption": "โรงงานเขต กฟน. ที่ Load Factor ต่ำกว่า 0.55 คือกลุ่มที่ติด BESS ตัดพีคคุ้มเร็วที่สุดในปี 2026 — ลองเช็กตัวเลขด้วยปุ่ม Preset TOU ไทย 1 คลิกได้เลยครับ"
-  },
-  {
     "slug": "malaysia-tnb-maximum-demand-bess-peak-shaving",
     "lang": "en",
     "category": "Regional Tariffs (ASEAN)",

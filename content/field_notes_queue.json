@@ -117,5 +117,481 @@
     ],
     "formula": "EPC Screening = PEA/MEA 15-Min AMR -> Fault Isolation -> 7-Size LFP Sweep -> White-Label PDF",
     "social_caption": "เช็กลิสต์ 5 ข้อสำหรับทีม Solar EPC ไทยก่อนทำ Proposal ระบบแบต BESS เสนอโรงงาน: เริ่มจากไฟล์ AMR 15 นาที แยกกันย้อนกับ Fault ให้ขาด แล้วเทียบ 7 ขนาดแบตบนเรต กฟภ. จริงครับ"
+  },
+  {
+    "slug": "thailand-board-pdf-990-promptpay-epc-workflow",
+    "lang": "th",
+    "category": "Thailand EPC Workflow",
+    "title": "วิศวกรโซลาร์ไทย: ทำรายงาน Board PDF เสนอผู้บริหาร 2 หน้า + ไฟล์ 8,760 ชม. ใน 60 วินาที",
+    "summary": "สรุปวิธีลดเวลาทำรายงานความคุ้มทุนแบตเตอรี่โรงงานจากครึ่งวันเหลือ 1 นาที ด้วยไฟล์ White-Label PDF 2 หน้าและตาราง Dispatch 8,760 ชม. ชำระครั้งเดียว ฿990 ด้วย PromptPay",
+    "embed_slug": "solar-bess-roi-thailand",
+    "studio_url": "https://loadverify.vercel.app/studio?preset=pea_tou_th&lang=th&currency=THB",
+    "tool_url": "https://loadverify.vercel.app/tools/solar-bess-roi-thailand",
+    "takeaways": [
+      "เทียบขนาดแบตเตอรี่ LFP 7 ไซส์ (0 ถึง 1,500 kWh) พร้อม NPV 10 ปี IRR และระยะคืนทุนอัตโนมัติ",
+      "ส่งออก PDF 2 หน้าและไฟล์ CSV 8,760 ชั่วโมงได้ด้วย Board PDF Pass ฿990 จ่ายครั้งเดียวผ่าน PromptPay พร้อมใบเสร็จ Stripe เบิกบริษัทได้",
+      "ประมวลผลบน RAM ล้วน 0 ไบต์บนเซิร์ฟเวอร์ ข้อมูลบิลค่าไฟโรงงานลูกค้าไม่รั่วไหล"
+    ],
+    "formula": "EPC_Payback = Board_PDF_Pass (THB 990) vs Manual_Excel_Hours (4-8 hrs)",
+    "social_caption": "วิศวกรโซลาร์ไทยไม่ต้องเสียเวลานั่งปั้นตาราง BESS ใน Excel ทีละไฟล์แล้ว โยนไฟล์มิเตอร์เข้า LoadVerify ตรวจฟรีใน RAM และออกรายงาน Board PDF 2 หน้าเสนอผู้บริหารใน 60 วินาที (฿990 จ่ายครั้งเดียวผ่าน PromptPay ไม่มีรายเดือน)"
+  },
+  {
+    "slug": "thailand-pea-tou-1c-vs-05c-demand-charge-math",
+    "lang": "th",
+    "category": "Thailand PEA/MEA TOU",
+    "title": "ทำไมแบตเตอรี่โรงงานไทยต้องเช็ก 1.0C เทียบ 0.5C ก่อนเสนอราคา (ค่า Demand ฿132.93/kW)",
+    "summary": "ภายใต้ค่าไฟ TOU กฟภ. และ กฟน. ส่วนต่างค่าไฟรายหน่วยมีจำกัด แต่ค่าความต้องการพลังไฟฟ้า ฿132.93/kW-เดือน ทำให้อินเวอร์เตอร์ 1.0C พลิก NPV จากติดลบเป็นบวกได้",
+    "embed_slug": "pea-tou-bess-thailand",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=financials&preset=pea_tou_th&lang=th&currency=THB",
+    "tool_url": "https://loadverify.vercel.app/tools/pea-tou-bess-thailand",
+    "takeaways": [
+      "แบตเตอรี่ขนาด kWh เท่ากันแต่ PCS 1.0C ตัดยอด Peak 15 นาทีได้สูงกว่า 0.5C ถึง 2 เท่า",
+      "โรงงานที่มี Peak พุ่งสั้นช่วงเปิดเครื่องจักรตอนเช้าจะได้คืนทุนเร็วกว่ามากเมื่อจำลองที่ 1.0C",
+      "ควรจำลองเทียบ 0.25C, 0.5C และ 1.0C พร้อมค่าเสื่อม 2%/ปี ก่อนสรุปงบ CAPEX"
+    ],
+    "formula": "Annual_MD_Cut_THB = Shaved_Peak_kW * 132.93 * 12",
+    "social_caption": "พลาดที่พบบ่อยที่สุดของโปรเจกต์ BESS โรงงานไทยคือเลือกอินเวอร์เตอร์ 0.5C แทน 1.0C จน NPV 10 ปีติดลบ ลองเทียบ 1.0C vs 0.5C บนเรตค่าไฟ PEA/MEA จริงได้ฟรีใน 10 วินาที"
+  },
+  {
+    "slug": "thailand-factory-quick-site-input-4-numbers",
+    "lang": "th",
+    "category": "Thailand EPC Workflow",
+    "title": "ยังไม่มีไฟล์มิเตอร์ AMR จากการไฟฟ้า? ประเมินโซลาร์ + แบตโรงงานได้ทันทีจาก 4 ตัวเลขบนบิล",
+    "summary": "โหมด Quick Site Input สร้างโหลดโปรไฟล์จำลองใน RAM จากค่า Peak kW โหลดกลางคืน และขนาดโซลาร์ เพื่อให้ทีมเซลส์ EPC ประเมินความเป็นไปได้เบื้องต้นหน้างานได้ทันที",
+    "embed_slug": "factory-peak-shaving-thailand-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=import&preset=pea_tou_th&lang=th&currency=THB",
+    "tool_url": "https://loadverify.vercel.app/tools/factory-peak-shaving-thailand-calculator",
+    "takeaways": [
+      "กรอกแค่ Peak kW, โหลดกลางคืน, ขนาดโซลาร์ kWp และจำนวนชั่วโมงที่ต้องการประเมิน (24 ถึง 8,760 ชม.)",
+      "สร้างไฟล์ CSV ในหน่วยความจำเบราว์เซอร์และรันผ่านเครื่องคำนวณตัวเดียวกับไฟล์มิเตอร์จริง",
+      "เหมาะสำหรับคัดกรองลูกค้ารอบแรกก่อนขอไฟล์ AMR ราย 15 นาทีจากการไฟฟ้า"
+    ],
+    "formula": "Quick_Screen = Load_Model(Peak_kW, Night_kW, Solar_kWp, Hours)",
+    "social_caption": "ไปพบลูกค้าโรงงานแล้วยังไม่มีไฟล์มิเตอร์ AMR? หยิบบิลค่าไฟ กฟภ./กฟน. มากรอกแค่ 4 ตัวเลขในโหมด Quick Site Input ของ LoadVerify ก็ได้กราฟและจุดคุ้มทุนแบตทันทีฟรี"
+  },
+  {
+    "slug": "thailand-factory-night-chiller-compressor-phantom-load",
+    "lang": "th",
+    "category": "ISO 50006 Forensics",
+    "title": "เช็กไฟรั่วโรงงานตอนกลางคืน (ปั๊มลม & Chiller ค้าง) ลดค่าไฟหลักแสนแบบไม่ต้องซื้อแบต",
+    "summary": "โรงงานไทยจำนวนมากจ่ายค่าไฟตอนตี 2 โดยไม่รู้ตัว วิธีใช้เกณฑ์ฐานโหลด P10 ตามมาตรฐาน ISO 50006 จับ 5 วันที่โหลดผีพุ่งสูงผิดปกติก่อนตัดสินใจลงทุน BESS",
+    "embed_slug": "iso-50006-phantom-load",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=forensics&preset=pea_tou_th&lang=th&currency=THB",
+    "tool_url": "https://loadverify.vercel.app/tools/iso-50006-phantom-load",
+    "takeaways": [
+      "เทียบโหลดจริงช่วง 22:00-05:00 กับฐาน P10 เพื่อแยกโหลดจำเป็นออกจากเครื่องจักรที่เปิดทิ้งหรือลมรั่ว",
+      "การปิดจุดรั่วกลางคืนให้ผลประหยัดแบบ Zero-CAPEX และคืนทุนทันทีโดยไม่ต้องรอกำไรจากแบตเตอรี่",
+      "ชี้วันที่เกิดเหตุ Top 5 ให้ทีมซ่อมบำรุงเข้าตรวจมิเตอร์ย่อยได้ตรงจุด"
+    ],
+    "formula": "Phantom_Cost_THB = sum_offhours(max(0, Load_kW - P10_kW)) * OffPeak_THB",
+    "social_caption": "ก่อนเสนอขายแบตเตอรี่ให้โรงงาน ลองจับไฟรั่วกลางคืน (Phantom Load) ตามเกณฑ์ ISO 50006 P10 ให้ CFO ดูก่อน หลายไซต์ประหยัดได้หลักแสนต่อปีด้วยงบ 0 บาท"
+  },
+  {
+    "slug": "thailand-cold-storage-tou-demand-shaving-bess",
+    "lang": "th",
+    "category": "Thailand PEA/MEA TOU",
+    "title": "ห้องเย็นและโรงงานอาหารไทย: ตัดยอด Peak คอมเพรสเซอร์ทำความเย็นด้วย LFP BESS",
+    "summary": "โหลดห้องเย็นทำงาน 24 ชั่วโมงและมีจังหวะคอมเพรสเซอร์สตาร์ทพร้อมกันตอนบ่าย วิธีเช็กว่าควรตัด Demand Charge กี่ kW เพื่อให้ NPV 10 ปีคุ้มที่สุด",
+    "embed_slug": "cold-storage-solar-bess",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=financials&preset=pea_tou_th&lang=th&currency=THB",
+    "tool_url": "https://loadverify.vercel.app/tools/cold-storage-solar-bess",
+    "takeaways": [
+      "ห้องเย็นมี Load Factor สูง ทำให้มีไฟโซลาร์เหลือทิ้งน้อยกว่าโรงงานทั่วไป มูลค่าหลักจึงอยู่ที่ Demand Shaving",
+      "ระบบจะชี้ชัดว่าขนาดแบตไหนตัด Peak ได้คุ้มค่าก่อนที่ CAPEX จะเกินจุดคุ้มทุน",
+      "ส่งออกไฟล์ Dispatch 8,760 ชม. เพื่อตรวจร่วมกับรอบละลายน้ำแข็ง (Defrost) ของห้องเย็นได้"
+    ],
+    "formula": "ColdStorage_NPV = -CAPEX + sum_10yr(Demand_Cut + Peak_Shift - OM) / (1+r)^t",
+    "social_caption": "โรงงานห้องเย็นในไทยมีโหลด 24 ชม. แต่โดนค่า Demand พุ่งช่วงคอมเพรสเซอร์สตาร์ทตอนบ่าย มาดูวิธีเช็กขนาดแบต LFP ที่คุ้มจริงบนเรต PEA/MEA TOU"
+  },
+  {
+    "slug": "thailand-honest-defer-verdict-builds-cfo-trust",
+    "lang": "th",
+    "category": "Thailand EPC Workflow",
+    "title": "ทำไมรายงานวิศวกรรมที่กล้าแนะนำว่า 'ยังไม่ควรติดแบต (Defer)' ถึงช่วย EPC ปิดงานได้ง่ายขึ้น",
+    "summary": "ผู้บริหารโรงงานมักระแวงใบเสนอราคาที่บอกว่าคืนทุน 2 ปีทุกโครงการ การแสดงตัวเลข Breakeven CAPEX และค่าเสื่อมแบต 2%/ปีอย่างตรงไปตรงมาสร้างความน่าเชื่อถือเหนือคู่แข่ง",
+    "embed_slug": "bess-payback-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?preset=pea_tou_th&lang=th&currency=THB",
+    "tool_url": "https://loadverify.vercel.app/case-studies",
+    "takeaways": [
+      "ราว 1 ใน 3 โรงงานที่ตรวจจากไฟล์ 8,760 ชม. จริงมี NPV ติดลบที่ราคาแบตปัจจุบันและควรแก้ไฟรั่วก่อน",
+      "LoadVerify คำนวณราคาแบตจุดคุ้มทุน (Breakeven THB/kWh) ให้ CFO เห็นชัดเจนว่าจะควรลงทุนเมื่อราคาลงถึงเท่าไหร่",
+      "ช่วยทีม EPC ขายงาน Solar + ปรับปรุงพลังงานได้ทันทีโดยไม่เสียชื่อเสียงภายหลัง"
+    ],
+    "formula": "Verdict = DEPLOY if NPV_10yr > 0 else DEFER (report Breakeven CAPEX)",
+    "social_caption": "เซลส์ 10 เจ้าบอกโรงงานว่าติดแบตคุ้มหมด แต่ EPC ที่กล้าส่งรายงาน 8,760 ชม. พร้อมบอกตรงๆ ว่าไซต์ไหนควร Defer และแก้ไฟรั่วก่อน มักได้ความไว้วางใจจาก CFO มากที่สุด"
+  },
+  {
+    "slug": "thailand-zero-export-sunday-holiday-recovery",
+    "lang": "th",
+    "category": "Solar Curtailment",
+    "title": "โซลาร์โรงงานวันอาทิตย์โดนกันย้อน (Zero-Export) ตัดทิ้งเท่าไหร่ เช็กจากกราฟ 8,760 ชม.",
+    "summary": "โรงงานหยุดวันอาทิตย์และนักขัตฤกษ์กว่า 65 วันต่อปี ทำให้อินเวอร์เตอร์ถูกสั่งลดกำลังผลิต วิธีแยก Zero-Export Clipping ออกจากปัญหาแผงสกปรกหรือสตริงขาด",
+    "embed_slug": "zero-export-solar-thailand-audit",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=forensics&preset=pea_tou_th&lang=th&currency=THB",
+    "tool_url": "https://loadverify.vercel.app/tools/zero-export-solar-thailand-audit",
+    "takeaways": [
+      "แยกไฟที่สูญเสียเพราะโหลดต่ำวันอาทิตย์ออกจากไฟตกในวันทำงานที่โหลดยังสูง",
+      "ประเมินเพดานรายได้สูงสุดที่แบตเตอรี่เก็บคืนได้หลังหัก Round-Trip Efficiency 88%",
+      "ลดความเสี่ยงซื้อแบตใหญ่เกินจำเป็นเมื่อปัญหาจริงคืออินเวอร์เตอร์ทริป"
+    ],
+    "formula": "Max_BESS_PV_Value = Curtailed_kWh * 0.88 * OnPeak_Tariff_THB",
+    "social_caption": "ติดโซลาร์โรงงานแล้วสงสัยว่าทำไมผลิตไฟได้ไม่ถึงเป้าในวันหยุด? แยก Zero-Export Clipping ออกจากอินเวอร์เตอร์มีปัญหาได้ฟรีจากไฟล์มิเตอร์ 8,760 ชม."
+  },
+  {
+    "slug": "thailand-ev-fast-charger-demand-spike-bess",
+    "lang": "th",
+    "category": "EV & Microgrid",
+    "title": "สถานีชาร์จ EV และอาคารพาณิชย์ไทย: กันค่า Demand Charge พุ่งด้วยแบต LFP Buffer",
+    "summary": "เมื่อรถ EV หลายคันเข้าชาร์จ DC พร้อมกันเพียง 15 นาที ค่า Demand Charge กฟภ./กฟน. จะคิดเต็มเดือน วิธีประเมินขนาด LFP Buffer เพื่อลดยอดรับไฟจากหม้อแปลง",
+    "embed_slug": "ev-fleet-microgrid-simulator",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=sandbox&preset=pea_tou_th&lang=th&currency=THB",
+    "tool_url": "https://loadverify.vercel.app/tools/ev-fleet-microgrid-simulator",
+    "takeaways": [
+      "จำลองโหลด EV Fast Charger ร่วมกับโซลาร์และแบตใน Grid Sandbox รายชั่วโมง",
+      "ชะลอค่าใช้จ่ายในการขยายขนาดหม้อแปลงจำหน่ายด้วย LFP 1.0C Peak Shaving",
+      "ตรวจสอบความคุ้มทุน 10 ปีในหน่วยเงินบาทก่อนสั่งซื้อตู้ BESS"
+    ],
+    "formula": "Transformer_Relief_kW = Peak_EV_Load_kW - Grid_Cap_kW",
+    "social_caption": "สถานีชาร์จ EV และคลังสินค้ารถไฟฟ้าโดนค่า Demand พุ่งเพราะชาร์จพร้อมกัน 15 นาที ลองจำลองแบต LFP Buffer ลดพีคหม้อแปลงได้ฟรีบน LoadVerify"
+  },
+  {
+    "slug": "japan-ci-12-month-demand-ratchet-bess-jpy",
+    "lang": "en",
+    "category": "Regional Tariffs (APAC)",
+    "title": "Japan C&I High-Voltage Demand Ratchets: Why One 30-Min Summer Peak Sets 12 Months of Fees",
+    "summary": "Japanese commercial high-voltage tariffs lock monthly basic charges to the highest 30-minute demand spike of the trailing 12 months. How 1.0C LFP shaving protects annual JPY margins.",
+    "embed_slug": "peak-shaving-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026&lang=ja&currency=JPY",
+    "tool_url": "https://loadverify.vercel.app/tools/peak-shaving-calculator",
+    "takeaways": [
+      "A single unclipped summer HVAC surge increases fixed demand fees for the next 12 billing cycles.",
+      "LoadVerify models 8,760-hour peak clipping directly in JPY with native Japanese UI.",
+      "Export a 2-page Board PDF and 8,760h Dispatch CSV on demand with zero server disk retention."
+    ],
+    "formula": "Ratchet_Savings_JPY = Clipped_Peak_kW * Monthly_Basic_Rate_JPY * 12",
+    "social_caption": "In Japan, one unbuffered 30-minute summer peak locks in higher basic electricity fees for 12 full months. Model commercial LFP peak shaving in JPY with zero login."
+  },
+  {
+    "slug": "vietnam-evn-dual-peak-ci-solar-bess-vnd",
+    "lang": "en",
+    "category": "Regional Tariffs (ASEAN)",
+    "title": "Vietnam EVN Dual-Peak Factory Tariffs: Sizing LFP Storage Around 09:30 and 17:00 Windows",
+    "summary": "Vietnam industrial tariffs charge two distinct daily peak windows while rooftop zero-export limits clip midday solar. How to screen VND/USD BESS payback across 8,760 hours.",
+    "embed_slug": "bess-sizing-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026&lang=vi&currency=VND",
+    "tool_url": "https://loadverify.vercel.app/tools/bess-sizing-calculator",
+    "takeaways": [
+      "Dual daily peak windows increase battery cycling throughput, making 2.0%/yr LFP degradation modeling essential.",
+      "Midday zero-export clipping between 11:30 and 14:00 can feed directly into the 17:00-20:00 EVN evening peak.",
+      "Run full 7-size sweeps in VND or USD inside browser RAM without uploading sensitive factory files to a database."
+    ],
+    "formula": "EVN_Shift_VND = Captured_Midday_kWh * 0.88 * EVN_Peak_VND",
+    "social_caption": "Vietnam EVN industrial tariffs hit factories with two peak windows every day. Screen midday solar capture and evening LFP discharge in VND directly in your browser."
+  },
+  {
+    "slug": "germany-rlm-15min-leistungspreis-bess-eur",
+    "lang": "en",
+    "category": "Regional Tariffs (Europe)",
+    "title": "Germany RLM 15-Minute Leistungspreis: Clipping Annual Peak Grid Fees With Gewerbespeicher",
+    "summary": "German industrial sites with RLM meters pay annual Leistungspreis grid fees on their single highest 15-minute spike. How to screen Lastspitzenkappung in EUR with GDPR-clean RAM processing.",
+    "embed_slug": "germany-gewerbespeicher-peak-shaving-rechner",
+    "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026&lang=de&currency=EUR",
+    "tool_url": "https://loadverify.vercel.app/tools/germany-gewerbespeicher-peak-shaving-rechner",
+    "takeaways": [
+      "Automatic parsing of European semicolon CSVs and comma decimal formats (35,040 quarter-hour rows).",
+      "Strictly zero-retention RAM architecture keeps industrial RLM meter logs GDPR-clean with 0 bytes persisted.",
+      "Compare 7 storage capacities in EUR and export a 2-page executive PDF plus full 8,760h CSV."
+    ],
+    "formula": "Lastspitzenkappung_EUR = Reduced_Annual_15min_Peak_kW * Leistungspreis_EUR",
+    "social_caption": "German RLM industrial meters bill annual Leistungspreis on one 15-minute spike. Parse European semicolon CSVs in RAM and size Gewerbespeicher in EUR in 60 seconds."
+  },
+  {
+    "slug": "uk-half-hourly-hh-meter-triad-bess-gbp",
+    "lang": "en",
+    "category": "Regional Tariffs (Europe)",
+    "title": "UK Half-Hourly (HH) Commercial Meters: Red-Band Peak Shaving & BESS Screening in GBP",
+    "summary": "UK commercial sites face steep red-band DUoS rates between 16:00 and 19:00 alongside capacity charges. Screen 17,520 half-hourly rows in GBP before commissioning full PVsyst models.",
+    "embed_slug": "uk-half-hourly-meter-bess-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026&currency=GBP",
+    "tool_url": "https://loadverify.vercel.app/tools/uk-half-hourly-meter-bess-calculator",
+    "takeaways": [
+      "Ingests UK 30-minute HH CSV/XLSX exports automatically and aggregates hourly dispatch profiles.",
+      "Separates winter evening peak shaving from midday solar export constraints.",
+      "Delivers a board-ready 2-page PDF and 8,760-row Excel-auditable CSV with one-time checkout."
+    ],
+    "formula": "UK_RedBand_Value = Shifted_kWh * (Red_DUoS - Green_DUoS / 0.88)",
+    "social_caption": "Working with UK 30-minute HH meter files? Screen red-band DUoS peak shaving and 10-year LFP BESS payback in GBP in under a minute."
+  },
+  {
+    "slug": "texas-ercot-4cp-coincident-peak-bess-usd",
+    "lang": "en",
+    "category": "Regional Tariffs (North America)",
+    "title": "Texas ERCOT 4CP Transmission Charges: How Four 15-Min Summer Windows Drive Commercial BESS ROI",
+    "summary": "Large Texas C&I loads pay next year's transmission cost of service based on average demand during four summer 4CP intervals. How 1.0C LFP discharge slashes annual TDSP charges.",
+    "embed_slug": "texas-ercot-4cp-commercial-bess-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026&currency=USD",
+    "tool_url": "https://loadverify.vercel.app/tools/texas-ercot-4cp-commercial-bess-calculator",
+    "takeaways": [
+      "High-power 1.0C LFP systems maximize kW reduction during June through September 4CP windows.",
+      "Combining 4CP transmission avoidance with monthly NCP demand shaving strengthens 10-year IRR.",
+      "Verify exact hourly SoC headroom using the downloadable 8,760h Dispatch CSV."
+    ],
+    "formula": "ERCOT_4CP_Savings = Average_4CP_kW_Cut * TDSP_Rate_USD * 12",
+    "social_caption": "In ERCOT, just four 15-minute summer intervals set an entire year of commercial transmission charges. Screen 1.0C LFP BESS peak shaving in USD free in your browser."
+  },
+  {
+    "slug": "india-ci-tod-tariff-solar-bess-inr",
+    "lang": "en",
+    "category": "Regional Tariffs (South Asia)",
+    "title": "India C&I Time-of-Day (ToD) Tariffs & Maximum Demand Penalties: LFP BESS Screening in INR",
+    "summary": "Indian state DISCOMs apply evening ToD surcharges alongside kVA maximum demand charges and DG set backup costs. Screen commercial LFP sizing in INR with 2%/yr degradation.",
+    "embed_slug": "india-ci-tod-tariff-solar-bess-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026&lang=hi&currency=INR",
+    "tool_url": "https://loadverify.vercel.app/tools/india-ci-tod-tariff-solar-bess-calculator",
+    "takeaways": [
+      "Evening ToD peak surcharges plus monthly demand charges create stacked value for 2-hour LFP storage.",
+      "Honest 10-year DCF modeling separates viable industrial retrofits from over-quoted packs.",
+      "Native INR display and Hindi UI with zero-retention browser RAM processing."
+    ],
+    "formula": "ToD_Savings_INR = Shaved_kW * MD_INR * 12 + Shifted_kWh * ToD_Spread_INR",
+    "social_caption": "Evaluating commercial solar + BESS under Indian DISCOM ToD tariffs? Run a 7-size LFP NPV sweep in INR directly in your browser with zero login."
+  },
+  {
+    "slug": "singapore-ema-commercial-solar-bess-sgd",
+    "lang": "en",
+    "category": "Regional Tariffs (ASEAN)",
+    "title": "Singapore Commercial Solar + BESS: Contracted Capacity & Peak Shaving Economics in SGD",
+    "summary": "Singapore C&I facilities face contracted capacity penalties and tight roof footprints. How to verify whether LFP peak shaving beats pure rooftop PV in SGD.",
+    "embed_slug": "bess-sizing-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026&currency=SGD",
+    "tool_url": "https://loadverify.vercel.app/benchmarks",
+    "takeaways": [
+      "Audit 30-minute SP Group interval files to isolate contracted capacity exceedances.",
+      "Identify overnight chiller and AHU baseload waste before spending CAPEX on storage.",
+      "Export a board-ready 2-page PDF in SGD for facilities management review."
+    ],
+    "formula": "SG_Capacity_Savings = Avoided_Uncontracted_kW * Penalty_SGD * 12",
+    "social_caption": "Auditing a Singapore commercial rooftop + BESS retrofit? Screen SP Group interval data, overnight chiller waste, and 10-year NPV in SGD in 60 seconds."
+  },
+  {
+    "slug": "indonesia-pln-industrial-solar-bess-idr",
+    "lang": "en",
+    "category": "Regional Tariffs (ASEAN)",
+    "title": "Indonesia PLN WBP / LWBP Industrial Tariffs: Screening Factory Solar + BESS in IDR",
+    "summary": "Indonesian factories on PLN I-3 and I-4 tariffs pay elevated WBP evening rates alongside strict solar export quotas. How to test LFP storage economics in IDR.",
+    "embed_slug": "bess-sizing-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026&lang=id&currency=IDR",
+    "tool_url": "https://loadverify.vercel.app/benchmarks",
+    "takeaways": [
+      "Evening WBP tariff premiums reward shifting daytime zero-export solar surplus into 17:00-22:00 peaks.",
+      "Native Bahasa Indonesia UI and IDR currency formatting for local EPC proposals.",
+      "Flags Defer sites honestly when CAPEX exceeds 10-year discounted tariff savings."
+    ],
+    "formula": "PLN_Shift_IDR = Shifted_kWh * (WBP_IDR - LWBP_IDR / 0.88)",
+    "social_caption": "Modeling Indonesia PLN WBP/LWBP factory tariffs with rooftop solar + LFP BESS? Run a 7-size IDR sensitivity check free in browser RAM."
+  },
+  {
+    "slug": "south-korea-kepco-industrial-ess-krw",
+    "lang": "en",
+    "category": "Regional Tariffs (APAC)",
+    "title": "South Korea KEPCO Industrial Peak-Demand ESS Sizing: 10-Year DCF Math in KRW",
+    "summary": "Korean industrial electricity bills tie base charges to 15-minute peak kW across summer and winter seasons. How deterministic 8,760h modeling validates ESS ROI in KRW.",
+    "embed_slug": "peak-shaving-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026&lang=ko&currency=KRW",
+    "tool_url": "https://loadverify.vercel.app/tools/peak-shaving-calculator",
+    "takeaways": [
+      "Separate peak-shaving savings from seasonal TOU arbitrage across all 8,760 hours.",
+      "Include realistic 2.0%/yr LFP capacity fade and 88% round-trip efficiency.",
+      "Available in Korean UI and KRW with instant 2-page executive PDF export."
+    ],
+    "formula": "KEPCO_Savings_KRW = Clipped_Peak_kW * Base_Charge_KRW * 12 + TOU_Shift",
+    "social_caption": "Screening KEPCO industrial peak-cut ESS projects? Run an 8,760-hour LFP sizing sweep in KRW with native Korean UI and zero file retention."
+  },
+  {
+    "slug": "epc-white-label-board-pdf-before-homer-pro",
+    "lang": "en",
+    "category": "EPC Engineering Workflow",
+    "title": "Why Solar EPCs Run a 60-Second 8,760h Screening PDF Before Opening HOMER Pro or PVsyst",
+    "summary": "Spending 8 hours in desktop software on a lead that turns out to be NPV-negative burns engineering payroll. How a 2-page Board PDF + 8,760h CSV pre-qualifies C&I bids fast.",
+    "embed_slug": "solar-epc-white-label-bess-proposal",
+    "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026",
+    "tool_url": "https://loadverify.vercel.app/tools/solar-epc-white-label-bess-proposal",
+    "takeaways": [
+      "Drop any 15-min or 60-min utility CSV/XLSX and get a 7-size LFP sweep in under 2 seconds.",
+      "Present a clean 2-page White-Label Board PDF ($29 / THB 990 one-time, no subscription) to qualify CFO interest first.",
+      "Keep full auditability with an 8,760-row hourly SoC and grid-import Dispatch CSV."
+    ],
+    "formula": "Bid_Screening_ROI = 8_Saved_Eng_Hours vs $29_Board_PDF_Pass",
+    "social_caption": "Stop burning 6 hours in Excel or HOMER Pro before knowing if a factory BESS deal even pencils out. Screen 8,760h meter files free in RAM and export a 2-page Board PDF for $29 one-time."
+  },
+  {
+    "slug": "auditing-8760h-dispatch-csv-in-excel",
+    "lang": "en",
+    "category": "EPC Engineering Workflow",
+    "title": "No Black Boxes: How to Audit Every Hour of an 8,760-Row BESS Dispatch CSV in Excel",
+    "summary": "Finance teams distrust black-box battery calculators. Here is the exact 10-column hourly dispatch schema that lets CFOs verify charge, discharge, SoC bounds, and net grid import cell by cell.",
+    "embed_slug": "solar-bess-8760-dispatch-csv-generator",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=financials&preset=lfp2026",
+    "tool_url": "https://loadverify.vercel.app/tools/solar-bess-8760-dispatch-csv-generator",
+    "takeaways": [
+      "Verify 10% to 95% SoC clamping and 88% round-trip efficiency across every single hour of the year.",
+      "Confirm peak shaving never exceeds the configured PCS C-rate limit (0.25C, 0.5C, or 1.0C).",
+      "Included alongside the 2-page Board PDF inside the one-time $29 / THB 990 Board PDF Pass."
+    ],
+    "formula": "Net_Grid_kW(t) = max(0, Load_kW(t) - Solar_kW(t) - BESS_Discharge(t) + BESS_Charge(t))",
+    "social_caption": "Never pitch a black-box battery ROI number to a CFO. Export the full 8,760-row hourly SoC and grid-import Dispatch CSV alongside your 2-page Board PDF."
+  },
+  {
+    "slug": "lfp-bess-10-year-capex-breakeven-threshold",
+    "lang": "en",
+    "category": "BESS Financial Modeling",
+    "title": "Finding the Exact Breakeven Turnkey CAPEX ($/kWh) When a C&I BESS Project Turns NPV-Positive",
+    "summary": "When a battery bid comes back NPV-negative at $300/kWh, the next question from every factory owner is simple: at what battery price does it pay off? Here is the exact sensitivity method.",
+    "embed_slug": "bess-payback-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=financials&preset=lfp2026",
+    "tool_url": "https://loadverify.vercel.app/tools/bess-payback-calculator",
+    "takeaways": [
+      "Sweeping turnkey CAPEX from $180 to $450/kWh shows buyers exact sensitivity as LFP pack prices fall.",
+      "Including 1.5%/yr O&M and 2.0%/yr capacity fade prevents overstating 10-year IRR by 3 to 5 points.",
+      "Live sliders in LoadVerify recalculate all 7 battery sizes across 8,760 hours in real time."
+    ],
+    "formula": "Breakeven_CAPEX = PV(10yr_Net_Savings) / Optimal_kWh",
+    "social_caption": "When a factory BESS audit comes back negative, show the CFO the exact $/kWh breakeven CAPEX instead of fudging the assumptions. Try the live sensitivity sweep in LoadVerify."
+  },
+  {
+    "slug": "hospital-data-center-backup-bess-peak-shaving",
+    "lang": "en",
+    "category": "EV & Microgrid",
+    "title": "Hospitals & Data Centers: Stacking Blackout Ride-Through With Monthly Peak Demand Shaving",
+    "summary": "Critical facilities already budget for backup power. How to evaluate usable 90% DoD blackout runtime alongside daily peak demand savings in a single 8,760h study.",
+    "embed_slug": "data-center-hospital-bess-peak-shaving",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=sandbox&preset=lfp2026",
+    "tool_url": "https://loadverify.vercel.app/tools/data-center-hospital-bess-peak-shaving",
+    "takeaways": [
+      "Reserve a minimum SoC floor for grid-outage ride-through while dispatching the upper SoC band for peak shaving.",
+      "Toggle Test Blackout in LoadVerify Grid Sandbox to verify hour-by-hour survival of critical loads.",
+      "Separate must-run IT and medical loads from sheddable HVAC before finalizing PCS kW ratings."
+    ],
+    "formula": "Backup_Hours = (Usable_kWh * 0.94_Inverter) / Critical_Load_kW",
+    "social_caption": "Sizing hybrid LFP storage for a hospital or data center? Check usable blackout ride-through hours and monthly peak demand savings side by side in LoadVerify."
+  },
+  {
+    "slug": "ac-vs-dc-coupled-commercial-bess-retrofit-guide",
+    "lang": "en",
+    "category": "BESS Financial Modeling",
+    "title": "AC-Coupled vs. DC-Coupled BESS Retrofits on Existing Commercial Solar Rooftops",
+    "summary": "Most industrial factories already have string solar inverters installed. When does AC-coupled retrofit simplicity beat DC-coupled efficiency on 10-year NPV?",
+    "embed_slug": "bess-sizing-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=financials&preset=lfp2026",
+    "tool_url": "https://loadverify.vercel.app/tools/bess-sizing-calculator",
+    "takeaways": [
+      "AC-coupled retrofits preserve existing PV inverter warranties and minimize downtime during factory tie-ins.",
+      "DC-coupled systems recover clipped PV beyond inverter AC limits but require hybrid inverter replacement.",
+      "Model round-trip efficiency and CAPEX differences directly in LoadVerify before locking EPC architecture."
+    ],
+    "formula": "Retrofit_Delta_NPV = NPV(AC_Coupled) - NPV(DC_Coupled)",
+    "social_caption": "Retrofitting batteries onto an existing factory solar roof? Compare AC-coupled tie-in simplicity against DC-coupled clipping recovery before quoting hardware."
+  },
+  {
+    "slug": "canada-ontario-ici-5cp-industrial-bess-cad",
+    "lang": "en",
+    "category": "Regional Tariffs (North America)",
+    "title": "Ontario ICI Class A Global Adjustment (5CP): Peak-Shaving BESS Math in CAD",
+    "summary": "Ontario Class A industrial facilities pay Global Adjustment charges based on their share of the province's five highest peak hours. How 1.0C LFP shaving unlocks fast CAD payback.",
+    "embed_slug": "peak-shaving-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026&currency=CAD&crate=1",
+    "tool_url": "https://loadverify.vercel.app/tools/peak-shaving-calculator",
+    "takeaways": [
+      "Five summer/winter coincident peak hours determine an entire year of Global Adjustment allocation.",
+      "High-power 1.0C discharge delivers twice the coincident peak kW reduction per kWh of battery.",
+      "Screen CAD cashflows and 10-year NPV in browser RAM with zero server file retention."
+    ],
+    "formula": "GA_Savings_CAD = PDF_Reduction * Total_Provincial_GA_Pool",
+    "social_caption": "Under Ontario ICI Class A Global Adjustment, five peak hours set a factory's annual bill. Screen 1.0C LFP peak shaving in CAD in under 60 seconds."
+  },
+  {
+    "slug": "uae-mena-industrial-solar-bess-peak-cooling-aed",
+    "lang": "en",
+    "category": "Regional Tariffs (MENA)",
+    "title": "UAE & MENA Industrial Solar + BESS: Managing Afternoon Chiller Peaks & Export Limits (AED)",
+    "summary": "Commercial campuses across the UAE and GCC combine intense midday irradiance with sustained evening cooling loads. How to audit curtailment and peak shaving in AED.",
+    "embed_slug": "solar-curtailment-analyzer",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=forensics&lang=ar&currency=AED",
+    "tool_url": "https://loadverify.vercel.app/tools/solar-curtailment-analyzer",
+    "takeaways": [
+      "Separate high-temperature inverter derating and dust soiling from true zero-export clipping.",
+      "Model evening HVAC load shifting and demand reduction natively in AED and Arabic RTL UI.",
+      "Zero-retention RAM engine meets strict industrial data privacy requirements."
+    ],
+    "formula": "MENA_Recovery_AED = (Clipped_PV_kWh * 0.88 + Peak_Shift_kWh) * Peak_AED",
+    "social_caption": "Auditing commercial solar in the UAE or GCC? Separate heat/dust derating from true zero-export curtailment and model LFP BESS in AED with full Arabic RTL support."
+  },
+  {
+    "slug": "factory-15min-meter-data-cleaning-checklist",
+    "lang": "en",
+    "category": "Data Forensics",
+    "title": "5 Utility Meter CSV Traps That Quietly Break Commercial Solar & BESS Financial Models",
+    "summary": "Missing daylight-saving rows, kWh-per-15-min vs kW unit confusion, Buddhist-Era years, and European decimal commas ruin Excel models. How to catch all five automatically.",
+    "embed_slug": "15-minute-interval-data-analyzer",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=import&preset=lfp2026",
+    "tool_url": "https://loadverify.vercel.app/tools/15-minute-interval-data-analyzer",
+    "takeaways": [
+      "Dividing 15-min kWh by 0.25 vs leaving raw kWh understates peak demand by a factor of 4x.",
+      "European semicolon CSVs and Thai Buddhist-Era dates break standard spreadsheet parsers silently.",
+      "LoadVerify auto-detects preamble headers, units, delimiters, and date formats strictly in RAM."
+    ],
+    "formula": "Power_kW = Interval_Energy_kWh * (60 / Interval_Minutes)",
+    "social_caption": "Mixing up 15-min kWh and kW understates factory peak demand by 4x. Drop raw utility CSV or XLSX files into LoadVerify to auto-clean units and dates in browser RAM."
+  },
+  {
+    "slug": "spain-france-eu-industrial-tou-bess-eur",
+    "lang": "en",
+    "category": "Regional Tariffs (Europe)",
+    "title": "Spain 6.1TD & France Tarif Jaune: Screening C&I Peak Power & Solar Self-Consumption in EUR",
+    "summary": "European commercial tariffs combine multi-period P1-P6 energy rates with steep power capacity penalties. How to run fast EUR pre-feasibility before detailed engineering.",
+    "embed_slug": "bess-sizing-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026&lang=es&currency=EUR",
+    "tool_url": "https://loadverify.vercel.app/benchmarks",
+    "takeaways": [
+      "Native French and Spanish interfaces with automatic EUR conversion and semicolon CSV parsing.",
+      "Quantify midday negative-price PV clipping vs evening peak-period energy shifting.",
+      "Export a clean 2-page White-Label Board PDF and 8,760h CSV without annual license lock-in."
+    ],
+    "formula": "EU_BESS_Value = Avoided_Capacity_Penalty_EUR + Peak_Energy_Arbitrage_EUR",
+    "social_caption": "Evaluating commercial storage under Spain 6.1TD or France Tarif Jaune? Parse 15-min European CSVs in RAM and size LFP BESS in EUR in under a minute."
+  },
+  {
+    "slug": "diesel-genset-solar-bess-hybrid-fuel-audit",
+    "lang": "en",
+    "category": "EV & Microgrid",
+    "title": "Solar + LFP BESS vs. Industrial Diesel Gensets: Auditing Off-Grid & Outage Fuel Savings",
+    "summary": "Factories running diesel generators during grid outages or peak tariffs pay $0.30 to $0.45/kWh in fuel and maintenance. How to benchmark hybrid LFP displacement across 8,760 hours.",
+    "embed_slug": "industrial-microgrid-bess-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=sandbox&preset=lfp2026",
+    "tool_url": "https://loadverify.vercel.app/tools/industrial-microgrid-bess-calculator",
+    "takeaways": [
+      "Displacing wet-stacked low-load diesel operation at night dramatically cuts fuel burn per kWh.",
+      "Model hybrid PV + LFP + Grid outage dispatch hour by hour inside Grid Sandbox.",
+      "Verify 10-year NPV against realistic LFP degradation and O&M rates."
+    ],
+    "formula": "Diesel_Savings = Displaced_Genset_kWh * (Fuel_L_per_kWh * Diesel_Price + OM)",
+    "social_caption": "Running industrial diesel generators during peak tariffs or grid outages costs $0.35+/kWh. Benchmark hybrid Solar + LFP BESS payback across 8,760 hours in LoadVerify."
+  },
+  {
+    "slug": "warehouse-logistics-rooftop-solar-bess-audit",
+    "lang": "en",
+    "category": "Solar Curtailment",
+    "title": "Logistics Warehouses: Matching Oversized Solar Roofs With Forklift Charging & LFP BESS",
+    "summary": "Distribution centers have massive flat roofs but spiky shift-change forklift charging loads. How 8,760h meter forensics sizes the right storage pack without overspending.",
+    "embed_slug": "zero-export-solar-calculator",
+    "studio_url": "https://loadverify.vercel.app/studio?tab=forensics&preset=lfp2026",
+    "tool_url": "https://loadverify.vercel.app/tools/zero-export-solar-calculator",
+    "takeaways": [
+      "Capture noon rooftop solar surplus before afternoon forklift charger banks spike monthly demand.",
+      "Detect weekend standby HVAC and lighting waste across empty warehouse shifts.",
+      "Generate a 2-page Board PDF ready for logistics asset managers in 60 seconds."
+    ],
+    "formula": "Warehouse_Savings = Forklift_Peak_Shaving + Weekend_PV_Capture",
+    "social_caption": "Logistics warehouses have huge solar roofs and spiky forklift charging peaks. Audit midday zero-export waste and size LFP storage across 8,760 hours free in browser RAM."
   }
 ]

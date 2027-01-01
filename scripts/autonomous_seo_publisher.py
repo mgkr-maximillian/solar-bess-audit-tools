@@ -209,7 +209,12 @@ def render_rss_xml(published: list[dict[str, Any]], now_utc: datetime) -> str:
             hour=9, tzinfo=timezone.utc
         )
         human_caption = note.get("social_caption") or note["summary"]
-        desc = f"{human_caption}\n\nTry free (no login, RAM-only): {note['studio_url']}"
+        sep = "&" if "?" in note["studio_url"] else "?"
+        tracked_studio = f"{note['studio_url']}{sep}utm_source=facebook_rss&utm_medium=social&utm_campaign={note['slug']}"
+        if note.get("lang") == "th":
+            desc = f"{human_caption}\n\nทดลองวิเคราะห์ฟรีในเบราว์เซอร์ (RAM ล้วนไม่เก็บไฟล์) หรือออกรายงาน Board PDF 2 หน้า + CSV 8,760 ชม. (฿990 จ่ายครั้งเดียวผ่าน PromptPay): {tracked_studio}"
+        else:
+            desc = f"{human_caption}\n\nScreen free in browser RAM (0 bytes stored) or export a 2-page White-Label Board PDF + 8,760h Dispatch CSV ($29 / THB 990 one-time): {tracked_studio}"
         items.append(
             "    <item>\n"
             f"      <title>{_esc(note['title'])}</title>\n"
@@ -228,6 +233,7 @@ def render_rss_xml(published: list[dict[str, Any]], now_utc: datetime) -> str:
     <title>LoadVerify — Solar PV &amp; LFP BESS Engineering Field Notes</title>
     <link>{PAGES_BASE}/</link>
     <atom:link href="{PAGES_BASE}/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>Deterministic C&amp;I solar curtailment diagnostics, ISO 50006 phantom load audits, and LFP BESS peak-shaving engineering notes by LoadVerify.</description>
     <language>en</language>
     <lastBuildDate>{pub_rfc}</lastBuildDate>

@@ -4,7 +4,7 @@ on:
   schedule:
     # Publishes 1 fresh, deeply useful engineering Field Note every Mon / Wed / Fri at 02:30 UTC (09:30 Bangkok)
     # Runs 100% in Microsoft/GitHub Cloud ($0 unlimited public repo minutes, PC completely OFF)
-    - cron: "30 2 * * 1,3,5"
+    - cron: "15 0 * * 1,3,5"
   workflow_dispatch:
 
 permissions:

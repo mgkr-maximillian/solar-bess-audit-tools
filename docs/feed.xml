@@ -4,9 +4,21 @@
     <title>LoadVerify — Solar PV &amp; LFP BESS Engineering Field Notes</title>
     <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/</link>
     <atom:link href="https://mgkr-maximillian.github.io/solar-bess-audit-tools/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>Deterministic C&amp;I solar curtailment diagnostics, ISO 50006 phantom load audits, and LFP BESS peak-shaving engineering notes by LoadVerify.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:43:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 04:54:41 +0000</lastBuildDate>
+    <item>
+      <title>Malaysia TNB C1/E1/E2 Maximum Demand Charges: Rapid 15-Min Peak Shaving BESS Pre-Feasibility</title>
+      <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/malaysia-tnb-maximum-demand-bess-peak-shaving.html</link>
+      <guid isPermaLink="true">https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/malaysia-tnb-maximum-demand-bess-peak-shaving.html</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0000</pubDate>
+      <category>Regional Tariffs (ASEAN)</category>
+      <description>Under Malaysia TNB C1/E1/E2 tariffs, a single 30-minute plant startup spike sets your entire month&#x27;s Maximum Demand penalty. Here is a fast MYR pre-feasibility model for C&amp;I BESS.
+
+Screen free in browser RAM (0 bytes stored) or export a 2-page White-Label Board PDF + 8,760h Dispatch CSV ($29 / THB 990 one-time): https://loadverify.vercel.app/studio?preset=lfp2026&amp;currency=MYR&amp;utm_source=facebook_rss&amp;utm_medium=social&amp;utm_campaign=malaysia-tnb-maximum-demand-bess-peak-shaving</description>
+      <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
+    </item>
     <item>
       <title>วิเคราะห์ค่าไฟ กฟน. (MEA TOU) สำหรับโรงงานและอาคารพาณิชย์ในกรุงเทพฯ–สมุทรปราการ: จุดคุ้มทุน BESS ปี 2026</title>
       <link>https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/mea-bangkok-factory-tou-demand-charge-bess.html</link>
@@ -15,7 +27,7 @@
       <category>Thailand PEA/MEA TOU</category>
       <description>โรงงานเขต กฟน. ที่ Load Factor ต่ำกว่า 0.55 คือกลุ่มที่ติด BESS ตัดพีคคุ้มเร็วที่สุดในปี 2026 — ลองเช็กตัวเลขด้วยปุ่ม Preset TOU ไทย 1 คลิกได้เลยครับ
 
-Try free (no login, RAM-only): https://loadverify.vercel.app/studio?preset=pea_tou_th&amp;lang=th</description>
+ทดลองวิเคราะห์ฟรีในเบราว์เซอร์ (RAM ล้วนไม่เก็บไฟล์) หรือออกรายงาน Board PDF 2 หน้า + CSV 8,760 ชม. (฿990 จ่ายครั้งเดียวผ่าน PromptPay): https://loadverify.vercel.app/studio?preset=pea_tou_th&amp;lang=th&amp;utm_source=facebook_rss&amp;utm_medium=social&amp;utm_campaign=mea-bangkok-factory-tou-demand-charge-bess</description>
       <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
     </item>
     <item>
@@ -26,7 +38,7 @@ Try free (no login, RAM-only): https://loadverify.vercel.app/studio?preset=pea_t
       <category>Industrial Verticals</category>
       <description>Cold-storage compressor spikes punish monthly demand charges—and a 2-hour blackout risks perishable stock. Here is how to balance peak shaving and backup SoC reserve in one LFP model.
 
-Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=sandbox</description>
+Screen free in browser RAM (0 bytes stored) or export a 2-page White-Label Board PDF + 8,760h Dispatch CSV ($29 / THB 990 one-time): https://loadverify.vercel.app/studio?tab=sandbox&amp;utm_source=facebook_rss&amp;utm_medium=social&amp;utm_campaign=cold-storage-warehouse-bess-peak-shaving-backup</description>
       <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
     </item>
     <item>
@@ -37,7 +49,7 @@ Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=sandbox<
       <category>Regional Tariffs (US)</category>
       <description>Under California NEM 3.0, exporting midday commercial solar leaves ~75% of value on the table. Here is how to sanity-check 15-min Green Button data for optimal LFP storage size.
 
-Try free (no login, RAM-only): https://loadverify.vercel.app/studio?preset=lfp2026&amp;currency=USD</description>
+Screen free in browser RAM (0 bytes stored) or export a 2-page White-Label Board PDF + 8,760h Dispatch CSV ($29 / THB 990 one-time): https://loadverify.vercel.app/studio?preset=lfp2026&amp;currency=USD&amp;utm_source=facebook_rss&amp;utm_medium=social&amp;utm_campaign=california-nem3-commercial-solar-bess-arbitrage</description>
       <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
     </item>
     <item>
@@ -48,7 +60,7 @@ Try free (no login, RAM-only): https://loadverify.vercel.app/studio?preset=lfp20
       <category>EPC Workflows</category>
       <description>Stop spending 4 hours in HOMER Pro on C&amp;I leads that fail basic demand-charge physics. A 2-minute 8,760h pre-feasibility screen filters bankable BESS sites on day one.
 
-Try free (no login, RAM-only): https://loadverify.vercel.app/studio?preset=lfp2026</description>
+Screen free in browser RAM (0 bytes stored) or export a 2-page White-Label Board PDF + 8,760h Dispatch CSV ($29 / THB 990 one-time): https://loadverify.vercel.app/studio?preset=lfp2026&amp;utm_source=facebook_rss&amp;utm_medium=social&amp;utm_campaign=fast-homer-pro-pvsyst-pre-feasibility-screening</description>
       <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
     </item>
     <item>
@@ -59,7 +71,7 @@ Try free (no login, RAM-only): https://loadverify.vercel.app/studio?preset=lfp20
       <category>Zero-Export Thailand</category>
       <description>โรงงานหยุดวันอาทิตย์ 52 วัน ไฟโซลาร์โดนกันย้อนตัดทิ้งทั้งวัน — ติดแบต BESS เก็บไฟวันอาทิตย์อย่างเดียวคุ้มจริงไหม? สรุปตัวเลขจากบิล กฟภ. จริงไว้ในบทความนี้ครับ
 
-Try free (no login, RAM-only): https://loadverify.vercel.app/studio?preset=pea_tou_th&amp;lang=th</description>
+ทดลองวิเคราะห์ฟรีในเบราว์เซอร์ (RAM ล้วนไม่เก็บไฟล์) หรือออกรายงาน Board PDF 2 หน้า + CSV 8,760 ชม. (฿990 จ่ายครั้งเดียวผ่าน PromptPay): https://loadverify.vercel.app/studio?preset=pea_tou_th&amp;lang=th&amp;utm_source=facebook_rss&amp;utm_medium=social&amp;utm_campaign=zero-export-solar-sunday-clipping-thai-factories</description>
       <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
     </item>
     <item>
@@ -70,7 +82,7 @@ Try free (no login, RAM-only): https://loadverify.vercel.app/studio?preset=pea_t
       <category>Financial Modeling</category>
       <description>A simple payback number without compounding annual degradation hides real Year 6–10 BESS risk. Here is how 2%/yr LFP capacity fade changes 10-year discounted NPV.
 
-Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=financials&amp;deg=2.0</description>
+Screen free in browser RAM (0 bytes stored) or export a 2-page White-Label Board PDF + 8,760h Dispatch CSV ($29 / THB 990 one-time): https://loadverify.vercel.app/studio?tab=financials&amp;deg=2.0&amp;utm_source=facebook_rss&amp;utm_medium=social&amp;utm_campaign=compounding-lfp-degradation-10yr-bess-npv</description>
       <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
     </item>
     <item>
@@ -81,7 +93,7 @@ Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=financia
       <category>Thailand PEA/MEA Data Engineering</category>
       <description>ใครเคยโยนไฟล์มิเตอร์ AMR กฟภ./กฟน. ที่มีปี พ.ศ. 2569 กับหัวตารางภาษาไทยเข้าโปรแกรมต่างประเทศแล้วพังบ้าง? สรุป 3 จุดที่ต้องแปลงก่อนคำนวณ Peak Shaving + วิธีรันอัตโนมัติใน 10 วินาทีครับ
 
-Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=import&amp;preset=pea_tou_th&amp;lang=th</description>
+ทดลองวิเคราะห์ฟรีในเบราว์เซอร์ (RAM ล้วนไม่เก็บไฟล์) หรือออกรายงาน Board PDF 2 หน้า + CSV 8,760 ชม. (฿990 จ่ายครั้งเดียวผ่าน PromptPay): https://loadverify.vercel.app/studio?tab=import&amp;preset=pea_tou_th&amp;lang=th&amp;utm_source=facebook_rss&amp;utm_medium=social&amp;utm_campaign=thai-buddhist-era-pea-mea-meter-csv-parsing-guide</description>
       <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
     </item>
     <item>
@@ -92,7 +104,7 @@ Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=import&a
       <category>BESS Architecture</category>
       <description>Are you over-sizing commercial LFP battery kWh just to hit a 15-minute peak-shaving kW target? Here is the exact engineering trade-off between 0.25C, 0.5C, and 1.0C PCS ratios.
 
-Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=financials&amp;crate=1.0</description>
+Screen free in browser RAM (0 bytes stored) or export a 2-page White-Label Board PDF + 8,760h Dispatch CSV ($29 / THB 990 one-time): https://loadverify.vercel.app/studio?tab=financials&amp;crate=1.0&amp;utm_source=facebook_rss&amp;utm_medium=social&amp;utm_campaign=c-rate-025c-05c-1c-commercial-lfp-bess-sizing</description>
       <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
     </item>
     <item>
@@ -103,7 +115,7 @@ Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=financia
       <category>ISO 50006 Energy Audits</category>
       <description>Before buying hardware for an industrial plant, check the ISO 50006 P10 off-hour baseline. Overnight compressed-air leaks and Sunday idle chillers routinely waste more money than a new BESS saves in Year 1.
 
-Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=diagnostics</description>
+Screen free in browser RAM (0 bytes stored) or export a 2-page White-Label Board PDF + 8,760h Dispatch CSV ($29 / THB 990 one-time): https://loadverify.vercel.app/studio?tab=diagnostics&amp;utm_source=facebook_rss&amp;utm_medium=social&amp;utm_campaign=iso-50006-p10-sunday-phantom-load-factory-audit</description>
       <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
     </item>
     <item>
@@ -114,7 +126,7 @@ Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=diagnost
       <category>Forensic Solar Diagnostics</category>
       <description>Before sizing a commercial battery on &#x27;curtailed solar,&#x27; run one simple sanity check on your 15-min meter CSV: was grid import actually pinned near zero during those hours? If not, you have an inverter fault—not zero-export clipping.
 
-Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=diagnostics</description>
+Screen free in browser RAM (0 bytes stored) or export a 2-page White-Label Board PDF + 8,760h Dispatch CSV ($29 / THB 990 one-time): https://loadverify.vercel.app/studio?tab=diagnostics&amp;utm_source=facebook_rss&amp;utm_medium=social&amp;utm_campaign=separate-zero-export-curtailment-from-inverter-faults</description>
       <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
     </item>
     <item>
@@ -125,7 +137,7 @@ Try free (no login, RAM-only): https://loadverify.vercel.app/studio?tab=diagnost
       <category>Thailand PEA/MEA TOU</category>
       <description>ปัญหาคลาสสิกของโรงงานไทยที่ติด Solar Rooftop: แดดดี 29 วัน แต่เมฆบังแค่ 15 นาทีตอน 10 โมง ค่า Demand Charge กฟภ. 132.93 ฿/kW ทั้งเดือนดีดกลับเท่าเดิม สรุปวิธีเช็กโหลด 15 นาทีและขนาดแบต LFP Peak Shaving ไว้ใน Field Note นี้ครับ
 
-Try free (no login, RAM-only): https://loadverify.vercel.app/studio?preset=pea_tou_th&amp;lang=th</description>
+ทดลองวิเคราะห์ฟรีในเบราว์เซอร์ (RAM ล้วนไม่เก็บไฟล์) หรือออกรายงาน Board PDF 2 หน้า + CSV 8,760 ชม. (฿990 จ่ายครั้งเดียวผ่าน PromptPay): https://loadverify.vercel.app/studio?preset=pea_tou_th&amp;lang=th&amp;utm_source=facebook_rss&amp;utm_medium=social&amp;utm_campaign=thailand-pea-tou-15min-demand-charge-bess-field-note</description>
       <media:content url="https://loadverify.vercel.app/opengraph-image" medium="image" type="image/png" />
     </item>
   </channel>

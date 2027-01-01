@@ -1,22 +1,5 @@
 [
   {
-    "slug": "malaysia-tnb-maximum-demand-bess-peak-shaving",
-    "lang": "en",
-    "category": "Regional Tariffs (ASEAN)",
-    "title": "Malaysia TNB C1/E1/E2 Maximum Demand Charges: Rapid 15-Min Peak Shaving BESS Pre-Feasibility",
-    "summary": "Industrial facilities under Malaysia's TNB tariffs face steep monthly Maximum Demand (RM/kW) penalties alongside NEM/SELCO solar limits. How to model exact MYR payback in 10 seconds.",
-    "embed_slug": "malaysia-tnb-md-solar-bess-calculator",
-    "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026&currency=MYR",
-    "tool_url": "https://loadverify.vercel.app/tools/malaysia-tnb-md-solar-bess-calculator",
-    "takeaways": [
-      "Monthly TNB Maximum Demand charges are set by the highest 30-minute rolling kW window during peak hours, rewarding fast-response 0.5C–1.0C LFP discharge.",
-      "Self-consumption (SELCO) solar sites with weekend zero-export throttling can stack weekend PV capture with weekday MD shaving.",
-      "Running a 7-size MYR sensitivity sweep lets Malaysian EPCs quote defensible CAPEX and IRR ranges before full site engineering."
-    ],
-    "formula": "Annual_MD_Savings_MYR = sum_m(MD_Shaved_kW_m) * TNB_MD_Rate_MYR",
-    "social_caption": "Under Malaysia TNB C1/E1/E2 tariffs, a single 30-minute plant startup spike sets your entire month's Maximum Demand penalty. Here is a fast MYR pre-feasibility model for C&I BESS."
-  },
-  {
     "slug": "australia-ci-solar-bess-demand-tariff-aud",
     "lang": "en",
     "category": "Regional Tariffs (APAC)",

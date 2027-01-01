@@ -1,6 +1,16 @@
 {
-  "updated_utc": "2026-12-30T09:43:14.287520+00:00",
+  "updated_utc": "2027-01-01T04:54:41.376724+00:00",
   "items": [
+    {
+      "slug": "malaysia-tnb-maximum-demand-bess-peak-shaving",
+      "lang": "en",
+      "published_date": "2027-01-01",
+      "title": "Malaysia TNB C1/E1/E2 Maximum Demand Charges: Rapid 15-Min Peak Shaving BESS Pre-Feasibility",
+      "caption": "Under Malaysia TNB C1/E1/E2 tariffs, a single 30-minute plant startup spike sets your entire month's Maximum Demand penalty. Here is a fast MYR pre-feasibility model for C&I BESS.",
+      "article_url": "https://mgkr-maximillian.github.io/solar-bess-audit-tools/notes/malaysia-tnb-maximum-demand-bess-peak-shaving.html",
+      "studio_url": "https://loadverify.vercel.app/studio?preset=lfp2026&currency=MYR",
+      "facebook_page": "https://www.facebook.com/loadverify"
+    },
     {
       "slug": "mea-bangkok-factory-tou-demand-charge-bess",
       "lang": "th",

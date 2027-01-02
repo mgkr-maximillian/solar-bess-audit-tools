@@ -1,18 +1,20 @@
 # Solar PV & LFP BESS Engineering Reference + 8,760h Factory Sample Dataset
 
 [![Live Web Studio](https://img.shields.io/badge/Live_Studio-LoadVerify-0F5255?style=for-the-badge)](https://loadverify.vercel.app/studio)
-[![Free Calculators](https://img.shields.io/badge/32_Free_Calculators-Explore-0A0D0E?style=for-the-badge)](https://loadverify.vercel.app/tools)
+[![Free Calculators](https://img.shields.io/badge/37_Free_Calculators-Explore-0A0D0E?style=for-the-badge)](https://loadverify.vercel.app/tools)
+[![Board PDF Pass](https://img.shields.io/badge/Board_PDF_Pass-$29_%2F_990_THB-0F5255?style=for-the-badge)](https://loadverify.vercel.app/pricing)
 [![Zero Retention](https://img.shields.io/badge/Privacy-Zero--Retention_RAM-10B981?style=for-the-badge)](https://loadverify.vercel.app/privacy)
 [![Facebook Community](https://img.shields.io/badge/Facebook-loadverify-1877F2?style=for-the-badge)](https://www.facebook.com/loadverify)
 
-Open engineering reference, deterministic solar/BESS diagnostic equations, and a realistic **8,760-hour commercial factory load & solar interval dataset** (`data/demo_factory_8760h.csv`) maintained by **[LoadVerify](https://loadverify.vercel.app)** — an independent, zero-retention browser workbench for Solar EPCs, industrial energy auditors, and facility engineers.
+Open engineering reference, deterministic solar/BESS diagnostic equations, MIT Python CLI utilities, and a realistic **8,760-hour commercial factory load & solar interval dataset** (`data/demo_factory_8760h.csv`) maintained by **[LoadVerify](https://loadverify.vercel.app)** — an independent, zero-retention browser workbench for Solar EPCs, industrial energy auditors, and facility engineers.
 
 ![LoadVerify Playable 10-Device Microgrid Sandbox](assets/02-grid-sandbox-game.png)
 
 ---
 
-## Benchmarks, Comparisons, Case Studies & Engineering Shorts
+## Benchmarks, Comparisons, Pricing & Engineering Shorts
 
+- **Direct Pricing & Board PDF Pass ($29 / ฿990 one-time):** [loadverify.vercel.app/pricing](https://loadverify.vercel.app/pricing) — Export a White-Label 2-Page Board PDF + 8,760h Dispatch CSV via Stripe PromptPay QR or Card with no subscription.
 - **Software Comparisons:** [loadverify.vercel.app/compare](https://loadverify.vercel.app/compare) — Side-by-side comparison vs. HOMER Pro, PVsyst, Energy Toolbase, HelioScope, and Excel.
 - **2026 Global C&I Tariff Benchmarks:** [loadverify.vercel.app/benchmarks](https://loadverify.vercel.app/benchmarks) — Global commercial & industrial utility TOU rates and demand charge benchmarks.
 - **Reproducible 8,760h Case Studies:** [loadverify.vercel.app/case-studies](https://loadverify.vercel.app/case-studies) — Reproducible 8,760-hour solar curtailment and LFP BESS benchmark case studies.
@@ -59,9 +61,14 @@ Open engineering reference, deterministic solar/BESS diagnostic equations, and a
 | **8,760-Hour BESS Dispatch CSV & Hourly SoC Profile Generator** | [/tools/solar-bess-8760-dispatch-csv-generator](https://loadverify.vercel.app/tools/solar-bess-8760-dispatch-csv-generator) |
 | **Texas ERCOT 4CP Commercial Battery Peak Shaving Calculator** | [/tools/texas-ercot-4cp-commercial-bess-calculator](https://loadverify.vercel.app/tools/texas-ercot-4cp-commercial-bess-calculator) |
 | **India C&I Time-of-Day (ToD) Tariff Solar + BESS Calculator** | [/tools/india-ci-tod-tariff-solar-bess-calculator](https://loadverify.vercel.app/tools/india-ci-tod-tariff-solar-bess-calculator) |
+| **Vietnam (EVN) Industrial Park Solar + BESS TOU Calculator (VND)** | [/tools/vietnam-evn-industrial-solar-bess-calculator](https://loadverify.vercel.app/tools/vietnam-evn-industrial-solar-bess-calculator) |
+| **สร้างรายงาน PDF เสนอบอร์ดและผู้บริหาร โซลาร์ + แบตเตอรี่ BESS โรงงาน (฿990)** | [/tools/thailand-bess-board-pdf-proposal-generator](https://loadverify.vercel.app/tools/thailand-bess-board-pdf-proposal-generator) |
+| **เครื่องมือแปลงไฟล์มิเตอร์ AMR กฟภ./กฟน. พ.ศ. 2569 เป็น 8,760 ชม.** | [/tools/thailand-pea-mea-amr-buddhist-era-csv-converter](https://loadverify.vercel.app/tools/thailand-pea-mea-amr-buddhist-era-csv-converter) |
+| **คำนวณค่าไฟ Ft + TOU โรงงานไทย 2569 และจุดคุ้มทุน BESS** | [/tools/thailand-factory-ft-tou-tariff-bess-calculator](https://loadverify.vercel.app/tools/thailand-factory-ft-tou-tariff-bess-calculator) |
+| **ทางเลือกแทน HOMER Pro และ PVsyst สำหรับทีม Solar EPC ไทย** | [/tools/homer-pro-pvsyst-alternative-thailand](https://loadverify.vercel.app/tools/homer-pro-pvsyst-alternative-thailand) |
 <!-- AUTO-SYNC-CALCULATORS:END -->
 
-> Live automated health checks & synced tool index: see [LIVE_STATUS.md](LIVE_STATUS.md) · Live 24/7 Uptime Graph: [stats.uptimerobot.com/1IgB8Oygwe](https://stats.uptimerobot.com/1IgB8Oygwe) · Open Dataset Portal: [loadverify.vercel.app/datasets](https://loadverify.vercel.app/datasets) · Free Embeddable EPC Widget: [loadverify.vercel.app/embed/bess-sizing-calculator](https://loadverify.vercel.app/embed/bess-sizing-calculator) · RSS Feed: [loadverify.vercel.app/feed.xml](https://loadverify.vercel.app/feed.xml).
+> Live automated health checks & synced tool index: see [LIVE_STATUS.md](LIVE_STATUS.md) · Live 24/7 Uptime Graph: [stats.uptimerobot.com/1IgB8Oygwe](https://stats.uptimerobot.com/1IgB8Oygwe) · Direct Pricing: [loadverify.vercel.app/pricing](https://loadverify.vercel.app/pricing) · Open Dataset Portal: [loadverify.vercel.app/datasets](https://loadverify.vercel.app/datasets) · Free Embeddable EPC Widget: [loadverify.vercel.app/embed/bess-sizing-calculator](https://loadverify.vercel.app/embed/bess-sizing-calculator) · RSS Feed: [loadverify.vercel.app/feed.xml](https://loadverify.vercel.app/feed.xml).
 
 ---
 
@@ -91,15 +98,28 @@ Phantom_Waste_kWh = sum(max(0, Load_t - Percentile_10(OffHours)))
 
 ---
 
-## Quickstart: MIT Open-Source Python Diagnostics CLI (Zero Dependencies)
+## Quickstart: 5 MIT Open-Source Python Diagnostics CLIs (Zero Dependencies)
 
-Run deterministic zero-export curtailment isolation and ISO 50006 P10 off-hour phantom load diagnostics directly on any commercial meter CSV using pure Python 3 standard library:
+Run deterministic curtailment isolation, ISO 50006 P10 standby detection, Thailand PEA/MEA TOU peak-shaving screening, Germany RLM 15-min parsing, and California NEM 3.0 Green Button analysis using pure Python 3 standard library:
 
 ```bash
 git clone https://github.com/mgkr-maximillian/solar-bess-audit-tools.git
 cd solar-bess-audit-tools
+
+# 1. Full Solar Curtailment + ISO 50006 CLI
 python tools/solar_bess_audit_cli.py data/demo_factory_8760h.csv
-python tools/solar_bess_audit_cli.py data/thailand_pea_tou_15min_sample.csv --json
+
+# 2. Thailand PEA / MEA TOU Demand Charge (132.93 THB/kW) 1C vs 0.5C Screener
+python tools/pea_mea_tou_demand_charge_auditor.py --peak-shave-kw 120
+
+# 3. ISO 50006 P10 Night & Sunday Standby Phantom Load Detector
+python tools/iso50006_p10_phantom_load_detector.py data/demo_factory_8760h.csv
+
+# 4. Germany RLM 15-Minute Semicolon CSV & Leistungspreis Screener
+python tools/germany_rlm_15min_leistungspreis_parser.py path/to/rlm_lastgang.csv --leistungspreis 140
+
+# 5. California NEM 3.0 Green Button Split Date/Time Screener
+python tools/california_nem3_greenbutton_bess_screener.py data/california_nem3_greenbutton_sample.csv
 ```
 
 - Interactive GitHub Pages Reference Portal: **[mgkr-maximillian.github.io/solar-bess-audit-tools](https://mgkr-maximillian.github.io/solar-bess-audit-tools/)**
